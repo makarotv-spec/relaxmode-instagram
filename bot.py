@@ -12,7 +12,9 @@ Ayarlar ortam degiskenleriyle verilir (GitHub'da "Secrets" ve "Variables"):
   IG_USER_ID      : Instagram isletme hesabi kimligi            (zorunlu)
   ACCESS_TOKEN    : Facebook sayfa erisim anahtari (token)      (zorunlu)
   POSTS_PER_RUN   : Her calismada kac urun paylasilsin (vars. 1)
-  POST_STORY      : "1" ise ayni gorseli story olarak da atar
+  POST_STORY      : "1" ise posttaki gorseli ayrica story olarak da atar
+  MODE            : "post" ya da "story" (elle calistirmada); bos ise zamanlamadan anlasilir
+  SCHEDULE        : GitHub zamanlamasi (otomatik doldurulur); dakikasi 1 olanlar story
   HASHTAGS        : Aciklamanin sonuna eklenecek etiketler
   CTA_TEXT        : Cagri cumlesi (vars. "Satin almak icin profildeki linke tiklayin")
   DRY_RUN         : "1" ise paylasmaz, sadece secilen urunu ve aciklamayi yazar
@@ -20,6 +22,18 @@ Ayarlar ortam degiskenleriyle verilir (GitHub'da "Secrets" ve "Variables"):
   SHOW_DISCOUNT   : "0" ise indirim yuzdesi yazilmaz, sadece fiyat yazilir (vars. 1)
   INCLUDE_DESC    : "1" ise urun aciklamasinin ilk kismi da eklenir (vars. 0)
   IMAGE_FIX       : "0" ise uygun olmayan gorseller duzeltilmez, atlanir (vars. 1)
+  STORY_CATEGORIES: Story'lerin secilecegi kategoriler, "||" ile ayrilmis
+                    (ornek "Kadın > Elbise||Erkek"). Bos ise tum urunler.
+  POST_CATEGORIES : Ayni sekilde postlar icin (bos ise tum urunler)
+  STORY_PLAN      : Haftalik story plani (JSON): {"1": ["Kadın > Elbise"], ... "7": [...]}
+                    1 = Pazartesi ... 7 = Pazar
+  STORY_TODAY     : Sadece bir gun icin secim (JSON): {"date": "2026-11-24", "cats": [...]}
+  SITE_CATEGORIES : Sitedeki kategori/koleksiyon sayfalari (JSON liste):
+                    [{"name": "2027 Sonbahar/Kış Koleksiyonu",
+                      "url": "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu"}]
+                    Program bu sayfalardaki urun linklerini okuyup XML'deki urunlerle eslestirir.
+  VARS_JSON       : GitHub'daki tum Variables (workflow otomatik verir); yukaridaki
+                    ayarlar ortamda yoksa buradan okunur.
 """
 
 import html
@@ -33,7 +47,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "posted.json")
 GRAPH_VERSION = os.environ.get("GRAPH_VERSION", "v25.0")
@@ -42,8 +56,21 @@ UA = "Mozilla/5.0 (RelaxModeInstaBot)"
 
 
 # ----------------------------------------------------------------- yardimcilar
+_VARS = None
+
+
+def _vars():
+    global _VARS
+    if _VARS is None:
+        try:
+            _VARS = json.loads(os.environ.get("VARS_JSON") or "{}") or {}
+        except json.JSONDecodeError:
+            _VARS = {}
+    return _VARS
+
+
 def env(name, default=None, required=False):
-    val = os.environ.get(name, "").strip()
+    val = os.environ.get(name, "").strip() or str(_vars().get(name, "")).strip()
     if not val:
         if required:
             sys.exit(f"HATA: '{name}' ayari eksik. GitHub Secrets/Variables bolumune ekleyin.")
@@ -212,7 +239,45 @@ def choose_image(p):
     return None
 
 
+def story_image_url(url):
+    """Story icin 1080x1920 (9:16) beyaz zeminli JPEG link (wsrv.nl)."""
+    q = urllib.parse.urlencode({
+        "url": url, "w": 1080, "h": 1920, "fit": "contain",
+        "cbg": "white", "output": "jpg", "q": 90,
+    })
+    return f"https://wsrv.nl/?{q}"
+
+
+def is_jpeg(url):
+    try:
+        return http_get(url, max_bytes=4, timeout=30)[:2] == b"\xff\xd8"
+    except Exception:
+        return False
+
+
+def choose_story_image(p):
+    images = [i for i in p["_images"] if i][:5]
+    if not images:
+        return None
+    if env("IMAGE_FIX", "1") == "1":
+        fixed = story_image_url(images[0])
+        if is_jpeg(fixed):
+            return fixed
+        print(f"  - {p['id']} story gorseli 9:16'ya cevrilemedi, orijinal deneniyor")
+    for img in images:
+        if is_jpeg(img):
+            return img
+    return None
+
+
 # ---------------------------------------------------------------- urun secimi
+# Post ve story'ler urunleri birbirinden bagimsiz sirayla dolasir.
+KEYS = {
+    "post":  {"posted": "posted",       "skipped": "skipped"},
+    "story": {"posted": "story_posted", "skipped": "story_skipped"},
+}
+
+
 def group_key(p):
     return p.get("item_group_id") or p["id"]
 
@@ -226,25 +291,206 @@ def load_state():
 
 
 def save_state(state):
-    state["history"] = state.get("history", [])[-300:]
+    state["history"] = state.get("history", [])[-500:]
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=2)
 
 
-def pick_candidates(products, state):
-    """Her urun grubundan (bedenler/renkler) tek temsilci; stokta; paylasilmamis.
-    Once indirimdekiler, sonra digerleri; her grup icinde rastgele sira."""
+# ------------------------------------------------------------------ kategoriler
+def tr_lower(s):
+    return (s or "").replace("I", "ı").replace("İ", "i").lower()
+
+
+def tr_title(s):
+    def cap(w):
+        if not w:
+            return w
+        first = {"i": "İ", "ı": "I"}.get(w[0], w[0].upper())
+        return first + w[1:]
+    return " ".join(cap(w) for w in tr_lower(s).split())
+
+
+def norm(s):
+    return re.sub(r"\s+", " ", tr_lower(s)).strip()
+
+
+# Urun adinin basindaki kelimeden cinsiyet (XML'de kategori cinsiyete gore ayrilmiyor)
+GENDERS = [("erkek çocuk", "Çocuk"), ("kız çocuk", "Çocuk"), ("çocuk", "Çocuk"),
+           ("kadın", "Kadın"), ("bayan", "Kadın"), ("erkek", "Erkek"), ("erkak", "Erkek"),
+           ("unisex", "Unisex")]
+
+
+def gender(p):
+    t = norm(p.get("title", ""))
+    for key, val in GENDERS:
+        if t == key or t.startswith(key + " "):
+            return val
+    return None
+
+
+def cat_parts(p):
+    raw = html.unescape(p.get("product_type") or p.get("google_product_category") or "")
+    parts = [tr_title(x) for x in re.split(r"\s*>\s*", raw) if x.strip()]
+    g = gender(p)
+    if g and (not parts or norm(parts[0]) != norm(g)):
+        parts = [g] + parts
+    return parts
+
+
+def link_path(u):
+    try:
+        path = urllib.parse.unquote(urllib.parse.urlparse(u).path)
+    except ValueError:
+        return ""
+    return path.rstrip("/").lower()
+
+
+SITE = {}   # site kategorisi adi -> o sayfadaki urun link yollari
+
+
+def load_site_categories(state, products):
+    """Panelde eklenen site kategori/koleksiyon sayfalarini (tum sayfalari) okuyup
+    XML'deki urunlerle eslestirir. Sonuc 6 saat saklanir; site acilmazsa son sonuc kullanilir."""
+    SITE.clear()
+    try:
+        cfg = json.loads(env("SITE_CATEGORIES", "") or "[]")
+    except json.JSONDecodeError:
+        print("UYARI: SITE_CATEGORIES okunamadi.")
+        return
+    if not isinstance(cfg, list) or not cfg:
+        return
+    feed_paths = {link_path(p.get("link", "")) for p in products if p.get("link")}
+    cache = state.setdefault("site_cache", {})
+    now = datetime.now(timezone.utc)
+    for item in cfg:
+        name, url = (item or {}).get("name", "").strip(), (item or {}).get("url", "").strip()
+        if not name or not url:
+            continue
+        old = cache.get(url)
+        fresh = old and (now - datetime.fromisoformat(old["at"])) < timedelta(hours=6)
+        if fresh:
+            SITE[name] = set(old["paths"])
+            continue
+        found = set()
+        try:
+            for page in range(1, 31):
+                page_url = url if page == 1 else f"{url}{'&' if '?' in url else '?'}sayfa={page}"
+                body = http_get(page_url, timeout=40).decode("utf-8", errors="replace")
+                hrefs = re.findall(r"""href\s*=\s*["']([^"'#]+)""", body)
+                matched = {link_path(urllib.parse.urljoin(url, h)) for h in hrefs} & feed_paths
+                new = matched - found
+                if not new:
+                    break
+                found |= new
+            print(f"Site kategorisi '{name}': {len(found)} urun bulundu ({page} sayfa okundu)")
+            cache[url] = {"paths": sorted(found), "at": now.isoformat(timespec="seconds")}
+            SITE[name] = found
+        except Exception as e:
+            print(f"UYARI: '{name}' sayfasi okunamadi ({e}); son kayitli liste kullaniliyor.")
+            SITE[name] = set(old["paths"]) if old else set()
+
+
+def category_list(products):
+    """Panel icin: XML kategorileri (cinsiyete gore ust kategori dahil), site
+    kategorileri ve stoktaki urun sayilari. [ad, sayi, tur]"""
+    counts, names, seen = {}, {}, set()
+    site_counts = {n: 0 for n in SITE}
+    for p in products:
+        if not in_stock(p) or group_key(p) in seen:
+            continue
+        seen.add(group_key(p))
+        parts = cat_parts(p)
+        for i in range(1, len(parts) + 1):
+            path = " > ".join(parts[:i])
+            key = norm(path)                      # "KADIN" ile "Kadın" ayni kategori
+            names.setdefault(key, path)
+            counts[key] = counts.get(key, 0) + 1
+        lp = link_path(p.get("link", ""))
+        for n, paths in SITE.items():
+            if lp in paths:
+                site_counts[n] += 1
+    out = [[n, c, "site"] for n, c in site_counts.items()]
+    out += [[names[k], counts[k], "xml"] for k in sorted(counts)]
+    return out
+
+
+def now_tr():
+    return datetime.now(timezone(timedelta(hours=3)))
+
+
+def story_day():
+    """Story gunu: gece 00:00-05:59 arasi paylasimlar bir onceki gune sayilir
+    (ornek: 00:01 story'si o gunun son story'sidir)."""
+    n = now_tr()
+    if n.hour < 6:
+        n -= timedelta(days=1)
+    return n
+
+
+def _json_var(name):
+    try:
+        v = json.loads(env(name, "") or "null")
+        return v if isinstance(v, dict) else None
+    except json.JSONDecodeError:
+        print(f"UYARI: {name} ayari okunamadi, yok sayiliyor.")
+        return None
+
+
+def selected_categories(mode):
+    if mode == "story":
+        day = story_day()
+        today = _json_var("STORY_TODAY")
+        if today and today.get("date") == day.date().isoformat():
+            print("Kategori kaynagi: sadece bugun icin yapilan secim")
+            return [c for c in today.get("cats", []) if c]
+        plan = _json_var("STORY_PLAN") or {}
+        cats = [c for c in plan.get(str(day.isoweekday()), []) if c]
+        if cats:
+            print("Kategori kaynagi: haftalik plan")
+            return cats
+    raw = env("STORY_CATEGORIES" if mode == "story" else "POST_CATEGORIES", "")
+    return [c.strip() for c in raw.split("||") if c.strip()]
+
+
+def in_categories(p, cats):
+    path = norm(" > ".join(cat_parts(p)))
+    lp = None
+    for c in cats:
+        site = next((paths for n, paths in SITE.items() if norm(n) == norm(c)), None)
+        if site is not None:
+            lp = lp if lp is not None else link_path(p.get("link", ""))
+            if lp in site:
+                return True
+            continue
+        c = norm(" > ".join(x.strip() for x in re.split(r"\s*>\s*", c)))
+        if path == c or path.startswith(c + " > "):
+            return True
+    return False
+
+
+def pick_candidates(products, state, mode):
+    """Her urun grubundan (bedenler/renkler) tek temsilci; stokta; paylasilmamis;
+    secili kategorilerde. Once indirimdekiler, sonra digerleri; rastgele sira."""
+    k = KEYS[mode]
     groups = {}
     for p in products:
         if in_stock(p):
             groups.setdefault(group_key(p), p)
-    posted = set(state.get("posted", []))
-    skipped = state.get("skipped", {})
-    pool = [p for k, p in groups.items() if k not in posted and k not in skipped]
+    cats = selected_categories(mode)
+    if cats:
+        filtered = {g: p for g, p in groups.items() if in_categories(p, cats)}
+        if filtered:
+            print(f"Kategori filtresi: {', '.join(cats)} -> {len(filtered)} urun")
+            groups = filtered
+        else:
+            print(f"UYARI: Secili kategorilerde ({', '.join(cats)}) stokta urun yok; tum urunlerden seciliyor.")
+    posted = set(state.get(k["posted"], []))
+    skipped = state.get(k["skipped"], {})
+    pool = [p for g, p in groups.items() if g not in posted and g not in skipped]
     if not pool and groups:
-        print("Tum urunler paylasildi; liste sifirlaniyor ve basa donuluyor.")
-        state["posted"] = []
-        pool = [p for k, p in groups.items() if k not in skipped]
+        print("Bu urunlerin hepsi paylasildi; bu urunler icin liste sifirlaniyor ve basa donuluyor.")
+        state[k["posted"]] = [g for g in state.get(k["posted"], []) if g not in groups]
+        pool = [p for g, p in groups.items() if g not in skipped]
     on_sale = [p for p in pool if is_on_sale(p)]
     regular = [p for p in pool if not is_on_sale(p)]
     random.shuffle(on_sale)
@@ -257,10 +503,14 @@ def is_on_sale(p):
     return bool(price and sale and sale < price)
 
 
+def clean_title(p):
+    title = clean_text(p.get("title", ""), 120)
+    return re.sub(r"\s*-+\s*[A-Za-z]*\d[\w-]*\s*$", "", title)   # "... - 45367" kodunu at
+
+
 # -------------------------------------------------------------- aciklama metni
 def build_caption(p):
-    title = clean_text(p.get("title", ""), 120)
-    title = re.sub(r"\s*-+\s*[A-Za-z]*\d[\w-]*\s*$", "", title)   # "... - 45367" kodunu at
+    title = clean_title(p)
     price, sale = parse_price(p.get("price")), parse_price(p.get("sale_price"))
     lines = [f"✨ {title}"]
     if price and sale and sale < price and env("SHOW_DISCOUNT", "1") == "0":
@@ -306,14 +556,29 @@ def publish(ig_user, token, image_url, caption=None, story=False):
 
 
 # ------------------------------------------------------------------------ ana
+def detect_mode():
+    """MODE (elle calistirma) yoksa, zamanlamadan anlar:
+    dakikasi 1 olan zamanlama (ornek "1 7-21 * * *") story, digerleri post."""
+    mode = env("MODE", "").lower()
+    if mode in ("post", "story"):
+        return mode
+    sched = env("SCHEDULE", "")
+    if sched and sched.split()[0] == "1":
+        return "story"
+    return "post"
+
+
 def main():
     feed_url = env("FEED_URL", required=True)
     dry = env("DRY_RUN", "0") == "1"
+    mode = detect_mode()
+    ig_user = token = None
     if not dry:
         ig_user = env("IG_USER_ID", required=True)
         token = env("ACCESS_TOKEN", required=True)
-    per_run = int(env("POSTS_PER_RUN", "1"))
-    story = env("POST_STORY", "0") == "1"
+    per_run = 1 if mode == "story" else int(env("POSTS_PER_RUN", "1"))
+    also_story = mode == "post" and env("POST_STORY", "0") == "1"
+    print(f"Calisma turu: {'STORY' if mode == 'story' else 'POST'}" + (" (test)" if dry else ""))
 
     print(f"XML indiriliyor: {feed_url}")
     products = parse_feed(http_get(feed_url, timeout=120))
@@ -322,18 +587,20 @@ def main():
         sys.exit("HATA: XML'de urun bulunamadi. Linkin Facebook/Meta urun XML'i oldugunu kontrol edin.")
 
     state = load_state()
+    load_site_categories(state, products)
+    state["categories"] = category_list(products)
     if dry:
         state["preview"] = []
+    k = KEYS[mode]
     done = 0
     for attempt in range(2):
-        candidates = pick_candidates(products, state)
+        candidates = pick_candidates(products, state, mode)
         print(f"Paylasilabilecek aday urun grubu: {len(candidates)}")
-        done = post_from(candidates, state, per_run, dry, story,
-                         None if dry else ig_user, None if dry else token)
-        if done or dry or not state.get("posted"):
+        done = post_from(candidates, state, mode, per_run, dry, also_story, ig_user, token)
+        if done or dry or not state.get(k["posted"]):
             break
         print("Kalan urunlerde uygun gorsel yok; liste sifirlaniyor ve basa donuluyor.")
-        state["posted"] = []
+        state[k["posted"]] = []
 
     save_state(state)
     if done == 0:
@@ -341,24 +608,26 @@ def main():
     print(f"Bitti: {done} urun islendi.")
 
 
-def post_from(candidates, state, per_run, dry, story, ig_user, token):
+def post_from(candidates, state, mode, per_run, dry, also_story, ig_user, token):
+    k = KEYS[mode]
     done = 0
     for p in candidates:
         if done >= per_run:
             break
-        image = choose_image(p)
+        image = choose_story_image(p) if mode == "story" else choose_image(p)
         if not image:
-            state.setdefault("skipped", {})[group_key(p)] = "uygun gorsel yok"
+            state.setdefault(k["skipped"], {})[group_key(p)] = "uygun gorsel yok"
             continue
 
-        caption = build_caption(p)
-        print("\n================ SECILEN URUN ================")
+        caption = build_caption(p) if mode == "post" else ""
+        print(f"\n================ SECILEN URUN ({mode.upper()}) ================")
         print(f"Kod: {p['id']}  |  Gorsel: {image}\n")
-        print(caption)
+        print(caption or clean_title(p))
         print("==============================================\n")
 
         info = {
-            "id": p["id"], "title": p.get("title", ""), "image": image,
+            "type": mode, "id": p["id"], "title": p.get("title", ""), "image": image,
+            "category": " > ".join(cat_parts(p)),
             "link": p.get("link", ""), "caption": caption,
             "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         }
@@ -368,16 +637,21 @@ def post_from(candidates, state, per_run, dry, story, ig_user, token):
             done += 1
             continue
 
-        media_id = publish(ig_user, token, image, caption=caption)
-        print(f"Post paylasildi. Medya kimligi: {media_id}")
-        if story:
-            try:
-                sid = publish(ig_user, token, image, story=True)
-                print(f"Story paylasildi. Medya kimligi: {sid}")
-            except RuntimeError as e:
-                print(f"Story paylasilamadi (post yine de paylasildi): {e}")
+        if mode == "story":
+            media_id = publish(ig_user, token, image, story=True)
+            print(f"Story paylasildi. Medya kimligi: {media_id}")
+        else:
+            media_id = publish(ig_user, token, image, caption=caption)
+            print(f"Post paylasildi. Medya kimligi: {media_id}")
+            if also_story:
+                try:
+                    simg = choose_story_image(p) or image
+                    sid = publish(ig_user, token, simg, story=True)
+                    print(f"Story paylasildi. Medya kimligi: {sid}")
+                except RuntimeError as e:
+                    print(f"Story paylasilamadi (post yine de paylasildi): {e}")
 
-        state.setdefault("posted", []).append(group_key(p))
+        state.setdefault(k["posted"], []).append(group_key(p))
         info["media_id"] = media_id
         state.setdefault("history", []).append(info)
         done += 1
