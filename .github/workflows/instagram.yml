@@ -1,0 +1,50 @@
+name: Instagram otomatik paylasim
+
+on:
+  schedule:
+    # Saat UTC'dir. 17:00 UTC = Turkiye saatiyle 20:00.
+    # GitHub zamanlanmis isleri bazen birkac dakika gec baslatir.
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Sadece test et, paylasma (1 = test, 0 = gercek paylasim)"
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-bot
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Urun sec ve paylas
+        env:
+          FEED_URL: ${{ secrets.FEED_URL }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+          POSTS_PER_RUN: ${{ vars.POSTS_PER_RUN }}
+          POST_STORY: ${{ vars.POST_STORY }}
+          HASHTAGS: ${{ vars.HASHTAGS }}
+          CTA_TEXT: ${{ vars.CTA_TEXT }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+        run: python bot.py
+
+      - name: Paylasilan urun listesini kaydet
+        if: always()
+        run: |
+          git config user.name "instagram-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add posted.json
+          git diff --cached --quiet || (git commit -m "Paylasilan urunler guncellendi" && git push)
