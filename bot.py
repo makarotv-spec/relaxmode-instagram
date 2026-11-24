@@ -322,6 +322,8 @@ def main():
         sys.exit("HATA: XML'de urun bulunamadi. Linkin Facebook/Meta urun XML'i oldugunu kontrol edin.")
 
     state = load_state()
+    if dry:
+        state["preview"] = []
     done = 0
     for attempt in range(2):
         candidates = pick_candidates(products, state)
@@ -333,8 +335,7 @@ def main():
         print("Kalan urunlerde uygun gorsel yok; liste sifirlaniyor ve basa donuluyor.")
         state["posted"] = []
 
-    if not dry:
-        save_state(state)
+    save_state(state)
     if done == 0:
         sys.exit("HATA: Paylasilabilecek uygun urun bulunamadi (gorsel formati/orani loglarda).")
     print(f"Bitti: {done} urun islendi.")
@@ -356,8 +357,14 @@ def post_from(candidates, state, per_run, dry, story, ig_user, token):
         print(caption)
         print("==============================================\n")
 
+        info = {
+            "id": p["id"], "title": p.get("title", ""), "image": image,
+            "link": p.get("link", ""), "caption": caption,
+            "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        }
         if dry:
             print("DRY_RUN acik: paylasim yapilmadi.")
+            state.setdefault("preview", []).append(info)
             done += 1
             continue
 
@@ -371,10 +378,8 @@ def post_from(candidates, state, per_run, dry, story, ig_user, token):
                 print(f"Story paylasilamadi (post yine de paylasildi): {e}")
 
         state.setdefault("posted", []).append(group_key(p))
-        state.setdefault("history", []).append({
-            "id": p["id"], "title": p.get("title", ""), "media_id": media_id,
-            "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        })
+        info["media_id"] = media_id
+        state.setdefault("history", []).append(info)
         done += 1
     return done
 
