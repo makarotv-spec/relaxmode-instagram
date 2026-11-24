@@ -2,14 +2,19 @@ name: Instagram otomatik paylasim
 
 on:
   schedule:
-    # Saat UTC'dir. 17:00 UTC = Turkiye saatiyle 20:00.
-    # GitHub zamanlanmis isleri bazen birkac dakika gec baslatir.
-    - cron: "0 17 * * *"
+    # Saatler UTC'dir (Turkiye saati - 3). Panelden degistirilebilir.
+    # POST  : dakikasi 0 olan satir.  11 UTC = 14:00 TR
+    - cron: "0 11 * * *"
+    # STORY : dakikasi 1 olan satir.  7-21 UTC = 10:01 ... 00:01 TR, her saat basi
+    - cron: "1 7-21 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
         description: "Sadece test et, paylasma (1 = test, 0 = gercek paylasim)"
         default: "1"
+      mode:
+        description: "post ya da story"
+        default: "post"
 
 permissions:
   contents: write
@@ -34,11 +39,11 @@ jobs:
           FEED_URL: ${{ secrets.FEED_URL }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
-          POSTS_PER_RUN: ${{ vars.POSTS_PER_RUN }}
-          POST_STORY: ${{ vars.POST_STORY }}
-          HASHTAGS: ${{ vars.HASHTAGS }}
-          CTA_TEXT: ${{ vars.CTA_TEXT }}
+          # Paneldeki tum ayarlar (hashtag, kategoriler, haftalik plan ...) buradan okunur
+          VARS_JSON: ${{ toJSON(vars) }}
           DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+          MODE: ${{ github.event.inputs.mode }}
+          SCHEDULE: ${{ github.event.schedule }}
         run: python bot.py
 
       - name: Paylasilan urun listesini kaydet
@@ -47,4 +52,4 @@ jobs:
           git config user.name "instagram-bot"
           git config user.email "bot@users.noreply.github.com"
           git add posted.json
-          git diff --cached --quiet || (git commit -m "Paylasilan urunler guncellendi" && git push)
+          git diff --cached --quiet || (git commit -m "Paylasilan urunler guncellendi" && git pull --rebase && git push)
