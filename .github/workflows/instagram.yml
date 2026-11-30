@@ -7,13 +7,15 @@ on:
     - cron: "0 11 * * *"
     # STORY : dakikasi 1 olan satir.  7-21 UTC = 10:01 ... 00:01 TR, her saat basi
     - cron: "1 7-21 * * *"
+    # REELS : dakikasi 2 olan satir.  16 UTC = 19:02 TR
+    - cron: "2 16 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
         description: "Sadece test et, paylasma (1 = test, 0 = gercek paylasim)"
         default: "1"
       mode:
-        description: "post ya da story"
+        description: "post, story ya da reels"
         default: "post"
 
 permissions:
@@ -26,7 +28,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
 
