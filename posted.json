@@ -12,6 +12,17 @@
       "caption": "",
       "at": "2026-11-30T12:40:56+00:00",
       "media_id": "18111311453193306"
+    },
+    {
+      "type": "story",
+      "id": "4274",
+      "title": "V Yaka İnce Askı Mayo Beyaz - M2813R",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fv-yaka-ince-aski-mayo-beyaz-m2813r--4a44-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "category": "Mayo",
+      "link": "https://www.relaxmode.com.tr/v-yaka-ince-aski-mayo-beyaz-m2813r",
+      "caption": "",
+      "at": "2026-11-30T12:49:41+00:00",
+      "media_id": "18137232862667257"
     }
   ],
   "preview": [
@@ -410,6 +421,7 @@
     ]
   ],
   "story_posted": [
-    "p-590"
+    "p-590",
+    "p-447"
   ]
 }
