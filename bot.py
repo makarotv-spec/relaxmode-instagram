@@ -1406,7 +1406,7 @@ def run_reels(products, state, dry, ig_user, token):
     want = max(2, min(6, int(env("REELS_COUNT", "4") or 4)))
     chosen = []
     for attempt in range(2):
-        for p in pick_candidates(products, state, "reels"):
+        for p in pick_candidates(products, state, "reels", refill=True):
             if len(chosen) >= want:
                 break
             srcs = sharp_sources(p, 2)
@@ -1678,7 +1678,7 @@ def active_skips(state, key):
     return out
 
 
-def pick_candidates(products, state, mode):
+def pick_candidates(products, state, mode, refill=False):
     """Her urun grubundan (bedenler/renkler) tek temsilci; stokta; paylasilmamis;
     secili kategorilerde. Once indirimdekiler, sonra digerleri; rastgele sira."""
     k = KEYS[mode]
@@ -1705,7 +1705,16 @@ def pick_candidates(products, state, mode):
     regular = [p for p in pool if not is_on_sale(p)]
     random.shuffle(on_sale)
     random.shuffle(regular)
-    return on_sale + regular
+    out = on_sale + regular
+    if refill:
+        # Reels icin: paylasilmamis urun az kaldiysa, secili kategorilerden daha once
+        # paylasilmis urunleri de sona ekle (en eski paylasilan once) ki video tek urune dusmesin.
+        order = {g: i for i, g in enumerate(state.get(k["posted"], []))}
+        seen = {group_key(p) for p in out}
+        again = [p for g, p in groups.items() if g not in seen and g not in skipped]
+        again.sort(key=lambda p: order.get(group_key(p), -1))
+        out += again
+    return out
 
 
 def is_on_sale(p):
