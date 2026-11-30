@@ -57,6 +57,18 @@
       "caption": "",
       "at": "2026-11-30T13:57:42+00:00",
       "media_id": "18201270928407949"
+    },
+    {
+      "type": "story",
+      "id": "2813",
+      "title": "Kadın 3 İplik Eşofman Altı - 40118",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2813-1796048737.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40118-48aa-8.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40118-204",
+      "caption": "",
+      "at": "2026-11-30T14:25:39+00:00",
+      "media_id": "18134459566802190"
     }
   ],
   "preview": [
@@ -509,7 +521,8 @@
     "p-447",
     "p-396",
     "p-185",
-    "p-598"
+    "p-598",
+    "p-204"
   ],
   "story_skipped": {
     "p-232": "uygun gorsel yok"
