@@ -47,6 +47,8 @@ Ayarlar ortam degiskenleriyle verilir (GitHub'da "Secrets" ve "Variables"):
   REELS_WORDS     : Kapanistan once tek tek belirecek kelimeler, | ile (vars. "RAHAT.|ŞIK.|SENİN.")
   REELS_NAMES     : "1" ise cekimlerde urun adi kucuk yazilir (vars. 0)
   REELS_SHOT      : Her cekimin suresi, saniye (vars. 1.1)
+  REELS_QUESTION  : "0" ise Reels aciklamasinin sonuna soru eklenmez (vars. 1)
+  REELS_QUESTIONS : Kendi sorulariniz, | ile ayrilmis
   REELS_EVERY_DAYS: Reels kac gunde bir paylasilsin (vars. 2). Elle baslatilan paylasimlar bu kurala bakmaz.
   REELS_STYLE_LIST: Kullanilacak kurgu stilleri, virgulle (vars. hepsi: sinematik,editoryal,ritim,kolaj)
   REELS_OPENERS   : Reels aciklamasinin acilis cumleleri (| ile ayrilmis)
@@ -1100,6 +1102,14 @@ REELS_OPENERS = [
 ]
 
 
+REELS_QUESTIONS = [
+    "Hangisi favoriniz? Numarasını yorumlara yazın 👇",
+    "Sizce en şık hangisi? Yorumlarda buluşalım 💬",
+    "Favorinizin numarasını yorumlara bırakın 👇",
+    "Hangisini dolabınıza eklerdiniz? Yorumlara yazın 💬",
+]
+
+
 def reels_caption(items):
     custom = split_lines(env("REELS_OPENERS", ""))
     if env("OPENERS", "").strip() == "-":
@@ -1114,16 +1124,31 @@ def reels_caption(items):
     lines = ([opener, ""] if opener else [])
     for i, p in enumerate(items):
         price, sale = parse_price(p.get("price")), parse_price(p.get("sale_price"))
-        final = sale if (price and sale and sale < price) else price
-        code = product_code(p)
+        discounted = bool(price and sale and sale < price)
+        code = product_code(p) if env("SHOW_POST_CODE", "1") == "1" else ""
         txt = f"{nums[i] if i < len(nums) else '•'} {clean_title(p)}"
-        if final:
-            txt += f" – {tl(final)} TL"
+        if discounted and env("SHOW_DISCOUNT", "1") == "1":
+            txt += f" – {tl(price)} TL yerine {tl(sale)} TL"
+        elif discounted:
+            txt += f" – {tl(sale)} TL"
+        elif price:
+            txt += f" – {tl(price)} TL"
         if code:
             txt += f" (Kod: {code})"
         lines.append(txt)
+        fab = fabric(p) if env("SHOW_FABRIC", "1") == "1" else ""
+        if fab:
+            lines.append(f"↳ 🧵 {fab}")                  # Instagram satir basi bosluklari siler
     cta = env("CTA_TEXT", "Satın almak için profildeki linke tıklayın 👆")
     lines += ["", f"🛍️ {cta}"]
+    if env("REELS_QUESTION", "1") == "1":
+        qs = split_lines(env("REELS_QUESTIONS", "")) or REELS_QUESTIONS
+        st = STATE_REF.get("state")
+        last = (st or {}).get("last_reels_question")
+        q = random.choice([x for x in qs if x != last] or qs)
+        if st is not None:
+            st["last_reels_question"] = q
+        lines.append(q)
     seen, tags = set(), []
     pool = env("HASHTAGS", "#relaxmode").split() + ["#reels"]
     for p in items:
