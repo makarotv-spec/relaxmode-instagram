@@ -33,6 +33,7 @@ Ayarlar ortam degiskenleriyle verilir (GitHub'da "Secrets" ve "Variables"):
   SHOW_POST_CODE  : "0" ise post aciklamasina urun kodu eklenmez (vars. 1)
   OPENERS         : Postun basina rastgele eklenecek acilis cumleleri, her satira bir tane.
                     Bos ise varsayilan cumleler kullanilir; "-" yazilirsa acilis cumlesi eklenmez.
+  CATEGORY_OPENERS: Kategoriye ozel acilis cumleleri (JSON): {"Kadın > Eşofman Altı": "cumle 1 | cumle 2"}
   AUTO_TAGS       : "0" ise kategoriden otomatik hashtag uretilmez (vars. 1)
   CATEGORY_TAGS   : Kategoriye ozel hashtag'ler (JSON): {"Kadın > Elbise": "#elbise #kadınelbise"}
   MIN_WIDTH       : Paylasilacak kaynak gorselin en az genisligi, piksel (vars. 720).
@@ -40,6 +41,17 @@ Ayarlar ortam degiskenleriyle verilir (GitHub'da "Secrets" ve "Variables"):
   STORY_CATEGORIES: Story'lerin secilecegi kategoriler, "||" ile ayrilmis
                     (ornek "Kadın > Elbise||Erkek"). Bos ise tum urunler.
   POST_CATEGORIES : Ayni sekilde postlar icin (bos ise tum urunler)
+  REELS_COUNT     : Reels'te kac urun gosterilsin (2-6, vars. 4)
+  REELS_TITLE     : Acilis basligi (vars. "YENİ FAVORİLERİN")
+  REELS_SUBTITLE  : Basligin altindaki yazi (vars. "RELAX MODE")
+  REELS_WORDS     : Kapanistan once tek tek belirecek kelimeler, | ile (vars. "RAHAT.|ŞIK.|SENİN.")
+  REELS_NAMES     : "1" ise cekimlerde urun adi kucuk yazilir (vars. 0)
+  REELS_SHOT      : Her cekimin suresi, saniye (vars. 1.1)
+  REELS_EVERY_DAYS: Reels kac gunde bir paylasilsin (vars. 2). Elle baslatilan paylasimlar bu kurala bakmaz.
+  REELS_STYLE_LIST: Kullanilacak kurgu stilleri, virgulle (vars. hepsi: sinematik,editoryal,ritim,kolaj)
+  REELS_OPENERS   : Reels aciklamasinin acilis cumleleri (| ile ayrilmis)
+  REELS_PLAN, REELS_TODAY : Reels icin haftalik plan ve sadece bugun secimi
+  music/          : Repoya "music" klasoru acip telifsiz mp3 koyarsaniz videolara rastgele biri eklenir
   POST_PLAN, POST_TODAY : Postlar icin haftalik plan ve sadece bugun secimi (story ile ayni bicim)
   STORY_PLAN      : Haftalik story plani (JSON): {"1": ["Kadın > Elbise"], ... "7": [...]}
                     1 = Pazartesi ... 7 = Pazar
@@ -404,11 +416,19 @@ def product_code(p):
 def render_story(base_bytes, p):
     """1080x1920 story gorselinin uzerine fiyat kutusu ve indirim rozeti cizer; JPEG bytes dondurur."""
     import io
-    Image, ImageDraw, _, ImageOps = pil()
+    Image, _, _, ImageOps = pil()
     img = Image.open(io.BytesIO(base_bytes)).convert("RGB")
     if img.size != (1080, 1920):
         img = ImageOps.fit(img, (1080, 1920), centering=(0.5, 0.4))
-    W, H = img.size
+    out = Image.alpha_composite(img.convert("RGBA"), price_overlay(p)).convert("RGB")
+    buf = io.BytesIO()
+    out.save(buf, "JPEG", quality=92, optimize=True)
+    return buf.getvalue()
+
+
+def price_overlay(p, W=1080, H=1920, title=False, bottom=260, box_w=880, left=None):
+    """Seffaf 1080x1920 katman: fiyat kutusu (+ istenirse urun adi) ve indirim rozeti."""
+    Image, ImageDraw, _, _ = pil()
     brand = hex_rgb(env("BRAND_COLOR", "#C8102E"))
     ink, grey = (34, 30, 28), (128, 122, 118)
 
@@ -423,6 +443,8 @@ def render_story(base_bytes, p):
     d = ImageDraw.Draw(overlay)
 
     f_old, f_new, f_note = font("medium", 52), font("bold", 104), font("medium", 34)
+    f_title = font("bold", 46)
+    title_txt = clean_title(p) if title else ""
     old_txt = f"{tl(price)} TL" if discounted else ""
     new_txt = f"{tl(final)} TL" if final else ""
 
@@ -431,15 +453,32 @@ def render_story(base_bytes, p):
     old_h = (f_old.getbbox("0")[3] + 8) if old_txt else 0
     new_h = f_new.getbbox("0")[3] + 10 if new_txt else 0
     note_h = (f_note.getbbox("Üg")[3] + 18) if note_line else 0
-    box_w = 880
-    box_h = pad_top + old_h + gap + new_h + note_h + 40
-    x0 = (W - box_w) // 2
-    y1 = H - 260
+    title_lines = []
+    if title_txt:
+        words, cur = title_txt.split(), ""
+        for w_ in words:
+            t = (cur + " " + w_).strip()
+            if d.textlength(t, font=f_title) <= box_w - 2 * pad_x - (150 if discounted else 0) or not cur:
+                cur = t
+            else:
+                title_lines.append(cur)
+                cur = w_
+        title_lines.append(cur)
+        title_lines = title_lines[:2]
+    title_h = len(title_lines) * 58 + (10 if title_lines else 0)
+    box_h = pad_top + title_h + old_h + gap + new_h + note_h + 40
+    x0 = (W - box_w) // 2 if left is None else left
+    y1 = H - bottom
     y0 = y1 - box_h
     d.rounded_rectangle((x0 + 6, y0 + 10, x0 + box_w + 6, y1 + 10), 44, fill=(0, 0, 0, 40))   # golge
     d.rounded_rectangle((x0, y0, x0 + box_w, y1), 44, fill=(255, 255, 255, 240))
 
     y = y0 + pad_top
+    for tl_ in title_lines:
+        d.text((x0 + pad_x, y), tl_, font=f_title, fill=ink)
+        y += 58
+    if title_lines:
+        y += 10
     if old_txt:
         d.text((x0 + pad_x, y), old_txt, font=f_old, fill=grey)
         bb = d.textbbox((x0 + pad_x, y), old_txt, font=f_old)
@@ -467,14 +506,30 @@ def render_story(base_bytes, p):
         t = f"%{pct}"
         d.text((cx, cy - 14), t, font=f_pct, fill="white", anchor="mm")
         d.text((cx, cy + 50), "İNDİRİM", font=f_lbl, fill="white", anchor="mm")
-
-    out = Image.alpha_composite(img.convert("RGBA"), overlay).convert("RGB")
-    buf = io.BytesIO()
-    out.save(buf, "JPEG", quality=92, optimize=True)
-    return buf.getvalue()
+    return overlay
 
 
 def host_image(data, name):
+    return host_files({name: data}).get(name)
+
+
+def host_files(files):
+    """Dosyalari reponun 'images' dalina koyar ve herkese acik linklerini dondurur ({ad: link}).
+    Dal her seferinde sadece bu dosyalarla yeniden yazilir; repo buyumez."""
+    out = {}
+    if not files:
+        return out
+    first = next(iter(files))
+    url = _host(files)
+    if not url:
+        return out
+    base = url.rsplit("/", 1)[0]
+    for name in files:
+        out[name] = f"{base}/{urllib.parse.quote(name)}"
+    return out
+
+
+def _host(files):
     """Gorseli reponun 'images' dalina koyar ve herkese acik linkini dondurur.
     Instagram gorseli bu linkten indirir. Repo herkese acik olmali.
     Dal her seferinde sadece son gorselle yeniden yazilir; repo buyumez."""
@@ -484,7 +539,7 @@ def host_image(data, name):
     repo = os.environ.get("GITHUB_REPOSITORY")
     root = os.path.dirname(os.path.abspath(__file__))
     if not repo or not os.path.isdir(os.path.join(root, ".git")):
-        print("UYARI: GitHub disinda calisiyor; fiyat etiketli gorsel yayinlanamadi.")
+        print("UYARI: GitHub disinda calisiyor; dosya yayinlanamadi (sadece GitHub uzerinde calisir).")
         return None
     tmp = tempfile.mkdtemp(prefix="rm-img-")
     shutil.rmtree(tmp)
@@ -495,9 +550,10 @@ def host_image(data, name):
         git("worktree", "add", "--detach", tmp, "HEAD")
         git("checkout", "--orphan", "rm-images-tmp", cwd=tmp)
         git("rm", "-rf", "-q", ".", cwd=tmp)
-        with open(os.path.join(tmp, name), "wb") as f:
-            f.write(data)
-        git("add", name, cwd=tmp)
+        for fname, data in files.items():
+            with open(os.path.join(tmp, fname), "wb") as f:
+                f.write(data)
+        git("add", "-A", cwd=tmp)
         git("-c", "user.name=instagram-bot", "-c", "user.email=bot@users.noreply.github.com",
             "commit", "-q", "-m", "story gorseli", cwd=tmp)
         git("push", "-f", "-q", "origin", "rm-images-tmp:images", cwd=tmp)
@@ -508,10 +564,11 @@ def host_image(data, name):
         subprocess.run(["git", "worktree", "remove", "--force", tmp], cwd=root, capture_output=True)
         subprocess.run(["git", "branch", "-D", "rm-images-tmp"], cwd=root, capture_output=True)
 
+    name = next(iter(files))
     url = f"https://raw.githubusercontent.com/{repo}/images/{urllib.parse.quote(name)}"
     for _ in range(18):                      # en fazla ~90 sn: link erisilebilir olana kadar bekle
         try:
-            if http_get(url, max_bytes=4, timeout=20)[:2] == b"\xff\xd8":
+            if http_get(url, max_bytes=4, timeout=20):
                 return url
         except urllib.error.HTTPError as e:
             if e.code == 404 and _ == 3:
@@ -542,11 +599,622 @@ def story_with_badge(p, base_url, src):
     return url
 
 
+# ---------------------------------------------------------------- reels videosu
+FPS = 30
+RW, RH = 1080, 1920
+
+
+def ffmpeg_exe():
+    import shutil
+    exe = shutil.which("ffmpeg")
+    if exe:
+        return exe
+    import subprocess
+    print("ffmpeg kuruluyor...")
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "imageio-ffmpeg"], check=True)
+    import imageio_ffmpeg
+    return imageio_ffmpeg.get_ffmpeg_exe()
+
+
+def sharp_sources(p, n=2):
+    """Bulanik olmayacak kadar buyuk ilk n kaynak gorsel."""
+    need, out = min_width(), []
+    for img in candidate_images(p, limit=8):
+        size = source_size(img)
+        if size and size[0] >= need and img not in out:
+            out.append(img)
+            if len(out) >= n:
+                break
+    return out
+
+
+def load_frame_image(src):
+    """Kaynagi 1080x1920 (9:16) doldurulmus RGB goruntuye cevirir (wsrv akilli kirpma, olmazsa yerel kirpma)."""
+    import io
+    Image, _, _, ImageOps = pil()
+    for url in (wsrv(src, RW, RH, "cover"), src):
+        try:
+            img = Image.open(io.BytesIO(http_get(url, timeout=60))).convert("RGB")
+            if img.size != (RW, RH):
+                img = ImageOps.fit(img, (RW, RH), centering=(0.5, 0.4))
+            return img
+        except Exception as e:
+            print(f"  - gorsel alinamadi ({e}): {url[:90]}")
+    return None
+
+
+def text_card(lines, bg=None, base=None, dim=0.55):
+    """Acilis/kapanis karesi. lines: [(metin, yazi_tipi, boyut, renk)]"""
+    Image, ImageDraw, _, _ = pil()
+    from PIL import ImageEnhance
+    if base is not None:
+        img = ImageEnhance.Brightness(base).enhance(dim).convert("RGB")
+    else:
+        img = Image.new("RGB", (RW, RH), bg or (200, 16, 46))
+    d = ImageDraw.Draw(img)
+    fonts = [(t, font(k, sz), col) for t, k, sz, col in lines]
+    heights = [f.getbbox("ÜĞg")[3] + 26 for _, f, _ in fonts]
+    y = (RH - sum(heights)) // 2
+    for (t, f, col), h in zip(fonts, heights):
+        while d.textlength(t, font=f) > RW - 120 and len(t) > 4:
+            t = t[:-2].rstrip() + "…"
+        d.text((RW // 2, y + h // 2), t, font=f, fill=col, anchor="mm")
+        y += h
+    return img
+
+
+def ease(t):
+    t = max(0.0, min(1.0, t))
+    return t * t * (3 - 2 * t)
+
+
+def motion(img, t, kind, amount=0.10):
+    """Kamera hareketi: zin, zout, left, right, up, down."""
+    Image = pil()[0]
+    t = ease(t)
+    if kind in ("zin", "zout"):
+        z = 1 + amount * (t if kind == "zin" else 1 - t)
+        w, h = int(RW / z), int(RH / z)
+        x, y = (RW - w) // 2, int((RH - h) * 0.42)
+    else:
+        z = 1 + amount
+        w, h = int(RW / z), int(RH / z)
+        mx, my = RW - w, RH - h
+        x, y = mx // 2, int(my * 0.42)
+        if kind == "left":
+            x = int(mx * (1 - t))
+        elif kind == "right":
+            x = int(mx * t)
+        elif kind == "up":
+            y = int(my * (1 - t))
+        elif kind == "down":
+            y = int(my * t)
+    return img.crop((x, y, x + w, y + h)).resize((RW, RH), Image.BILINEAR)
+
+
+def vignette_layer(strength=0.38):
+    Image = pil()[0]
+    g = Image.radial_gradient("L").resize((RW, RH))          # merkez 0, kenar 255
+    alpha = g.point(lambda v: int(max(0, v - 90) * strength * 255 / 165))
+    layer = Image.new("RGBA", (RW, RH), (0, 0, 0, 0))
+    layer.putalpha(alpha)
+    return layer
+
+
+def draw_text_layer(frame, items):
+    """items: [(metin, yazi_tipi, boyut, renk, (x, y), anchor, opaklik 0-1, harf_araligi)]"""
+    Image, ImageDraw, _, _ = pil()
+    layer = Image.new("RGBA", (RW, RH), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    for txt, kind, size, col, (x, y), anchor, op, track in items:
+        if op <= 0:
+            continue
+        f = font(kind, size)
+        while size > 24 and d.textlength(txt, font=f) + track * max(len(txt) - 1, 0) > RW - 90:
+            size = int(size * 0.92)                       # sigmayan yaziyi kucult
+            f = font(kind, size)
+        a = int(255 * max(0.0, min(1.0, op)))
+        col = (col if isinstance(col, tuple) else (255, 255, 255))[:3] + (a,)
+        if track:
+            widths = [d.textlength(ch, font=f) for ch in txt]
+            total = sum(widths) + track * (len(txt) - 1)
+            cx = x - total / 2 if anchor[0] == "m" else (x - total if anchor[0] == "r" else x)
+            for ch, w_ in zip(txt, widths):
+                d.text((cx, y), ch, font=f, fill=col, anchor="l" + anchor[1])
+                cx += w_ + track
+        else:
+            d.text((x, y), txt, font=f, fill=col, anchor=anchor)
+    return Image.alpha_composite(frame.convert("RGBA"), layer).convert("RGB")
+
+
+def transition(kind, a, out_fr, in_fr):
+    Image = pil()[0]
+    a = ease(a)
+    if kind == "slide":
+        fr = Image.new("RGB", (RW, RH))
+        off = int(RW * a)
+        fr.paste(out_fr, (-off, 0))
+        fr.paste(in_fr, (RW - off, 0))
+        return fr
+    if kind == "flash":
+        white = Image.new("RGB", (RW, RH), (255, 255, 255))
+        return Image.blend(out_fr, white, a * 2) if a < 0.5 else Image.blend(white, in_fr, (a - 0.5) * 2)
+    if kind == "zoom":
+        z = 1 + 0.25 * a
+        w, h = int(RW / z), int(RH / z)
+        big = out_fr.crop(((RW - w) // 2, (RH - h) // 2, (RW + w) // 2, (RH + h) // 2)).resize((RW, RH), Image.BILINEAR)
+        return Image.blend(big, in_fr, a)
+    if kind == "fade":
+        return Image.blend(out_fr, in_fr, a)
+    return out_fr if a < 0.5 else in_fr                       # "cut"
+
+
+REELS_TITLES = ["YENİ FAVORİLERİN", "SEZONUN SEÇKİSİ", "RAHATLIK ZAMANI", "BU HAFTA NE GİYSEK?", "STİL NOTLARI"]
+REELS_WORD_SETS = ["RAHAT.|ŞIK.|SENİN.", "KONFOR.|STİL.|SEN.", "YUMUŞAK.|ZAMANSIZ.|RAHAT.", "GÜNDÜZ.|GECE.|HER AN."]
+REELS_STYLES = {
+    "sinematik": "Sinematik: yavas kamera hareketleri, kolaj ve kelime vuruslari",
+    "editoryal": "Editoryal: dergi sayfasi gibi cerceveli kareler, numarali urunler",
+    "ritim": "Ritim: cok hizli kesmeler, flaslar ve marka renginde kelime patlamalari",
+    "kolaj": "Kolaj: bolunmus ekranlar ve 2x2 izgarada bulusan urunler",
+}
+
+
+def pan_region(img, W, H, t, direction, zoom=1.08):
+    """1080x1920 goruntuden W x H oraninda bir bolgeyi kaydirarak alir."""
+    Image = pil()[0]
+    s = min(RW / W, RH / H) / zoom
+    rw, rh = int(W * s), int(H * s)
+    mx, my = RW - rw, RH - rh
+    e = ease(t)
+    x, y = mx // 2, int(my * 0.42)
+    if direction == "up":
+        y = int(my * (1 - e))
+    elif direction == "down":
+        y = int(my * e)
+    elif direction == "left":
+        x = int(mx * (1 - e))
+    elif direction == "right":
+        x = int(mx * e)
+    return img.crop((x, y, x + rw, y + rh)).resize((W, H), Image.BILINEAR)
+
+
+def build_sinematik(c):
+    Image, ImageOps, ImageEnhance, ImageFilter = c["Image"], c["ImageOps"], c["ImageEnhance"], c["ImageFilter"]
+    shots, firsts, brand, vig = c["shots"], c["firsts"], c["brand"], c["vig"]
+    segs = []
+    base0 = ImageEnhance.Brightness(shots[0][0]).enhance(0.55)
+
+    def intro(t):
+        fr = motion(base0, t, "zout", 0.14)
+        return draw_text_layer(fr, [
+            (c["title"], "bold", 92, (255, 255, 255), (RW // 2, RH // 2 - 30 + int(70 * (1 - ease(t / 0.45)))), "mm", t / 0.45, 0),
+            (c["sub"], "medium", 40, (255, 255, 255), (RW // 2, RH // 2 + 70), "mm", (t - 0.35) / 0.4, 14)])
+    segs.append((intro, 1.5, "zoom"))
+    moves = ["zin", "left", "zout", "up", "right", "zin", "down", "zout"]
+    trans = ["cut", "slide", "flash", "fade", "cut", "slide", "fade", "flash"]
+    collage_at = min(4, len(shots)) if len(firsts) >= 3 else -1
+    for i, (img, p) in enumerate(shots):
+        mv = moves[i % len(moves)]
+        segs.append((lambda t, img=img, mv=mv: c["vig_on"](motion(img, t, mv)), c["shot"], trans[i % len(trans)]))
+        if i + 1 == collage_at:
+            pw = (RW - 16) // 3
+            panels = [ImageOps.fit(im_, (pw, RH), centering=(0.5, 0.4)) for im_, _ in firsts[:3]]
+
+            def collage(t, panels=panels, pw=pw):
+                fr = Image.new("RGB", (RW, RH), (255, 255, 255))
+                for k, pn in enumerate(panels):
+                    a = ease((t - k * 0.12) / 0.35)
+                    y = int(RH * (1 - a)) if k % 2 == 0 else int(-RH * (1 - a))
+                    fr.paste(pn.crop((0, int(40 * t), pw, RH)).resize((pw, RH)), (k * (pw + 8), y))
+                return fr
+            segs.append((collage, 1.8, "flash"))
+    words = c["words"]
+    blur_bg = ImageEnhance.Brightness(shots[-1][0].filter(ImageFilter.GaussianBlur(28))).enhance(0.6)
+    per = 0.5
+
+    def wordcard(t):
+        T = t * per * len(words)
+        k = min(int(T / per), len(words) - 1)
+        lt = (T - k * per) / per
+        return draw_text_layer(motion(blur_bg, t, "zin", 0.06), [
+            (words[k], "bold", int(150 * (1.15 - 0.15 * ease(lt / 0.5))), (255, 255, 255), (RW // 2, RH // 2), "mm", lt / 0.25, 0)])
+    if words:
+        segs.append((wordcard, per * len(words), "slide"))
+    segs.append((outro_card(brand, (255, 255, 255)), 2.2, None))
+    return segs
+
+
+def outro_card(bg, fg, sub_col=None):
+    Image = pil()[0]
+    sub_col = sub_col or tuple(min(255, int(v * 0.85 + 255 * 0.15)) for v in fg)
+
+    def outro(t):
+        fr = Image.new("RGB", (RW, RH), bg)
+        return draw_text_layer(fr, [
+            ("RELAX MODE", "bold", 112, fg, (RW // 2, RH // 2 - 40), "mm", t / 0.35, int(4 + 16 * ease(t / 0.8))),
+            ("relaxmode.com.tr", "medium", 46, sub_col, (RW // 2, RH // 2 + 80), "mm", (t - 0.35) / 0.4, 0),
+            ("Ürünler profildeki linkte", "medium", 38, sub_col, (RW // 2, RH // 2 + 150), "mm", (t - 0.55) / 0.4, 0)])
+    return outro
+
+
+def build_editoryal(c):
+    Image, ImageDraw = c["Image"], c["ImageDraw"]
+    shots, brand = c["shots"], c["brand"]
+    paper, ink = (246, 241, 233), (30, 26, 24)
+    FW, FH = 900, 1420
+    fx, fy = (RW - FW) // 2, 250
+    segs = []
+
+    def intro(t):
+        fr = Image.new("RGB", (RW, RH), paper)
+        words = c["title"].split()
+        items = []
+        for k, w_ in enumerate(words[:3]):
+            a = (t - k * 0.18) / 0.4
+            items.append((w_, "bold", 120, ink, (110, 760 + k * 150 + int(40 * (1 - ease(a)))), "ls", a, 0))
+        items.append((c["sub"], "medium", 36, brand, (114, 760 + min(len(words), 3) * 150 + 10), "ls", (t - 0.5) / 0.4, 12))
+        d = ImageDraw.Draw(fr)
+        d.line((110, 560, 110 + int(300 * ease(t / 0.6)), 560), fill=brand, width=8)
+        return draw_text_layer(fr, items)
+    segs.append((intro, 1.7, "slide"))
+    n = len(shots)
+    for i, (img, p) in enumerate(shots):
+        mv = ["zin", "zout"][i % 2]
+
+        def page(t, img=img, p=p, i=i, mv=mv):
+            fr = Image.new("RGB", (RW, RH), paper)
+            inner = motion(img, t, mv, 0.08).resize((FW, FH), Image.BILINEAR)
+            fr.paste(inner, (fx, fy))
+            d = ImageDraw.Draw(fr)
+            d.rectangle((fx - 2, fy - 2, fx + FW + 1, fy + FH + 1), outline=ink, width=2)
+            return draw_text_layer(fr, [
+                (f"{i + 1:02d} / {n:02d}", "medium", 34, ink, (fx, fy - 50), "ls", 1, 6),
+                ("RELAX MODE", "medium", 30, brand, (fx + FW, fy - 50), "rs", 1, 8),
+                (tr_upper(clean_title(p))[:34], "bold", 40, ink, (fx, fy + FH + 90), "ls", t / 0.25, 3)])
+        segs.append((page, c["shot"] + 0.3, "slide" if i % 2 == 0 else "fade"))
+    if c["words"]:
+        words, per = c["words"], 0.55
+
+        def wordcard(t):
+            T = t * per * len(words)
+            k = min(int(T / per), len(words) - 1)
+            lt = (T - k * per) / per
+            fr = Image.new("RGB", (RW, RH), paper)
+            return draw_text_layer(fr, [(words[k], "bold", 150, ink, (RW // 2, RH // 2), "mm", lt / 0.2, int(10 * ease(lt)))])
+        segs.append((wordcard, per * len(words), "fade"))
+    segs.append((outro_card(brand, (255, 255, 255)), 2.2, None))
+    return segs
+
+
+def build_ritim(c):
+    Image, ImageEnhance = c["Image"], c["ImageEnhance"]
+    shots, brand, words = c["shots"], c["brand"], c["words"] or ["RAHAT."]
+    segs = []
+
+    def intro(t):
+        fr = Image.new("RGB", (RW, RH), brand)
+        sc = 1.6 - 0.6 * ease(t / 0.3)
+        return draw_text_layer(fr, [
+            (c["title"], "bold", int(88 * sc), (255, 255, 255), (RW // 2, RH // 2), "mm", t / 0.15, 0),
+            (c["sub"], "medium", 38, (255, 230, 230), (RW // 2, RH // 2 + 110), "mm", (t - 0.4) / 0.2, 14)])
+    segs.append((intro, 1.0, "flash"))
+    dur = max(0.45, c["shot"] * 0.5)
+    wi = 0
+    for i, (img, p) in enumerate(shots):
+        mv = ["zin", "zout"][i % 2]
+        segs.append((lambda t, img=img, mv=mv: c["vig_on"](motion(img, t, mv, 0.18)), dur, ["cut", "flash"][i % 2]))
+        if i % 3 == 2 and wi < len(words):
+            w_ = words[wi]
+            wi += 1
+            dark = ImageEnhance.Brightness(img).enhance(0.35)
+
+            def burst(t, w_=w_, dark=dark):
+                fr = Image.blend(dark, Image.new("RGB", (RW, RH), brand), 0.55)
+                return draw_text_layer(fr, [(w_, "bold", int(170 * (1.25 - 0.25 * ease(t / 0.4))), (255, 255, 255),
+                                             (RW // 2, RH // 2), "mm", 1, 0)])
+            segs.append((burst, 0.45, "cut"))
+    # son: tum urunlerin hizli tekrar kesmesi
+    for k, (img, p) in enumerate(c["firsts"][:4]):
+        segs.append((lambda t, img=img: motion(img, t, "zin", 0.25), 0.28, "cut"))
+    segs.append((outro_card(brand, (255, 255, 255)), 2.0, None))
+    return segs
+
+
+def build_kolaj(c):
+    Image, ImageOps = c["Image"], c["ImageOps"]
+    shots, firsts, brand = c["shots"], c["firsts"], c["brand"]
+    segs = []
+    HH = (RH - 10) // 2
+    base0 = shots[0][0]
+
+    def intro(t):
+        fr = Image.new("RGB", (RW, RH), (255, 255, 255))
+        top = pan_region(base0, RW, HH, t, "left")
+        fr.paste(top, (0, int(-HH * (1 - ease(t / 0.4)))))
+        d_bg = Image.new("RGB", (RW, HH), brand)
+        fr.paste(d_bg, (0, HH + 10 + int(HH * (1 - ease((t - 0.15) / 0.4)))))
+        return draw_text_layer(fr, [
+            (c["title"], "bold", 78, (255, 255, 255), (RW // 2, HH + 10 + HH // 2 - 20), "mm", (t - 0.45) / 0.3, 0),
+            (c["sub"], "medium", 36, (255, 235, 235), (RW // 2, HH + 10 + HH // 2 + 70), "mm", (t - 0.6) / 0.3, 12)])
+    segs.append((intro, 1.6, "slide"))
+    pairs = [shots[i:i + 2] for i in range(0, len(shots), 2)]
+    for j, pr in enumerate(pairs):
+        if len(pr) == 1:
+            pr = pr + [firsts[j % len(firsts)]]
+        (a_img, _), (b_img, _) = pr[0], pr[1]
+
+        def split(t, a_img=a_img, b_img=b_img, j=j):
+            fr = Image.new("RGB", (RW, RH), (255, 255, 255))
+            d1, d2 = (("left", "right") if j % 2 == 0 else ("up", "down"))
+            fr.paste(pan_region(a_img, RW, HH, t, d1), (0, 0))
+            fr.paste(pan_region(b_img, RW, HH, t, d2), (0, HH + 10))
+            return fr
+        segs.append((split, c["shot"] + 0.5, ["slide", "flash", "fade"][j % 3]))
+    grid = [im_ for im_, _ in (firsts * 4)[:4]]
+    GW, GH = (RW - 10) // 2, (RH - 10) // 2
+
+    def grid4(t):
+        fr = Image.new("RGB", (RW, RH), (255, 255, 255))
+        for k, im_ in enumerate(grid):
+            a = ease((t - k * 0.1) / 0.35)
+            x, y = (k % 2) * (GW + 10), (k // 2) * (GH + 10)
+            tile = ImageOps.fit(im_, (GW, GH), centering=(0.5, 0.4))
+            ox = int((-GW if k % 2 == 0 else GW) * (1 - a))
+            fr.paste(tile, (x + ox, y))
+        if c["words"]:
+            fr = draw_text_layer(fr, [(" ".join(w_.rstrip(".") for w_ in c["words"]), "bold", 64, (255, 255, 255),
+                                       (RW // 2, RH // 2), "mm", (t - 0.6) / 0.3, 4)])
+        return fr
+    segs.append((grid4, 2.0, "zoom"))
+    segs.append((outro_card(brand, (255, 255, 255)), 2.2, None))
+    return segs
+
+
+STYLE_BUILDERS = {"sinematik": build_sinematik, "editoryal": build_editoryal, "ritim": build_ritim, "kolaj": build_kolaj}
+
+
+def tr_upper(s):
+    return (s or "").replace("i", "İ").replace("ı", "I").upper()
+
+
+def pick_style(state):
+    allowed = [x.strip() for x in env("REELS_STYLE_LIST", "").split(",") if x.strip() in STYLE_BUILDERS] or list(STYLE_BUILDERS)
+    last = (state or {}).get("last_reels_style")
+    choice = random.choice([s_ for s_ in allowed if s_ != last] or allowed)
+    if state is not None:
+        state["last_reels_style"] = choice
+    return choice
+
+
+def render_reels(products, style=None):
+    """Yaratici Reels: fiyatsiz. Her seferinde farkli kurgu stili, baslik ve kelimeler.
+    products: [(urun, [kaynak gorseller])]. MP4 bytes, kapak JPEG bytes ve sure dondurur."""
+    import io
+    import subprocess
+    import tempfile
+    from PIL import ImageEnhance, ImageFilter
+    Image, ImageDraw, _, ImageOps = pil()
+    state = STATE_REF.get("state")
+    style = style or pick_style(state)
+
+    shots = []
+    for p, srcs in products:
+        for src in srcs:
+            img = load_frame_image(src)
+            if img is not None:
+                shots.append((img, p))
+    if not shots:
+        raise RuntimeError("Reels icin kullanilabilir gorsel yok")
+    firsts = []
+    for img, p in shots:
+        if all(p is not q for _, q in firsts):
+            firsts.append((img, p))
+    vig = vignette_layer()
+
+    def pick(var, pool, key):
+        own = env(var, "")
+        if own:
+            return own
+        last = (state or {}).get(key)
+        ch = random.choice([x for x in pool if x != last] or pool)
+        if state is not None:
+            state[key] = ch
+        return ch
+    title = pick("REELS_TITLE", REELS_TITLES, "last_reels_title")
+    words_raw = pick("REELS_WORDS", REELS_WORD_SETS, "last_reels_words")
+    ctx = {
+        "Image": Image, "ImageDraw": ImageDraw, "ImageOps": ImageOps, "ImageEnhance": ImageEnhance,
+        "ImageFilter": ImageFilter, "shots": shots, "firsts": firsts, "vig": vig,
+        "vig_on": lambda fr: Image.alpha_composite(fr.convert("RGBA"), vig).convert("RGB"),
+        "brand": hex_rgb(env("BRAND_COLOR", "#C8102E")), "shot": float(env("REELS_SHOT", "1.1") or 1.1),
+        "title": title, "sub": env("REELS_SUBTITLE", "") or "RELAX MODE",
+        "words": [w.strip() for w in words_raw.split("|") if w.strip()][:4],
+    }
+    segs = STYLE_BUILDERS[style](ctx)
+    print(f"Reels kurgu stili: {style} · baslik: {title}")
+
+    xf = 0.28
+    total = sum(dur for _, dur, _ in segs)
+    nframes = int(total * FPS)
+    starts, acc = [], 0.0
+    for _, dur, _ in segs:
+        starts.append(acc)
+        acc += dur
+
+    music = None
+    mdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "music")
+    if os.path.isdir(mdir):
+        tracks = [os.path.join(mdir, f) for f in os.listdir(mdir) if f.lower().endswith((".mp3", ".m4a", ".wav"))]
+        music = random.choice(tracks) if tracks else None
+
+    out_path = tempfile.mktemp(suffix=".mp4")
+    cmd = [ffmpeg_exe(), "-y", "-loglevel", "error",
+           "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{RW}x{RH}", "-r", str(FPS), "-i", "-"]
+    if music:
+        print(f"Muzik: {os.path.basename(music)}")
+        cmd += ["-i", music]
+        afilter = f"afade=t=in:st=0:d=0.4,afade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5"
+    else:
+        cmd += ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
+        afilter = "anull"
+    cmd += ["-filter:a", afilter, "-map", "0:v", "-map", "1:a", "-t", f"{total:.2f}",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
+            "-profile:v", "high", "-c:a", "aac", "-b:a", "128k", "-ar", "44100",
+            "-movflags", "+faststart", out_path]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    cover = None
+    try:
+        for i in range(nframes):
+            t = i / FPS
+            k = max(j for j, st in enumerate(starts) if st <= t)
+            gen, dur, tr = segs[k]
+            local = min((t - starts[k]) / dur, 1.0)
+            fr = gen(local)
+            if tr and tr != "cut" and k + 1 < len(segs) and t > starts[k] + dur - min(xf, dur / 2):
+                x_ = min(xf, dur / 2)
+                fr = transition(tr, (t - (starts[k] + dur - x_)) / x_, fr, segs[k + 1][0](0.0))
+            if cover is None and k == 1 and local > 0.4:
+                cover = fr.copy()
+            proc.stdin.write(fr.tobytes())
+        proc.stdin.close()
+        if proc.wait() != 0:
+            raise RuntimeError("ffmpeg video olusturamadi")
+    except BrokenPipeError:
+        proc.wait()
+        raise RuntimeError("ffmpeg beklenmedik sekilde kapandi")
+    with open(out_path, "rb") as f:
+        video = f.read()
+    os.remove(out_path)
+    buf = io.BytesIO()
+    (cover or shots[0][0]).save(buf, "JPEG", quality=90)
+    print(f"Reels videosu hazir: {total:.1f} sn, {len(video) / 1e6:.1f} MB, {len(shots)} cekim")
+    return video, buf.getvalue(), total
+
+
+REELS_OPENERS = [
+    "Günün favorileri sizlerle ✨",
+    "Bu haftanın en sevilenleri 🤍",
+    "Kaçırmamanız gereken parçalar 🔥",
+    "Yeni favorinizi seçin 💫",
+    "Rahatlık ve şıklık bir arada 🌿",
+]
+
+
+def reels_caption(items):
+    custom = split_lines(env("REELS_OPENERS", ""))
+    if env("OPENERS", "").strip() == "-":
+        opener = ""
+    else:
+        opts = custom or REELS_OPENERS
+        last = (STATE_REF.get("state") or {}).get("last_reels_opener")
+        opener = random.choice([o for o in opts if o != last] or opts)
+        if STATE_REF.get("state") is not None:
+            STATE_REF["state"]["last_reels_opener"] = opener
+    nums = ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣", "6️⃣"]
+    lines = ([opener, ""] if opener else [])
+    for i, p in enumerate(items):
+        price, sale = parse_price(p.get("price")), parse_price(p.get("sale_price"))
+        final = sale if (price and sale and sale < price) else price
+        code = product_code(p)
+        txt = f"{nums[i] if i < len(nums) else '•'} {clean_title(p)}"
+        if final:
+            txt += f" – {tl(final)} TL"
+        if code:
+            txt += f" (Kod: {code})"
+        lines.append(txt)
+    cta = env("CTA_TEXT", "Satın almak için profildeki linke tıklayın 👆")
+    lines += ["", f"🛍️ {cta}"]
+    seen, tags = set(), []
+    pool = env("HASHTAGS", "#relaxmode").split() + ["#reels"]
+    for p in items:
+        pool += category_tags(p)
+    for t in pool:
+        t = t if t.startswith("#") else "#" + t
+        if tr_lower(t) not in seen and len(tags) < 30:
+            seen.add(tr_lower(t))
+            tags.append(t)
+    lines += ["", " ".join(tags)]
+    return "\n".join(lines)[:2200]
+
+
+def publish_reels(ig_user, token, video, caption, thumb_ms=2500):
+    c = graph("POST", f"{ig_user}/media", {
+        "media_type": "REELS", "upload_type": "resumable", "caption": caption,
+        "share_to_feed": "true", "thumb_offset": str(thumb_ms), "access_token": token})
+    uri = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{GRAPH_VERSION}/{c['id']}"
+    req = urllib.request.Request(uri, data=video, method="POST", headers={
+        "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(video)),
+        "User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            r.read()
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Video yuklenemedi ({e.code}): {e.read().decode(errors='replace')[:300]}") from None
+    for _ in range(60):                       # video isleme birkac dakika surebilir
+        st = graph("GET", c["id"], {"fields": "status_code,status", "access_token": token})
+        code = st.get("status_code")
+        if code == "FINISHED":
+            break
+        if code in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram videoyu isleyemedi: {st.get('status', code)}")
+        time.sleep(10)
+    else:
+        raise RuntimeError("Instagram videoyu zamaninda isleyemedi")
+    return graph("POST", f"{ig_user}/media_publish", {"creation_id": c["id"], "access_token": token})["id"]
+
+
+def run_reels(products, state, dry, ig_user, token):
+    k = KEYS["reels"]
+    want = max(2, min(6, int(env("REELS_COUNT", "4") or 4)))
+    chosen = []
+    for attempt in range(2):
+        for p in pick_candidates(products, state, "reels"):
+            if len(chosen) >= want:
+                break
+            srcs = sharp_sources(p, 2)
+            if not srcs:
+                state.setdefault(k["skipped"], {})[group_key(p)] = "net gorsel yok"
+                continue
+            chosen.append((p, srcs))
+        if chosen or not state.get(k["posted"]):
+            break
+        state[k["posted"]] = []
+    if not chosen:
+        return 0
+    print("Reels urunleri: " + ", ".join(clean_title(p) for p, _ in chosen))
+    video, cover, total = render_reels(chosen)
+    caption = reels_caption([p for p, _ in chosen])
+    print("\n================ REELS ACIKLAMASI ================")
+    print(caption)
+    print("==================================================\n")
+    stamp = int(time.time())
+    hosted = host_files({f"reels-{stamp}.jpg": cover, f"reels-{stamp}.mp4": video})
+    info = {
+        "type": "reels", "id": ",".join(str(p["id"]) for p, _ in chosen),
+        "title": " · ".join(clean_title(p) for p, _ in chosen), "caption": caption,
+        "image": hosted.get(f"reels-{stamp}.jpg", ""), "video": hosted.get(f"reels-{stamp}.mp4", ""),
+        "category": " > ".join(cat_parts(chosen[0][0])), "link": chosen[0][0].get("link", ""),
+        "style": state.get("last_reels_style", ""),
+        "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    }
+    if dry:
+        print("DRY_RUN acik: Reels paylasilmadi.")
+        state.setdefault("preview", []).append(info)
+        return len(chosen)
+    info["media_id"] = publish_reels(ig_user, token, video, caption)
+    print(f"Reels paylasildi. Medya kimligi: {info['media_id']}")
+    for p, _ in chosen:
+        state.setdefault(k["posted"], []).append(group_key(p))
+    state.setdefault("history", []).append(info)
+    return len(chosen)
+
+
 # ---------------------------------------------------------------- urun secimi
 # Post ve story'ler urunleri birbirinden bagimsiz sirayla dolasir.
 KEYS = {
     "post":  {"posted": "posted",       "skipped": "skipped"},
     "story": {"posted": "story_posted", "skipped": "story_skipped"},
+    "reels": {"posted": "reels_posted", "skipped": "reels_skipped"},
 }
 
 
@@ -711,7 +1379,7 @@ def _json_var(name):
 def selected_categories(mode):
     """Oncelik: sadece bugun icin secim > haftalik plan > sabit secim > tum urunler.
     Story ve post icin ayri: STORY_TODAY/STORY_PLAN ve POST_TODAY/POST_PLAN."""
-    prefix = "STORY" if mode == "story" else "POST"
+    prefix = {"story": "STORY", "reels": "REELS"}.get(mode, "POST")
     day = story_day()
     today = _json_var(f"{prefix}_TODAY")
     if today and today.get("date") == day.date().isoformat():
@@ -811,22 +1479,89 @@ def fabric(p):
     return ""
 
 
-DEFAULT_OPENERS = [
+# Urun turune gore hazir acilis cumleleri (kategori adinda gecen kelimeye gore)
+OPENER_GROUPS = [
+    (("pijama", "gecelik", "sabahlık", "sabahlik", "ev giyim", "lounge"), [
+        "Evde rahatlığın keyfini çıkarın 🌙",
+        "Tatlı rüyalar burada başlar 💤",
+        "Evde de şık olmak mümkün 🏡",
+        "Günün yorgunluğunu atmanın en rahat yolu 🤍",
+    ]),
+    (("eşofman", "esofman", "tayt", "spor", "sweat", "jogger"), [
+        "Spordan sokağa, gün boyu konfor 👟",
+        "Hareket özgürlüğü sizde 💪",
+        "Rahatlıktan ödün vermeyenlere 🌿",
+        "Gün boyu yanınızda olacak bir parça ✨",
+    ]),
+    (("elbise", "etek", "tunik"), [
+        "Bu sezonun favorisi geldi ✨",
+        "Şıklığın en rahat hali 💫",
+        "Her ortama yakışan bir parça 🤍",
+        "Gardırobunuza yakışacak yeni parça 💫",
+    ]),
+    (("atlet", "fanila", "külot", "kulot", "boxer", "slip", "iç giyim", "ic giyim", "sütyen", "body", "çorap"), [
+        "Gün boyu nefes alan konfor 🌿",
+        "Temel parçaların en rahatı 🤍",
+        "Konforu sevenler için 🌿",
+        "Her gün giyeceğiniz o parça ✨",
+    ]),
+    (("bikini", "mayo", "plaj"), [
+        "Yaz geldi, hazır mısınız? ☀️",
+        "Tatil valizinin yıldızı 🌊",
+    ]),
+]
+GENERIC_OPENERS = [
     "Rahatlığın yeni adı 🤍",
-    "Bu sezonun favorisi geldi ✨",
-    "Evde de şık olmak mümkün 🏡",
+    "Yeni favoriniz olabilir ✨",
     "Konforu sevenler için 🌿",
     "Gardırobunuza yakışacak yeni parça 💫",
-    "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
 ]
+DISCOUNT_OPENERS = [
+    "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
+    "Bu fiyata kaçmaz 🔥",
+    "İndirim fırsatını kaçırmayın 🛍️",
+]
+DEFAULT_OPENERS = GENERIC_OPENERS          # geriye donuk uyumluluk
 STATE_REF = {}   # build_caption'in son kullanilan cumleyi hatirlamasi icin
 
 
-def pick_opener():
-    raw = env("OPENERS", "")
-    if raw.strip() == "-":
+def split_lines(text):
+    return [x.strip() for x in re.split(r"\n|\|", text or "") if x.strip()]
+
+
+def opener_options(p):
+    """Oncelik: panelde kategoriye yazilan cumleler > paneldeki genel cumleler >
+    urun turune gore hazir cumleler. Hazir cumlelerde yuksek indirimde fiyat vurgusu da eklenir."""
+    parts = cat_parts(p)
+    try:
+        custom = json.loads(env("CATEGORY_OPENERS", "") or "{}")
+        custom = {norm(k): v for k, v in custom.items()} if isinstance(custom, dict) else {}
+    except json.JSONDecodeError:
+        custom = {}
+    for i in range(len(parts), 0, -1):
+        opts = split_lines(custom.get(norm(" > ".join(parts[:i])), ""))
+        if opts:
+            return opts
+    general = split_lines(env("OPENERS", ""))
+    if general:
+        return general
+    text = norm(" ".join(parts) + " " + p.get("title", ""))
+    opts = []
+    for keys, lines in OPENER_GROUPS:
+        if any(k in text for k in keys):
+            opts = list(lines)
+            break
+    opts = opts or list(GENERIC_OPENERS)
+    price, sale = parse_price(p.get("price")), parse_price(p.get("sale_price"))
+    if price and sale and sale < price and (price - sale) / price >= 0.3:
+        opts += DISCOUNT_OPENERS[:2]
+    return opts
+
+
+def pick_opener(p=None):
+    if env("OPENERS", "").strip() == "-":
         return ""
-    options = [x.strip() for x in raw.splitlines() if x.strip()] or DEFAULT_OPENERS
+    options = opener_options(p or {})
     state = STATE_REF.get("state")
     last = state.get("last_opener") if state is not None else None
     pool = [o for o in options if o != last] or options
@@ -868,7 +1603,7 @@ def category_tags(p):
 def build_caption(p):
     title = clean_title(p)
     price, sale = parse_price(p.get("price")), parse_price(p.get("sale_price"))
-    opener = pick_opener()
+    opener = pick_opener(p)
     lines = ([opener, ""] if opener else []) + [f"✨ {title}"]
     if price and sale and sale < price and env("SHOW_DISCOUNT", "1") == "0":
         lines.append(f"💰 {tl(sale)} TL")
@@ -928,11 +1663,14 @@ def detect_mode():
     """MODE (elle calistirma) yoksa, zamanlamadan anlar:
     dakikasi 1 olan zamanlama (ornek "1 7-21 * * *") story, digerleri post."""
     mode = env("MODE", "").lower()
-    if mode in ("post", "story"):
+    if mode in ("post", "story", "reels"):
         return mode
     sched = env("SCHEDULE", "")
-    if sched and sched.split()[0] == "1":
+    minute = sched.split()[0] if sched else ""
+    if minute == "1":
         return "story"
+    if minute == "2":
+        return "reels"
     return "post"
 
 
@@ -946,7 +1684,7 @@ def main():
         token = env("ACCESS_TOKEN", required=True)
     per_run = 1 if mode == "story" else int(env("POSTS_PER_RUN", "1"))
     also_story = mode == "post" and env("POST_STORY", "0") == "1"
-    print(f"Calisma turu: {'STORY' if mode == 'story' else 'POST'}" + (" (test)" if dry else ""))
+    print(f"Calisma turu: {mode.upper()}" + (" (test)" if dry else ""))
 
     print(f"XML indiriliyor: {feed_url}")
     products = parse_feed(http_get(feed_url, timeout=120))
@@ -962,6 +1700,25 @@ def main():
         state["preview"] = []
     k = KEYS[mode]
     done = 0
+    if mode == "reels":
+        manual = env("MODE", "") != ""
+        every = max(1, int(env("REELS_EVERY_DAYS", "2") or 2))
+        last = state.get("last_reels_day")
+        today = now_tr().date()
+        if not manual and last:
+            gap = (today - datetime.fromisoformat(last).date()).days
+            if gap < every:
+                print(f"Reels {every} gunde bir paylasiliyor; son Reels {gap} gun once. Bugun atlandi.")
+                save_state(state)
+                return
+        done = run_reels(products, state, dry, ig_user, token)
+        if done and not dry:
+            state["last_reels_day"] = today.isoformat()
+        save_state(state)
+        if not done:
+            sys.exit("HATA: Reels icin uygun urun bulunamadi.")
+        print(f"Bitti: Reels ({done} urun).")
+        return
     for attempt in range(2):
         candidates = pick_candidates(products, state, mode)
         print(f"Paylasilabilecek aday urun grubu: {len(candidates)}")
