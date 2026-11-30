@@ -127,6 +127,18 @@
       "style": "ritim",
       "at": "2026-11-30T17:09:10+00:00",
       "media_id": "18128968894686662"
+    },
+    {
+      "type": "story",
+      "id": "4937",
+      "title": "Kadın Lacivert Waffle Göğüs Cepli Uzunkol Pijama Takımı - 8980-2R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4937-1796061245.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-lacivert-waffle-gogus-cepli-uzun-c1-898.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-lacivert-waffle-gogus-cepli-uzunkol-pijama-takimi-8980-2r",
+      "caption": "",
+      "at": "2026-11-30T17:54:08+00:00",
+      "media_id": "18132476795485114"
     }
   ],
   "preview": [
@@ -406,7 +418,7 @@
     ],
     [
       "%70'E VARAN İNDİRİMLİ ÜRÜNLER",
-      145,
+      143,
       "site"
     ],
     [
@@ -466,7 +478,7 @@
     ],
     [
       "Kadın",
-      141,
+      139,
       "xml"
     ],
     [
@@ -521,12 +533,12 @@
     ],
     [
       "Kadın > Pantolon",
-      8,
+      7,
       "xml"
     ],
     [
       "Kadın > Pijama Takım",
-      37,
+      36,
       "xml"
     ],
     [
@@ -582,12 +594,10 @@
     "p-185",
     "p-598",
     "p-204",
-    "p-369"
+    "p-369",
+    "p-581"
   ],
-  "story_skipped": {
-    "p-232": "uygun gorsel yok",
-    "p-235": "uygun gorsel yok"
-  },
+  "story_skipped": {},
   "last_opener": "Gardırobunuza yakışacak yeni parça 💫",
   "last_reels_style": "sinematik",
   "last_reels_title": "RAHATLIK ZAMANI",
