@@ -994,8 +994,8 @@ def render_reels(products, style=None):
     import io
     import subprocess
     import tempfile
+    Image, ImageDraw, _, ImageOps = pil()          # once Pillow'u yukle/kur
     from PIL import ImageEnhance, ImageFilter
-    Image, ImageDraw, _, ImageOps = pil()
     state = STATE_REF.get("state")
     style = style or pick_style(state)
 
@@ -1189,6 +1189,8 @@ def publish_reels(ig_user, token, video, caption, thumb_ms=2500):
 
 
 def run_reels(products, state, dry, ig_user, token):
+    pil()                                            # gorsel isleme kutuphanesini en basta hazirla
+    ffmpeg_exe()                                     # video kodlayiciyi en basta hazirla
     k = KEYS["reels"]
     want = max(2, min(6, int(env("REELS_COUNT", "4") or 4)))
     chosen = []
