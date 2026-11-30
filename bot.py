@@ -37,7 +37,7 @@ Ayarlar ortam degiskenleriyle verilir (GitHub'da "Secrets" ve "Variables"):
   CATEGORY_OPENERS: Kategoriye ozel acilis cumleleri (JSON): {"Kadın > Eşofman Altı": "cumle 1 | cumle 2"}
   AUTO_TAGS       : "0" ise kategoriden otomatik hashtag uretilmez (vars. 1)
   CATEGORY_TAGS   : Kategoriye ozel hashtag'ler (JSON): {"Kadın > Elbise": "#elbise #kadınelbise"}
-  MIN_WIDTH       : Paylasilacak kaynak gorselin en az genisligi, piksel (vars. 720).
+  MIN_WIDTH       : Paylasilacak kaynak gorselin en az genisligi, piksel (vars. 600).
                     Daha kucuk gorseller bulanik gorunecegi icin hic paylasilmaz.
   STORY_CATEGORIES: Story'lerin secilecegi kategoriler, "||" ile ayrilmis
                     (ornek "Kadın > Elbise||Erkek"). Bos ise tum urunler.
@@ -254,9 +254,9 @@ def source_size(url):
 
 def min_width():
     try:
-        return int(env("MIN_WIDTH", "720"))
+        return int(env("MIN_WIDTH", "600"))
     except ValueError:
-        return 720
+        return 600
 
 
 def sharp_source(p):
@@ -1411,7 +1411,7 @@ def run_reels(products, state, dry, ig_user, token):
                 break
             srcs = sharp_sources(p, 2)
             if not srcs:
-                state.setdefault(k["skipped"], {})[group_key(p)] = "net gorsel yok"
+                mark_skipped(state, k["skipped"], p, "net gorsel yok")
                 continue
             chosen.append((p, srcs))
         if chosen or not state.get(k["posted"]):
@@ -1648,6 +1648,36 @@ def in_categories(p, cats):
     return False
 
 
+SKIP_DAYS = 3
+
+
+def mark_skipped(state, key, p, reason):
+    state.setdefault(key, {})[group_key(p)] = {
+        "reason": reason, "title": clean_title(p),
+        "at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+
+
+def active_skips(state, key):
+    """Gorseli yetersiz diye atlanan urunler 3 gun sonra yeniden denenir
+    (bu surede sitedeki fotograf degismis olabilir). Eski bicimdeki kayitlar hemen yeniden denenir."""
+    out, now, keep = {}, datetime.now(timezone.utc), {}
+    for g, v in (state.get(key) or {}).items():
+        if isinstance(v, dict) and v.get("reason") == "manuel":
+            out[g] = keep[g] = v
+            continue
+        if isinstance(v, str) and v == "manuel":
+            out[g] = keep[g] = v
+            continue
+        try:
+            fresh = isinstance(v, dict) and (now - datetime.fromisoformat(v["at"])) < timedelta(days=SKIP_DAYS)
+        except (KeyError, ValueError):
+            fresh = False
+        if fresh:
+            out[g] = keep[g] = v
+    state[key] = keep
+    return out
+
+
 def pick_candidates(products, state, mode):
     """Her urun grubundan (bedenler/renkler) tek temsilci; stokta; paylasilmamis;
     secili kategorilerde. Once indirimdekiler, sonra digerleri; rastgele sira."""
@@ -1665,7 +1695,7 @@ def pick_candidates(products, state, mode):
         else:
             print(f"UYARI: Secili kategorilerde ({', '.join(cats)}) stokta urun yok; tum urunlerden seciliyor.")
     posted = set(state.get(k["posted"], []))
-    skipped = state.get(k["skipped"], {})
+    skipped = active_skips(state, k["skipped"])
     pool = [p for g, p in groups.items() if g not in posted and g not in skipped]
     if not pool and groups:
         print("Bu urunlerin hepsi paylasildi; bu urunler icin liste sifirlaniyor ve basa donuluyor.")
@@ -1980,7 +2010,7 @@ def post_from(candidates, state, mode, per_run, dry, also_story, ig_user, token)
             break
         image = choose_story_image(p) if mode == "story" else choose_image(p)
         if not image:
-            state.setdefault(k["skipped"], {})[group_key(p)] = "uygun gorsel yok"
+            mark_skipped(state, k["skipped"], p, "uygun gorsel yok")
             continue
 
         caption = build_caption(p) if mode == "post" else ""
