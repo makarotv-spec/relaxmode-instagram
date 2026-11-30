@@ -39,13 +39,13 @@
   "preview": [
     {
       "type": "story",
-      "id": "5064",
-      "title": "Kadın Yeni Yıl Temalı Pembe Yumoş Viskon Pijama Takım - 30211R",
-      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-yeni-yil-temali-pembe-yumos-visk--45ad9.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "category": "Kadın > Pijama Takım",
-      "link": "https://www.relaxmode.com.tr/kadin-yeni-yil-temali-pembe-yumos-viskon-pijama-takim-30211r",
+      "id": "2446",
+      "title": "Kadın Kadife Elbise - 45209",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kadife-elbise-45209-7f-92b.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "category": "Kadın > Elbise",
+      "link": "https://www.relaxmode.com.tr/kadin-kadife-elbise-45209-170",
       "caption": "",
-      "at": "2026-11-30T12:59:28+00:00"
+      "at": "2026-11-30T12:59:45+00:00"
     }
   ],
   "site_cache": {
@@ -484,5 +484,8 @@
     "p-590",
     "p-447",
     "p-396"
-  ]
+  ],
+  "story_skipped": {
+    "p-232": "uygun gorsel yok"
+  }
 }
