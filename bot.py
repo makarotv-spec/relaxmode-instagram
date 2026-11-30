@@ -28,7 +28,8 @@ Ayarlar ortam degiskenleriyle verilir (GitHub'da "Secrets" ve "Variables"):
   PRICE_BADGE     : "0" ise story'lere fiyat etiketi eklenmez (vars. 1). Repo herkese acik olmali.
   STORY_NOTE      : Fiyatin altindaki yazi (vars. "Ürün profildeki linkte")
   SHOW_CODE       : "0" ise urun kodu yazilmaz (vars. 1)
-  BRAND_COLOR     : Fiyat ve rozet rengi (vars. #C8102E)
+  CARD_OPACITY    : Story fiyat kutusunun beyaz zemin opakligi, % (vars. 55; 100 = tam beyaz)
+  BRAND_COLOR     : Fiyat ve rozet rengi (vars. #99061E)
   SHOW_FABRIC     : "0" ise post aciklamasina kumas bilgisi eklenmez (vars. 1)
   SHOW_POST_CODE  : "0" ise post aciklamasina urun kodu eklenmez (vars. 1)
   OPENERS         : Postun basina rastgele eklenecek acilis cumleleri, her satira bir tane.
@@ -53,7 +54,10 @@ Ayarlar ortam degiskenleriyle verilir (GitHub'da "Secrets" ve "Variables"):
   REELS_STYLE_LIST: Kullanilacak kurgu stilleri, virgulle (vars. hepsi: sinematik,editoryal,ritim,kolaj)
   REELS_OPENERS   : Reels aciklamasinin acilis cumleleri (| ile ayrilmis)
   REELS_PLAN, REELS_TODAY : Reels icin haftalik plan ve sadece bugun secimi
-  music/          : Repoya "music" klasoru acip telifsiz mp3 koyarsaniz videolara rastgele biri eklenir
+  REELS_MUSIC     : "off" ise videolar sessiz olur. Varsayilan: program her video icin
+                    kendi orijinal muzigini besteler (telif sorunu olmaz).
+  music/          : Repoya "music" klasoru acip kendi telifsiz mp3'lerinizi koyarsaniz uretilen
+                    muzik yerine onlardan biri rastgele kullanilir
   POST_PLAN, POST_TODAY : Postlar icin haftalik plan ve sadece bugun secimi (story ile ayni bicim)
   STORY_PLAN      : Haftalik story plani (JSON): {"1": ["Kadın > Elbise"], ... "7": [...]}
                     1 = Pazartesi ... 7 = Pazar
@@ -404,7 +408,7 @@ def font(kind, size):
     return ImageFont.truetype(path, size)
 
 
-def hex_rgb(h, default=(200, 16, 46)):
+def hex_rgb(h, default=(153, 6, 30)):
     h = (h or "").strip().lstrip("#")
     try:
         return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)) if len(h) == 6 else default
@@ -424,17 +428,33 @@ def render_story(base_bytes, p):
     img = Image.open(io.BytesIO(base_bytes)).convert("RGB")
     if img.size != (1080, 1920):
         img = ImageOps.fit(img, (1080, 1920), centering=(0.5, 0.4))
-    out = Image.alpha_composite(img.convert("RGBA"), price_overlay(p)).convert("RGB")
+    try:
+        opacity = max(20, min(100, int(env("CARD_OPACITY", "55") or 55)))
+    except ValueError:
+        opacity = 55
+    ov = price_overlay(p, fit=True, alpha=int(255 * opacity / 100))
+    if opacity < 90:                                   # buzlu cam: kutunun arkasini bulaniklastir
+        from PIL import ImageFilter, ImageDraw
+        x0, y0, x1, y1 = CARD_BOX["box"]
+        region = img.crop((x0, y0, x1, y1)).filter(ImageFilter.GaussianBlur(14))
+        mask = Image.new("L", region.size, 0)
+        ImageDraw.Draw(mask).rounded_rectangle((0, 0, region.size[0] - 1, region.size[1] - 1), 44, fill=255)
+        img = img.copy()
+        img.paste(region, (x0, y0), mask)
+    out = Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB")
     buf = io.BytesIO()
     out.save(buf, "JPEG", quality=92, optimize=True)
     return buf.getvalue()
 
 
-def price_overlay(p, W=1080, H=1920, title=False, bottom=260, box_w=880, left=None):
+CARD_BOX = {}     # son cizilen fiyat kutusunun konumu (buzlu cam efekti icin)
+
+
+def price_overlay(p, W=1080, H=1920, title=False, bottom=260, box_w=880, left=None, fit=False, alpha=240):
     """Seffaf 1080x1920 katman: fiyat kutusu (+ istenirse urun adi) ve indirim rozeti."""
     Image, ImageDraw, _, _ = pil()
-    brand = hex_rgb(env("BRAND_COLOR", "#C8102E"))
-    ink, grey = (34, 30, 28), (128, 122, 118)
+    brand = hex_rgb(env("BRAND_COLOR", "#99061E"))
+    ink, grey = (34, 30, 28), (92, 86, 82)
 
     price, sale = parse_price(p.get("price")), parse_price(p.get("sale_price"))
     discounted = bool(price and sale and sale < price)
@@ -471,11 +491,19 @@ def price_overlay(p, W=1080, H=1920, title=False, bottom=260, box_w=880, left=No
         title_lines = title_lines[:2]
     title_h = len(title_lines) * 58 + (10 if title_lines else 0)
     box_h = pad_top + title_h + old_h + gap + new_h + note_h + 40
+    if fit:                                            # kutu, icindeki yazi kadar genis olsun
+        need = max([d.textlength(old_txt, font=f_old) if old_txt else 0,
+                    d.textlength(new_txt, font=f_new) if new_txt else 0,
+                    d.textlength(note_line, font=f_note) if note_line else 0])
+        box_w = int(min(box_w, max(need + 2 * pad_x + 10, 520)))
     x0 = (W - box_w) // 2 if left is None else left
     y1 = H - bottom
     y0 = y1 - box_h
-    d.rounded_rectangle((x0 + 6, y0 + 10, x0 + box_w + 6, y1 + 10), 44, fill=(0, 0, 0, 40))   # golge
-    d.rounded_rectangle((x0, y0, x0 + box_w, y1), 44, fill=(255, 255, 255, 240))
+    CARD_BOX.update(box=(x0, y0, x0 + box_w, y1))
+    if alpha >= 200:
+        d.rounded_rectangle((x0 + 6, y0 + 10, x0 + box_w + 6, y1 + 10), 44, fill=(0, 0, 0, 40))   # golge
+    d.rounded_rectangle((x0, y0, x0 + box_w, y1), 44, fill=(255, 255, 255, alpha),
+                        outline=(255, 255, 255, min(255, alpha + 70)), width=2)
 
     y = y0 + pad_top
     for tl_ in title_lines:
@@ -667,7 +695,7 @@ def text_card(lines, bg=None, base=None, dim=0.55):
     if base is not None:
         img = ImageEnhance.Brightness(base).enhance(dim).convert("RGB")
     else:
-        img = Image.new("RGB", (RW, RH), bg or (200, 16, 46))
+        img = Image.new("RGB", (RW, RH), bg or (153, 6, 30))
     d = ImageDraw.Draw(img)
     fonts = [(t, font(k, sz), col) for t, k, sz, col in lines]
     heights = [f.getbbox("ÜĞg")[3] + 26 for _, f, _ in fonts]
@@ -764,6 +792,166 @@ def transition(kind, a, out_fr, in_fr):
     if kind == "fade":
         return Image.blend(out_fr, in_fr, a)
     return out_fr if a < 0.5 else in_fr                       # "cut"
+
+
+# ------------------------------------------------- orijinal muzik (telifsiz)
+def np_lib():
+    try:
+        import numpy  # noqa: F401
+    except ImportError:
+        import subprocess
+        print("numpy kuruluyor...")
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "numpy"], check=True)
+        import importlib
+        importlib.invalidate_caches()
+    import numpy
+    return numpy
+
+
+MUSIC_FEEL = {
+    #            drums   hats     bass     arp    swing  pad
+    "sinematik": dict(kick="half", hats="soft", bass="long", arp=0.35, swing=0.0, pad=1.0),
+    "editoryal": dict(kick="lofi", hats="swing", bass="pluck", arp=0.5, swing=0.18, pad=0.85),
+    "ritim":     dict(kick="four", hats="16", bass="octave", arp=0.7, swing=0.0, pad=0.6),
+    "kolaj":     dict(kick="pop", hats="8", bass="pluck", arp=0.6, swing=0.0, pad=0.8),
+}
+
+
+def generate_music(total, style, bpm, seed=None):
+    """Programin kendi besteledigi kisa arka plan muzigi (WAV dosya yolu).
+    Her seferinde farkli ton, akor dizisi ve melodi; hicbir sarkiyla eslesmez."""
+    import tempfile
+    import wave
+    np = np_lib()
+    rng = np.random.default_rng(seed)
+    sr = 44100
+    n = int((total + 0.5) * sr)
+    t_all = np.arange(n) / sr
+    feel = MUSIC_FEEL.get(style, MUSIC_FEEL["sinematik"])
+    beat = 60.0 / bpm
+    bar = beat * 4
+
+    def hz(m):
+        return 440.0 * 2 ** ((m - 69) / 12)
+
+    root = int(rng.choice([55, 57, 58, 60, 62, 63]))
+    minor = bool(rng.random() < 0.55)
+    scale = [0, 2, 3, 5, 7, 8, 10] if minor else [0, 2, 4, 5, 7, 9, 11]
+    progs = ([[0, 5, 2, 6], [0, 3, 6, 5], [0, 6, 5, 6], [0, 5, 3, 4]] if minor
+             else [[0, 4, 5, 3], [0, 5, 3, 4], [3, 4, 0, 0], [0, 3, 4, 3]])
+    prog = progs[int(rng.integers(len(progs)))]
+
+    def chord(deg):
+        notes = []
+        for k in (0, 2, 4, 6):
+            idx = deg + k
+            notes.append(root + scale[idx % 7] + 12 * (idx // 7))
+        return notes
+
+    mix_l = np.zeros(n)
+    mix_r = np.zeros(n)
+
+    def add(sig, start, gain=1.0, pan=0.0):
+        i0 = int(start * sr)
+        if i0 >= n:
+            return
+        sig = sig[: n - i0] * gain
+        mix_l[i0:i0 + len(sig)] += sig * (1 - max(0, pan))
+        mix_r[i0:i0 + len(sig)] += sig * (1 + min(0, pan))
+
+    def tone(freq, dur, harmonics=4, decay=None, attack=0.01, detune=0.0):
+        m = int(dur * sr)
+        tt = np.arange(m) / sr
+        s = np.zeros(m)
+        for h in range(1, harmonics + 1):
+            s += np.sin(2 * np.pi * freq * h * (1 + detune) * tt + rng.random() * 6.28) / h ** 1.6
+        env = np.minimum(1, tt / max(attack, 1e-3))
+        if decay:
+            env *= np.exp(-tt / decay)
+        else:
+            rel = min(0.3, dur * 0.4)
+            env *= np.clip((dur - tt) / rel, 0, 1)
+        return s * env
+
+    # akor yuzeyi (pad)
+    nbars = int(np.ceil(total / bar)) + 1
+    for b in range(nbars):
+        notes = chord(prog[b % 4])
+        for j, m in enumerate(notes):
+            sig = tone(hz(m), bar + 0.25, harmonics=5, attack=0.25, detune=0.002 * (j - 1.5))
+            add(sig, b * bar, 0.055 * feel["pad"], pan=(-0.35 if j % 2 else 0.35))
+    # bas
+    for b in range(nbars):
+        r = chord(prog[b % 4])[0] - 12
+        if feel["bass"] == "long":
+            add(tone(hz(r), bar, harmonics=3, attack=0.05), b * bar, 0.20)
+        else:
+            for k in range(4 if feel["bass"] == "pluck" else 8):
+                step = beat if feel["bass"] == "pluck" else beat / 2
+                m = r + (12 if feel["bass"] == "octave" and k % 2 else 0)
+                add(tone(hz(m), step * 0.95, harmonics=3, decay=0.22), b * bar + k * step, 0.22)
+    # davul
+    def kick():
+        m = int(0.35 * sr)
+        tt = np.arange(m) / sr
+        f = 45 + 95 * np.exp(-tt * 28)
+        return np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-tt * 9)
+
+    def noise_hit(dur, bright=True, decay=0.05):
+        m = int(dur * sr)
+        tt = np.arange(m) / sr
+        nz = rng.standard_normal(m)
+        if bright:
+            nz = np.diff(np.concatenate([[0], nz]))
+        return nz * np.exp(-tt / decay)
+
+    nbeats = int(total / beat) + 2
+    start_drums = bar if feel["kick"] == "half" else 0.0
+    for k in range(nbeats):
+        tb = k * beat
+        if tb < start_drums:
+            continue
+        pos = k % 4
+        kp = {"four": True, "pop": pos in (0, 2) or (pos == 3 and k % 8 == 7),
+              "half": pos == 0, "lofi": pos in (0, 2)}[feel["kick"]]
+        if kp:
+            add(kick(), tb, 0.55 if feel["kick"] != "half" else 0.4)
+        if pos in (1, 3) and feel["kick"] != "half":
+            add(noise_hit(0.18, bright=False, decay=0.06), tb, 0.16)
+        div = {"16": 4, "8": 2, "swing": 2, "soft": 2}[feel["hats"]]
+        for d in range(div):
+            off = d * beat / div
+            if feel["hats"] == "swing" and d % 2:
+                off += beat * feel["swing"]
+            add(noise_hit(0.05, decay=0.012), tb + off, 0.05 if feel["hats"] != "soft" else 0.025,
+                pan=0.25 if d % 2 else -0.15)
+    # melodi (pentatonik arpej)
+    penta = [0, 3, 5, 7, 10] if minor else [0, 2, 4, 7, 9]
+    for k in range(int(total / (beat / 2))):
+        if rng.random() < feel["arp"] and k * beat / 2 > beat:
+            m = root + 12 + penta[int(rng.integers(5))] + 12 * int(rng.random() < 0.25)
+            add(tone(hz(m), 0.5, harmonics=3, decay=0.16), k * beat / 2, 0.06,
+                pan=float(rng.uniform(-0.5, 0.5)))
+    # editoryal icin hafif plak cizirtisi
+    if style == "editoryal":
+        crackle = (rng.random(n) < 0.0008) * rng.standard_normal(n) * 0.08
+        mix_l += crackle
+        mix_r += crackle
+    # kick'e gore hafif nefes alma (sidechain), giris/cikis
+    fade = np.clip(t_all / 0.6, 0, 1) * np.clip((total + 0.3 - t_all) / 1.6, 0, 1)
+    stereo = np.stack([mix_l, mix_r], axis=1) * fade[:, None]
+    rms = float(np.sqrt(np.mean(stereo ** 2))) or 1e-6
+    stereo = stereo * (10 ** (-17 / 20) / rms)                         # sabit ses seviyesi (~-17 dBFS)
+    stereo = np.tanh(stereo * 1.1) * 0.9                               # yumusak sinirlayici
+    pcm = (stereo * 32767).astype("<i2")
+    path = tempfile.mktemp(suffix=".wav")
+    with wave.open(path, "wb") as w:
+        w.setnchannels(2)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes(pcm.tobytes())
+    print(f"Muzik uretildi: {bpm} BPM, {'minor' if minor else 'major'}, ton {root}")
+    return path
 
 
 REELS_TITLES = ["YENİ FAVORİLERİN", "SEZONUN SEÇKİSİ", "RAHATLIK ZAMANI", "BU HAFTA NE GİYSEK?", "STİL NOTLARI"]
@@ -1038,12 +1226,16 @@ def render_reels(products, style=None):
             state[key] = ch
         return ch
     title = pick("REELS_TITLE", REELS_TITLES, "last_reels_title")
+    # muzik temposu ile cekim suresi eslesir: her cekim 2 vurus
+    want = float(env("REELS_SHOT", "1.1") or 1.1)
+    bpm = int(max(84, min(128, round(120 / want))))
+    shot = 120.0 / bpm
     words_raw = pick("REELS_WORDS", REELS_WORD_SETS, "last_reels_words")
     ctx = {
         "Image": Image, "ImageDraw": ImageDraw, "ImageOps": ImageOps, "ImageEnhance": ImageEnhance,
         "ImageFilter": ImageFilter, "shots": shots, "firsts": firsts, "vig": vig,
         "vig_on": lambda fr: Image.alpha_composite(fr.convert("RGBA"), vig).convert("RGB"),
-        "brand": hex_rgb(env("BRAND_COLOR", "#C8102E")), "shot": float(env("REELS_SHOT", "1.1") or 1.1),
+        "brand": hex_rgb(env("BRAND_COLOR", "#99061E")), "shot": shot,
         "title": title, "sub": env("REELS_SUBTITLE", "") or "RELAX MODE",
         "words": [w.strip() for w in words_raw.split("|") if w.strip()][:4],
     }
@@ -1058,17 +1250,22 @@ def render_reels(products, style=None):
         starts.append(acc)
         acc += dur
 
-    music = None
+    music, generated = None, None
     mdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "music")
     if os.path.isdir(mdir):
         tracks = [os.path.join(mdir, f) for f in os.listdir(mdir) if f.lower().endswith((".mp3", ".m4a", ".wav"))]
         music = random.choice(tracks) if tracks else None
+    if not music and env("REELS_MUSIC", "auto") != "off":
+        try:
+            music = generated = generate_music(total, style, bpm)
+        except Exception as e:
+            print(f"UYARI: muzik uretilemedi ({e}); video sessiz olacak.")
 
     out_path = tempfile.mktemp(suffix=".mp4")
     cmd = [ffmpeg_exe(), "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{RW}x{RH}", "-r", str(FPS), "-i", "-"]
     if music:
-        print(f"Muzik: {os.path.basename(music)}")
+        print(f"Muzik: {'programin besteledigi orijinal muzik' if generated else os.path.basename(music)}")
         cmd += ["-i", music]
         afilter = f"afade=t=in:st=0:d=0.4,afade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5"
     else:
@@ -1102,6 +1299,8 @@ def render_reels(products, style=None):
     with open(out_path, "rb") as f:
         video = f.read()
     os.remove(out_path)
+    if generated and os.path.exists(generated):
+        os.remove(generated)
     buf = io.BytesIO()
     (cover or shots[0][0]).save(buf, "JPEG", quality=90)
     print(f"Reels videosu hazir: {total:.1f} sn, {len(video) / 1e6:.1f} MB, {len(shots)} cekim")
