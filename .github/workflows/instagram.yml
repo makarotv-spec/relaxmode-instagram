@@ -6,7 +6,7 @@ on:
     # POST  : dakikasi 0 olan satir.  11 UTC = 14:00 TR
     - cron: "0 11 * * *"
     # STORY : dakikasi 1 olan satir.  7-21 UTC = 10:01 ... 00:01 TR, her saat basi
-    - cron: "1 7-21 * * *"
+    - cron: "1 7,8,9,10,11,12,13,14,15,16,17,18,19,20,21 * * *"
     # REELS : dakikasi 2 olan satir.  16 UTC = 19:02 TR
     - cron: "2 16 * * *"
   workflow_dispatch:
