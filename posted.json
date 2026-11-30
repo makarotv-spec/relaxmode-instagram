@@ -101,6 +101,19 @@
       "caption": "",
       "at": "2026-11-30T15:51:44+00:00",
       "media_id": "18216668848324614"
+    },
+    {
+      "type": "reels",
+      "id": "4112,4108",
+      "title": "Kadın Retro Süet Kahverengi Oversize Ceket · Kadın Gri/Bej Ceket",
+      "caption": "Rahatlık ve şıklık bir arada 🌿\n\n1️⃣ Kadın Retro Süet Kahverengi Oversize Ceket – 5.500 TL yerine 1.499 TL (Kod: D99786R)\n2️⃣ Kadın Gri/Bej Ceket – 5.015 TL yerine 1.499 TL (Kod: 1900R)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nHangisini dolabınıza eklerdiniz? Yorumlara yazın 💬\n\n#relaxmode #reels #ceket #kadınceket #kadınmodası",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1796056962.jpg",
+      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1796056962.mp4",
+      "category": "Kadın > Ceket",
+      "link": "https://www.relaxmode.com.tr/kadin-retro-suet-kahverengi-oversize-ceket-d99786r",
+      "style": "kolaj",
+      "at": "2026-11-30T16:42:45+00:00",
+      "media_id": "18103274279449058"
     }
   ],
   "preview": [
@@ -563,12 +576,17 @@
     "p-235": "uygun gorsel yok"
   },
   "last_opener": "Gardırobunuza yakışacak yeni parça 💫",
-  "last_reels_style": "editoryal",
-  "last_reels_title": "BU HAFTA NE GİYSEK?",
-  "last_reels_words": "KONFOR.|STİL.|SEN.",
-  "last_reels_opener": "Yeni favorinizi seçin 💫",
-  "last_reels_question": "Hangisi favoriniz? Numarasını yorumlara yazın 👇",
+  "last_reels_style": "kolaj",
+  "last_reels_title": "RAHATLIK ZAMANI",
+  "last_reels_words": "RAHAT.|ŞIK.|SENİN.",
+  "last_reels_opener": "Rahatlık ve şıklık bir arada 🌿",
+  "last_reels_question": "Hangisini dolabınıza eklerdiniz? Yorumlara yazın 💬",
   "reels_skipped": {
     "p-388": "net gorsel yok"
-  }
+  },
+  "reels_posted": [
+    "p-421",
+    "p-420"
+  ],
+  "last_reels_day": "2026-11-30"
 }
