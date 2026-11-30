@@ -375,6 +375,8 @@ def pil():
         import subprocess
         print("Pillow kuruluyor...")
         subprocess.run([sys.executable, "-m", "pip", "install", "-q", "Pillow"], check=True)
+        import importlib
+        importlib.invalidate_caches()
     from PIL import Image, ImageDraw, ImageFont, ImageOps
     return Image, ImageDraw, ImageFont, ImageOps
 
@@ -552,6 +554,19 @@ def _host(files):
         git("worktree", "add", "--detach", tmp, "HEAD")
         git("checkout", "--orphan", "rm-images-tmp", cwd=tmp)
         git("rm", "-rf", "-q", ".", cwd=tmp)
+        # Son Reels videolarini ve kapaklarini koru (panelde izlenebilsinler); story gorselleri her seferinde yenilenir
+        try:
+            git("fetch", "-q", "--depth=1", "origin", "images:refs/remotes/origin/images")
+            names = git("ls-tree", "--name-only", "origin/images").stdout.split()
+            keep = sorted([n for n in names if n.startswith("reels-")], reverse=True)[:6]
+            for n in keep:
+                if n not in files:
+                    blob = subprocess.run(["git", "show", f"origin/images:{n}"], cwd=root,
+                                          check=True, capture_output=True).stdout
+                    with open(os.path.join(tmp, n), "wb") as f:
+                        f.write(blob)
+        except subprocess.CalledProcessError:
+            pass                                         # dal henuz yoksa sorun degil
         for fname, data in files.items():
             with open(os.path.join(tmp, fname), "wb") as f:
                 f.write(data)
