@@ -151,6 +151,18 @@
       "caption": "",
       "at": "2026-11-30T18:52:32+00:00",
       "media_id": "18123185608994629"
+    },
+    {
+      "type": "story",
+      "id": "5047",
+      "title": "Erkek Siyah Ekose Termal Pijama Takımı - CY4014",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5047-1796068594.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-siyah-ekose-termal-patli-pijama--6861b7.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-siyah-ekose-termal-pijama-takimi-cy4014",
+      "caption": "",
+      "at": "2026-11-30T19:56:37+00:00",
+      "media_id": "18397150312229676"
     }
   ],
   "preview": [
@@ -417,7 +429,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-11-30T12:52:54+00:00"
+      "at": "2026-11-30T19:56:25+00:00"
     }
   },
   "categories": [
@@ -606,7 +618,8 @@
     "p-204",
     "p-369",
     "p-581",
-    "p-603"
+    "p-603",
+    "p-607"
   ],
   "story_skipped": {},
   "last_opener": "Gardırobunuza yakışacak yeni parça 💫",
