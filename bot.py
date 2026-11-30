@@ -22,6 +22,9 @@ Ayarlar ortam degiskenleriyle verilir (GitHub'da "Secrets" ve "Variables"):
   SHOW_DISCOUNT   : "0" ise indirim yuzdesi yazilmaz, sadece fiyat yazilir (vars. 1)
   INCLUDE_DESC    : "1" ise urun aciklamasinin ilk kismi da eklenir (vars. 0)
   IMAGE_FIX       : "0" ise uygun olmayan gorseller duzeltilmez, atlanir (vars. 1)
+  STORY_FIT       : "cover" = story gorseli ekrani doldurur, kenarlar kirpilir (vars.)
+                    "contain" = gorselin tamami gorunur, bosluklar beyaz
+  POST_FIT        : Ayni secenek postlar icin (vars. "contain")
   STORY_CATEGORIES: Story'lerin secilecegi kategoriler, "||" ile ayrilmis
                     (ornek "Kadın > Elbise||Erkek"). Bos ise tum urunler.
   POST_CATEGORIES : Ayni sekilde postlar icin (bos ise tum urunler)
@@ -215,11 +218,19 @@ def fixed_image_url(url):
     """Gorseli beyaz kenarlarla 1080x1350 (4:5) JPEG'e ceviren ucretsiz,
     hesap gerektirmeyen gorsel servisi (wsrv.nl) uzerinden yeni link uretir.
     Urunun tamami gorunur, kirpilmaz."""
-    q = urllib.parse.urlencode({
-        "url": url, "w": 1080, "h": 1350, "fit": "contain",
-        "cbg": "white", "output": "jpg", "q": 90,
-    })
-    return f"https://wsrv.nl/?{q}"
+    return wsrv(url, 1080, 1350, env("POST_FIT", "contain"))
+
+
+def wsrv(url, w, h, fit):
+    """Ucretsiz gorsel servisi (wsrv.nl) ile boyutlandirilmis JPEG link.
+    cover: ekrani doldurur, en onemli bolgeyi ortada tutarak kenarlari kirpar.
+    contain: gorselin tamami gorunur, bosluklar beyaz."""
+    params = {"url": url, "w": w, "h": h, "output": "jpg", "q": 90}
+    if fit == "cover":
+        params.update({"fit": "cover", "a": "attention"})
+    else:
+        params.update({"fit": "contain", "cbg": "white"})
+    return "https://wsrv.nl/?" + urllib.parse.urlencode(params)
 
 
 def choose_image(p):
@@ -241,11 +252,7 @@ def choose_image(p):
 
 def story_image_url(url):
     """Story icin 1080x1920 (9:16) beyaz zeminli JPEG link (wsrv.nl)."""
-    q = urllib.parse.urlencode({
-        "url": url, "w": 1080, "h": 1920, "fit": "contain",
-        "cbg": "white", "output": "jpg", "q": 90,
-    })
-    return f"https://wsrv.nl/?{q}"
+    return wsrv(url, 1080, 1920, env("STORY_FIT", "cover"))
 
 
 def is_jpeg(url):
