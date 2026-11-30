@@ -1350,9 +1350,6 @@ def reels_caption(items):
         if code:
             txt += f" (Kod: {code})"
         lines.append(txt)
-        fab = fabric(p) if env("SHOW_FABRIC", "1") == "1" else ""
-        if fab:
-            lines.append(f"↳ 🧵 {fab}")                  # Instagram satir basi bosluklari siler
     cta = env("CTA_TEXT", "Satın almak için profildeki linke tıklayın 👆")
     lines += ["", f"🛍️ {cta}"]
     if env("REELS_QUESTION", "1") == "1":
