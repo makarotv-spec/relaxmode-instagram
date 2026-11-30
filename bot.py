@@ -25,6 +25,10 @@ Ayarlar ortam degiskenleriyle verilir (GitHub'da "Secrets" ve "Variables"):
   STORY_FIT       : "cover" = story gorseli ekrani doldurur, kenarlar kirpilir (vars.)
                     "contain" = gorselin tamami gorunur, bosluklar beyaz
   POST_FIT        : Ayni secenek postlar icin (vars. "contain")
+  PRICE_BADGE     : "0" ise story'lere fiyat etiketi eklenmez (vars. 1). Repo herkese acik olmali.
+  STORY_NOTE      : Fiyatin altindaki yazi (vars. "Ürün profildeki linkte")
+  SHOW_CODE       : "0" ise urun kodu yazilmaz (vars. 1)
+  BRAND_COLOR     : Fiyat ve rozet rengi (vars. #C8102E)
   MIN_WIDTH       : Paylasilacak kaynak gorselin en az genisligi, piksel (vars. 720).
                     Daha kucuk gorseller bulanik gorunecegi icin hic paylasilmaz.
   STORY_CATEGORIES: Story'lerin secilecegi kategoriler, "||" ile ayrilmis
@@ -310,18 +314,225 @@ def is_jpeg(url):
         return False
 
 
+STORY_BASE = {}   # urun id -> fiyat etiketsiz gorsel (panelde yedek olarak gosterilir)
+
+
 def choose_story_image(p):
     src, size = sharp_source(p)
     if not src:
         print(f"  - {p['id']} yeterince net gorsel yok (en az {min_width()} px genislik gerekli); urun atlandi")
         return None
     print(f"  + {p['id']} kaynak gorsel {size[0]}x{size[1]}: {src}")
+    base_url = src
     if env("IMAGE_FIX", "1") == "1":
         fixed = story_image_url(src)
         if is_jpeg(fixed):
-            return fixed
-        print(f"  - {p['id']} story gorseli 9:16'ya cevrilemedi, orijinal kullaniliyor")
-    return src
+            base_url = fixed
+        else:
+            print(f"  - {p['id']} story gorseli 9:16'ya cevrilemedi, orijinal kullaniliyor")
+    STORY_BASE[p["id"]] = base_url
+    if env("PRICE_BADGE", "1") == "1":
+        badged = story_with_badge(p, base_url, src)
+        if badged:
+            return badged
+    return base_url
+
+
+# ------------------------------------------------------ story fiyat etiketi
+FONT_URLS = {
+    "bold": "https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Bold.ttf",
+    "medium": "https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Medium.ttf",
+}
+FONT_DIR = os.path.join(os.path.expanduser("~"), ".cache", "rm-fonts")
+
+
+def pil():
+    """Pillow'u (gorsel isleme) yukler; yoksa kurar."""
+    try:
+        import PIL  # noqa: F401
+    except ImportError:
+        import subprocess
+        print("Pillow kuruluyor...")
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "Pillow"], check=True)
+    from PIL import Image, ImageDraw, ImageFont, ImageOps
+    return Image, ImageDraw, ImageFont, ImageOps
+
+
+def font(kind, size):
+    _, _, ImageFont, _ = pil()
+    path = os.path.join(FONT_DIR, os.path.basename(FONT_URLS[kind]))
+    if not os.path.exists(path):
+        for local in (f"/usr/share/fonts/truetype/google-fonts/{os.path.basename(FONT_URLS[kind])}",):
+            if os.path.exists(local):
+                path = local
+                break
+        else:
+            try:
+                os.makedirs(FONT_DIR, exist_ok=True)
+                with open(path, "wb") as f:
+                    f.write(http_get(FONT_URLS[kind], timeout=60))
+            except Exception as e:
+                print(f"UYARI: yazi tipi indirilemedi ({e}); yedek yazi tipi kullaniliyor.")
+                for fb in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+                           "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"):
+                    if os.path.exists(fb):
+                        return ImageFont.truetype(fb, size)
+                return ImageFont.load_default(size)
+    return ImageFont.truetype(path, size)
+
+
+def hex_rgb(h, default=(200, 16, 46)):
+    h = (h or "").strip().lstrip("#")
+    try:
+        return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)) if len(h) == 6 else default
+    except ValueError:
+        return default
+
+
+def product_code(p):
+    m = re.search(r"-+\s*([A-Za-z]*\d[\w-]*)\s*$", clean_text(p.get("title", ""), 200))
+    return m.group(1) if m else ""
+
+
+def render_story(base_bytes, p):
+    """1080x1920 story gorselinin uzerine fiyat kutusu ve indirim rozeti cizer; JPEG bytes dondurur."""
+    import io
+    Image, ImageDraw, _, ImageOps = pil()
+    img = Image.open(io.BytesIO(base_bytes)).convert("RGB")
+    if img.size != (1080, 1920):
+        img = ImageOps.fit(img, (1080, 1920), centering=(0.5, 0.4))
+    W, H = img.size
+    brand = hex_rgb(env("BRAND_COLOR", "#C8102E"))
+    ink, grey = (34, 30, 28), (128, 122, 118)
+
+    price, sale = parse_price(p.get("price")), parse_price(p.get("sale_price"))
+    discounted = bool(price and sale and sale < price)
+    final = sale if discounted else price
+    note = env("STORY_NOTE", "Ürün profildeki linkte")
+    code = product_code(p) if env("SHOW_CODE", "1") == "1" else ""
+    note_line = " · ".join(x for x in (note, f"Ürün kodu: {code}" if code else "") if x)
+
+    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(overlay)
+
+    f_old, f_new, f_note = font("medium", 52), font("bold", 104), font("medium", 34)
+    old_txt = f"{tl(price)} TL" if discounted else ""
+    new_txt = f"{tl(final)} TL" if final else ""
+
+    # kutu olculeri (Instagram'in alt cubugu ve cevap alaninin ustunde kalir)
+    pad_x, pad_top, gap = 56, 40, 6
+    old_h = (f_old.getbbox("0")[3] + 8) if old_txt else 0
+    new_h = f_new.getbbox("0")[3] + 10 if new_txt else 0
+    note_h = (f_note.getbbox("Üg")[3] + 18) if note_line else 0
+    box_w = 880
+    box_h = pad_top + old_h + gap + new_h + note_h + 40
+    x0 = (W - box_w) // 2
+    y1 = H - 260
+    y0 = y1 - box_h
+    d.rounded_rectangle((x0 + 6, y0 + 10, x0 + box_w + 6, y1 + 10), 44, fill=(0, 0, 0, 40))   # golge
+    d.rounded_rectangle((x0, y0, x0 + box_w, y1), 44, fill=(255, 255, 255, 240))
+
+    y = y0 + pad_top
+    if old_txt:
+        d.text((x0 + pad_x, y), old_txt, font=f_old, fill=grey)
+        bb = d.textbbox((x0 + pad_x, y), old_txt, font=f_old)
+        mid = (bb[1] + bb[3]) // 2 + 2
+        d.line((bb[0] - 4, mid, bb[2] + 4, mid), fill=brand + (255,), width=5)
+        y += old_h + gap
+    if new_txt:
+        d.text((x0 + pad_x - 4, y - 14), new_txt, font=f_new, fill=brand)
+        y += new_h
+    if note_line:
+        while d.textlength(note_line, font=f_note) > box_w - 2 * pad_x and len(note_line) > 10:
+            note_line = note_line[:-2].rstrip() + "…"
+        d.line((x0 + pad_x, y + 2, x0 + box_w - pad_x, y + 2), fill=(230, 224, 218, 255), width=2)
+        d.text((x0 + pad_x, y + 16), note_line, font=f_note, fill=ink)
+
+    # indirim rozeti (kutunun sag ust kosesine tasan daire)
+    if discounted:
+        pct = round((price - sale) / price * 100)
+        r = 118
+        cx, cy = x0 + box_w - 70, y0 - 40
+        d.ellipse((cx - r + 4, cy - r + 8, cx + r + 4, cy + r + 8), fill=(0, 0, 0, 50))
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=brand + (255,))
+        d.ellipse((cx - r + 10, cy - r + 10, cx + r - 10, cy + r - 10), outline=(255, 255, 255, 170), width=3)
+        f_pct, f_lbl = font("bold", 78 if pct < 100 else 64), font("bold", 28)
+        t = f"%{pct}"
+        d.text((cx, cy - 14), t, font=f_pct, fill="white", anchor="mm")
+        d.text((cx, cy + 50), "İNDİRİM", font=f_lbl, fill="white", anchor="mm")
+
+    out = Image.alpha_composite(img.convert("RGBA"), overlay).convert("RGB")
+    buf = io.BytesIO()
+    out.save(buf, "JPEG", quality=92, optimize=True)
+    return buf.getvalue()
+
+
+def host_image(data, name):
+    """Gorseli reponun 'images' dalina koyar ve herkese acik linkini dondurur.
+    Instagram gorseli bu linkten indirir. Repo herkese acik olmali.
+    Dal her seferinde sadece son gorselle yeniden yazilir; repo buyumez."""
+    import shutil
+    import subprocess
+    import tempfile
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    root = os.path.dirname(os.path.abspath(__file__))
+    if not repo or not os.path.isdir(os.path.join(root, ".git")):
+        print("UYARI: GitHub disinda calisiyor; fiyat etiketli gorsel yayinlanamadi.")
+        return None
+    tmp = tempfile.mkdtemp(prefix="rm-img-")
+    shutil.rmtree(tmp)
+
+    def git(*args, cwd=root):
+        return subprocess.run(["git", *args], cwd=cwd, check=True, capture_output=True, text=True)
+    try:
+        git("worktree", "add", "--detach", tmp, "HEAD")
+        git("checkout", "--orphan", "rm-images-tmp", cwd=tmp)
+        git("rm", "-rf", "-q", ".", cwd=tmp)
+        with open(os.path.join(tmp, name), "wb") as f:
+            f.write(data)
+        git("add", name, cwd=tmp)
+        git("-c", "user.name=instagram-bot", "-c", "user.email=bot@users.noreply.github.com",
+            "commit", "-q", "-m", "story gorseli", cwd=tmp)
+        git("push", "-f", "-q", "origin", "rm-images-tmp:images", cwd=tmp)
+    except subprocess.CalledProcessError as e:
+        print(f"UYARI: gorsel yayinlanamadi: {(e.stderr or e.stdout or '').strip()[:300]}")
+        return None
+    finally:
+        subprocess.run(["git", "worktree", "remove", "--force", tmp], cwd=root, capture_output=True)
+        subprocess.run(["git", "branch", "-D", "rm-images-tmp"], cwd=root, capture_output=True)
+
+    url = f"https://raw.githubusercontent.com/{repo}/images/{urllib.parse.quote(name)}"
+    for _ in range(18):                      # en fazla ~90 sn: link erisilebilir olana kadar bekle
+        try:
+            if http_get(url, max_bytes=4, timeout=20)[:2] == b"\xff\xd8":
+                return url
+        except urllib.error.HTTPError as e:
+            if e.code == 404 and _ == 3:
+                print("UYARI: gorsel linki acilmiyor (404). Repo herkese acik (Public) olmali: "
+                      "Settings > General > Danger Zone > Change visibility.")
+        except Exception:
+            pass
+        time.sleep(5)
+    print("UYARI: yayinlanan gorsele ulasilamadi; fiyat etiketsiz gorsel kullanilacak.")
+    return None
+
+
+def story_with_badge(p, base_url, src):
+    """Story gorselini indirip fiyat etiketini ekler ve yayinlar. Olmazsa None."""
+    try:
+        try:
+            base = http_get(base_url, timeout=60)
+        except Exception:
+            base = http_get(src, timeout=60)
+        data = render_story(base, p)
+    except Exception as e:
+        print(f"UYARI: fiyat etiketi eklenemedi ({e}); etiketsiz gorsel kullanilacak.")
+        return None
+    name = f"story-{re.sub(r'[^A-Za-z0-9_-]', '', str(p['id']))}-{int(time.time())}.jpg"
+    url = host_image(data, name)
+    if url:
+        print(f"  + fiyat etiketli story gorseli hazir: {url}")
+    return url
 
 
 # ---------------------------------------------------------------- urun secimi
@@ -682,6 +893,7 @@ def post_from(candidates, state, mode, per_run, dry, also_story, ig_user, token)
         info = {
             "type": mode, "id": p["id"], "title": p.get("title", ""), "image": image,
             "category": " > ".join(cat_parts(p)),
+            "thumb": STORY_BASE.get(p["id"], image) if mode == "story" else image,
             "link": p.get("link", ""), "caption": caption,
             "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         }
