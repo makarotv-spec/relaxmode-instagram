@@ -25,6 +25,8 @@ Ayarlar ortam degiskenleriyle verilir (GitHub'da "Secrets" ve "Variables"):
   STORY_FIT       : "cover" = story gorseli ekrani doldurur, kenarlar kirpilir (vars.)
                     "contain" = gorselin tamami gorunur, bosluklar beyaz
   POST_FIT        : Ayni secenek postlar icin (vars. "contain")
+  MIN_WIDTH       : Paylasilacak kaynak gorselin en az genisligi, piksel (vars. 720).
+                    Daha kucuk gorseller bulanik gorunecegi icin hic paylasilmaz.
   STORY_CATEGORIES: Story'lerin secilecegi kategoriler, "||" ile ayrilmis
                     (ornek "Kadın > Elbise||Erkek"). Bos ise tum urunler.
   POST_CATEGORIES : Ayni sekilde postlar icin (bos ise tum urunler)
@@ -198,6 +200,49 @@ def jpeg_size(data):
     return None
 
 
+def hires(url):
+    """Ticimax XML'i kucuk boy gorsel linki veriyor (/UrunResimleri/dosya.jpg).
+    Sitedeki urun sayfalari ayni dosyanin buyuk halini /UrunResimleri/buyuk/ altindan kullaniyor."""
+    return re.sub(r"(/UrunResimleri/)(?!(buyuk|thumb|kucuk|orjinal)/)", r"\1buyuk/", url, flags=re.I)
+
+
+def candidate_images(p, limit=6):
+    """Once buyuk boy, sonra XML'deki orijinal link; tekrarlar atilir."""
+    out = []
+    for img in [i for i in p["_images"] if i][:limit]:
+        for u in (hires(img), img):
+            if u not in out:
+                out.append(u)
+    return out
+
+
+def source_size(url):
+    try:
+        return jpeg_size(http_get(url, max_bytes=512 * 1024, timeout=30))
+    except Exception:
+        return None
+
+
+def min_width():
+    try:
+        return int(env("MIN_WIDTH", "720"))
+    except ValueError:
+        return 720
+
+
+def sharp_source(p):
+    """Bulanik gorunmeyecek kadar buyuk ilk JPEG kaynak gorsel; yoksa None."""
+    need = min_width()
+    for img in candidate_images(p):
+        size = source_size(img)
+        if not size:
+            continue
+        if size[0] >= need:
+            return img, size
+        print(f"  - {p['id']} gorsel cok kucuk ({size[0]}x{size[1]}), atlandi: {img}")
+    return None, None
+
+
 def usable_image(url):
     """Instagram postu icin: JPEG olmali, en/boy orani 4:5 ile 1.91:1 arasinda olmali."""
     try:
@@ -208,6 +253,8 @@ def usable_image(url):
     if not size:
         return False, "JPEG degil (Instagram sadece JPEG kabul ediyor)"
     w, h = size
+    if w < min(min_width(), 1080) and "wsrv.nl" not in url:
+        return False, f"cok kucuk ({w}x{h}); bulanik gorunur"
     ratio = w / h
     if ratio < 0.8 or ratio > 1.91:
         return False, f"orani uygun degil ({w}x{h}); 4:5 ile 1.91:1 arasinda olmali"
@@ -234,14 +281,15 @@ def wsrv(url, w, h, fit):
 
 
 def choose_image(p):
-    images = [i for i in p["_images"] if i][:5]
+    images = candidate_images(p)
     for img in images:
         ok, info = usable_image(img)
         if ok:
             return img
         print(f"  - {p['id']} gorsel uygun degil: {info}")
-    if env("IMAGE_FIX", "1") == "1" and images:
-        fixed = fixed_image_url(images[0])
+    src, _ = sharp_source(p)
+    if env("IMAGE_FIX", "1") == "1" and src:
+        fixed = fixed_image_url(src)
         ok, info = usable_image(fixed)
         if ok:
             print(f"  + {p['id']} gorseli 4:5 formatina cevrildi ({info})")
@@ -263,18 +311,17 @@ def is_jpeg(url):
 
 
 def choose_story_image(p):
-    images = [i for i in p["_images"] if i][:5]
-    if not images:
+    src, size = sharp_source(p)
+    if not src:
+        print(f"  - {p['id']} yeterince net gorsel yok (en az {min_width()} px genislik gerekli); urun atlandi")
         return None
+    print(f"  + {p['id']} kaynak gorsel {size[0]}x{size[1]}: {src}")
     if env("IMAGE_FIX", "1") == "1":
-        fixed = story_image_url(images[0])
+        fixed = story_image_url(src)
         if is_jpeg(fixed):
             return fixed
-        print(f"  - {p['id']} story gorseli 9:16'ya cevrilemedi, orijinal deneniyor")
-    for img in images:
-        if is_jpeg(img):
-            return img
-    return None
+        print(f"  - {p['id']} story gorseli 9:16'ya cevrilemedi, orijinal kullaniliyor")
+    return src
 
 
 # ---------------------------------------------------------------- urun secimi
