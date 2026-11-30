@@ -159,11 +159,33 @@ def parse_feed(xml_bytes):
                 text = child.attrib.get("href", "")
             if key == "additional_image_link" and text:
                 extra_images.append(text)
+            elif key == "additional_variant_attribute":
+                # Ticimax: <label>Renk</label><value>SİYAH</value>
+                lab = val = ""
+                for sub in child:
+                    if local(sub.tag) == "label":
+                        lab = (sub.text or "").strip()
+                    elif local(sub.tag) == "value":
+                        val = (sub.text or "").strip()
+                if lab and val and re.match(r"(?i)renk|colou?r", lab) and "variant_color" not in p:
+                    p["variant_color"] = val
             elif text and key not in p:
                 p[key] = text
         p["_images"] = [p.get("image_link")] + extra_images if p.get("image_link") else extra_images
+        if p.get("color") and "variant_color" not in p:
+            p["variant_color"] = p["color"]
         if p.get("id") and p["_images"]:
             products.append(p)
+    # Ayni urunun birden fazla rengi varsa her renk ayri urun gibi paylasilir;
+    # basliga renk eklenir (ör. "Kadın İçi Polarlı Yağmurluk · Siyah").
+    colors = {}
+    for p in products:
+        if p.get("variant_color"):
+            colors.setdefault(p.get("item_group_id") or p["id"], set()).add(p["variant_color"].upper())
+    for p in products:
+        g = p.get("item_group_id") or p["id"]
+        if p.get("variant_color") and len(colors.get(g, ())) > 1:
+            p["color_label"] = tr_title(p["variant_color"])
     return products
 
 
@@ -1457,7 +1479,10 @@ KEYS = {
 
 
 def group_key(p):
-    return p.get("item_group_id") or p["id"]
+    g = p.get("item_group_id") or p["id"]
+    if p.get("color_label"):                       # cok renkli urunde her renk ayri
+        return f"{g}|{p['color_label']}"
+    return g
 
 
 def load_state():
@@ -1725,7 +1750,10 @@ def is_on_sale(p):
 def clean_title(p):
     title = clean_text(p.get("title", ""), 120)
     title = re.sub(r"^Erkak\b", "Erkek", title)                  # sitedeki yazim hatasi
-    return re.sub(r"\s*-+\s*[A-Za-z]*\d[\w-]*\s*$", "", title)   # "... - 45367" kodunu at
+    title = re.sub(r"\s*-+\s*[A-Za-z]*\d[\w-]*\s*$", "", title)   # "... - 45367" kodunu at
+    if p.get("color_label"):
+        title += " · " + p["color_label"]
+    return title
 
 
 # -------------------------------------------------------------- aciklama metni
