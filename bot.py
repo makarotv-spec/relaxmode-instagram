@@ -29,6 +29,7 @@ Ayarlar ortam degiskenleriyle verilir (GitHub'da "Secrets" ve "Variables"):
   STORY_NOTE      : Fiyatin altindaki yazi (vars. "Ürün profildeki linkte")
   SHOW_CODE       : "0" ise urun kodu yazilmaz (vars. 1)
   BRAND_COLOR     : Fiyat ve rozet rengi (vars. #C8102E)
+  SHOW_FABRIC     : "0" ise post aciklamasina kumas bilgisi eklenmez (vars. 1)
   MIN_WIDTH       : Paylasilacak kaynak gorselin en az genisligi, piksel (vars. 720).
                     Daha kucuk gorseller bulanik gorunecegi icin hic paylasilmaz.
   STORY_CATEGORIES: Story'lerin secilecegi kategoriler, "||" ile ayrilmis
@@ -774,6 +775,33 @@ def clean_title(p):
 
 
 # -------------------------------------------------------------- aciklama metni
+FABRIC_STOP = r"(?:ürün|urun|model|yıkama|yikama|ölçü|olcu|beden|kalıp|kalip|not|bakım|bakim|boy|renk)\b[^:\n]{0,30}:"
+
+
+def html_lines(s):
+    s = re.sub(r"(?i)<\s*(br|/p|/div|/li|/h\d|/tr)\b[^>]*>", "\n", s or "")
+    s = html.unescape(re.sub(r"<[^>]+>", " ", s)).replace("\xa0", " ")
+    return [re.sub(r"[ \t]+", " ", x).strip() for x in s.split("\n")]
+
+
+def fabric(p):
+    """Aciklamadaki 'Ürün Kumaş Özelliği: ...' bilgisini dondurur (yoksa bos)."""
+    lines = [x for x in html_lines(p.get("description", "")) if x]
+    label = re.compile(r"(?i)(?:ürün\s+)?kuma[şs]\s*(?:özelli[ğg]i|ozelligi|içeriği|icerigi|bilgisi)?\s*:\s*")
+    for i, line in enumerate(lines):
+        m = label.search(line)
+        if not m:
+            continue
+        val = line[m.end():]
+        if not val.strip() and i + 1 < len(lines):
+            val = lines[i + 1]
+        val = re.split(r"(?i)\s+(?=" + FABRIC_STOP + ")", val)[0]
+        val = re.sub(r"%\s+(\d)", r"%\1", val).strip(" .;,-")
+        if val:
+            return val[:90]
+    return ""
+
+
 def build_caption(p):
     title = clean_title(p)
     price, sale = parse_price(p.get("price")), parse_price(p.get("sale_price"))
@@ -785,6 +813,9 @@ def build_caption(p):
         lines.append(f"🔥 %{pct} indirim: {tl(price)} TL yerine {tl(sale)} TL")
     elif price:
         lines.append(f"💰 {tl(price)} TL")
+    fab = fabric(p) if env("SHOW_FABRIC", "1") == "1" else ""
+    if fab:
+        lines.append(f"🧵 Ürün Kumaş Özelliği: {fab}")
     desc = clean_text(p.get("description", ""), 280) if env("INCLUDE_DESC", "0") == "1" else ""
     if desc and desc.lower() != title.lower():
         lines += ["", desc]
