@@ -45,6 +45,18 @@
       "caption": "",
       "at": "2026-11-30T13:00:23+00:00",
       "media_id": "18181212595474226"
+    },
+    {
+      "type": "story",
+      "id": "5007",
+      "title": "Kadın Siyah İnce Bisiklet Yaka Pijama Takımı - 11121989",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5007-1796047060.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-siyah-ince-bisiklet-yaka-pijama---91fe-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-siyah-ince-bisiklet-yaka-pijama-takimi-11121989",
+      "caption": "",
+      "at": "2026-11-30T13:57:42+00:00",
+      "media_id": "18201270928407949"
     }
   ],
   "preview": [
@@ -496,7 +508,8 @@
     "p-590",
     "p-447",
     "p-396",
-    "p-185"
+    "p-185",
+    "p-598"
   ],
   "story_skipped": {
     "p-232": "uygun gorsel yok"
