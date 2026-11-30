@@ -30,11 +30,17 @@ Ayarlar ortam degiskenleriyle verilir (GitHub'da "Secrets" ve "Variables"):
   SHOW_CODE       : "0" ise urun kodu yazilmaz (vars. 1)
   BRAND_COLOR     : Fiyat ve rozet rengi (vars. #C8102E)
   SHOW_FABRIC     : "0" ise post aciklamasina kumas bilgisi eklenmez (vars. 1)
+  SHOW_POST_CODE  : "0" ise post aciklamasina urun kodu eklenmez (vars. 1)
+  OPENERS         : Postun basina rastgele eklenecek acilis cumleleri, her satira bir tane.
+                    Bos ise varsayilan cumleler kullanilir; "-" yazilirsa acilis cumlesi eklenmez.
+  AUTO_TAGS       : "0" ise kategoriden otomatik hashtag uretilmez (vars. 1)
+  CATEGORY_TAGS   : Kategoriye ozel hashtag'ler (JSON): {"Kadın > Elbise": "#elbise #kadınelbise"}
   MIN_WIDTH       : Paylasilacak kaynak gorselin en az genisligi, piksel (vars. 720).
                     Daha kucuk gorseller bulanik gorunecegi icin hic paylasilmaz.
   STORY_CATEGORIES: Story'lerin secilecegi kategoriler, "||" ile ayrilmis
                     (ornek "Kadın > Elbise||Erkek"). Bos ise tum urunler.
   POST_CATEGORIES : Ayni sekilde postlar icin (bos ise tum urunler)
+  POST_PLAN, POST_TODAY : Postlar icin haftalik plan ve sadece bugun secimi (story ile ayni bicim)
   STORY_PLAN      : Haftalik story plani (JSON): {"1": ["Kadın > Elbise"], ... "7": [...]}
                     1 = Pazartesi ... 7 = Pazar
   STORY_TODAY     : Sadece bir gun icin secim (JSON): {"date": "2026-11-24", "cats": [...]}
@@ -703,18 +709,20 @@ def _json_var(name):
 
 
 def selected_categories(mode):
-    if mode == "story":
-        day = story_day()
-        today = _json_var("STORY_TODAY")
-        if today and today.get("date") == day.date().isoformat():
-            print("Kategori kaynagi: sadece bugun icin yapilan secim")
-            return [c for c in today.get("cats", []) if c]
-        plan = _json_var("STORY_PLAN") or {}
-        cats = [c for c in plan.get(str(day.isoweekday()), []) if c]
-        if cats:
-            print("Kategori kaynagi: haftalik plan")
-            return cats
-    raw = env("STORY_CATEGORIES" if mode == "story" else "POST_CATEGORIES", "")
+    """Oncelik: sadece bugun icin secim > haftalik plan > sabit secim > tum urunler.
+    Story ve post icin ayri: STORY_TODAY/STORY_PLAN ve POST_TODAY/POST_PLAN."""
+    prefix = "STORY" if mode == "story" else "POST"
+    day = story_day()
+    today = _json_var(f"{prefix}_TODAY")
+    if today and today.get("date") == day.date().isoformat():
+        print("Kategori kaynagi: sadece bugun icin yapilan secim")
+        return [c for c in today.get("cats", []) if c]
+    plan = _json_var(f"{prefix}_PLAN") or {}
+    cats = [c for c in plan.get(str(day.isoweekday()), []) if c]
+    if cats:
+        print("Kategori kaynagi: haftalik plan")
+        return cats
+    raw = env(f"{prefix}_CATEGORIES", "")
     return [c.strip() for c in raw.split("||") if c.strip()]
 
 
@@ -771,6 +779,7 @@ def is_on_sale(p):
 
 def clean_title(p):
     title = clean_text(p.get("title", ""), 120)
+    title = re.sub(r"^Erkak\b", "Erkek", title)                  # sitedeki yazim hatasi
     return re.sub(r"\s*-+\s*[A-Za-z]*\d[\w-]*\s*$", "", title)   # "... - 45367" kodunu at
 
 
@@ -802,10 +811,65 @@ def fabric(p):
     return ""
 
 
+DEFAULT_OPENERS = [
+    "Rahatlığın yeni adı 🤍",
+    "Bu sezonun favorisi geldi ✨",
+    "Evde de şık olmak mümkün 🏡",
+    "Konforu sevenler için 🌿",
+    "Gardırobunuza yakışacak yeni parça 💫",
+    "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
+]
+STATE_REF = {}   # build_caption'in son kullanilan cumleyi hatirlamasi icin
+
+
+def pick_opener():
+    raw = env("OPENERS", "")
+    if raw.strip() == "-":
+        return ""
+    options = [x.strip() for x in raw.splitlines() if x.strip()] or DEFAULT_OPENERS
+    state = STATE_REF.get("state")
+    last = state.get("last_opener") if state is not None else None
+    pool = [o for o in options if o != last] or options
+    choice = random.choice(pool)
+    if state is not None:
+        state["last_opener"] = choice
+    return choice
+
+
+def tagify(text):
+    t = tr_lower(text)
+    t = re.sub(r"[^0-9a-zçğıöşü]+", "", t)
+    return f"#{t}" if len(t) > 1 else ""
+
+
+def category_tags(p):
+    parts = cat_parts(p)
+    tags = []
+    try:
+        custom = json.loads(env("CATEGORY_TAGS", "") or "{}")
+        custom = {norm(k): v for k, v in custom.items()} if isinstance(custom, dict) else {}
+    except json.JSONDecodeError:
+        custom = {}
+    found_custom = False
+    for i in range(len(parts), 0, -1):                 # en ozel kategoriden genele
+        v = custom.get(norm(" > ".join(parts[:i])))
+        if v:
+            tags += v.split()
+            found_custom = True
+    if not found_custom and env("AUTO_TAGS", "1") == "1" and parts:
+        leaf = parts[-1]
+        tags.append(tagify(leaf))
+        if len(parts) > 1:
+            tags.append(tagify(parts[0] + leaf))      # #kadınelbise
+            tags.append(tagify(parts[0] + "modası" if parts[0] in ("Kadın", "Erkek") else parts[0]))
+    return [t if t.startswith("#") else "#" + t for t in tags if t]
+
+
 def build_caption(p):
     title = clean_title(p)
     price, sale = parse_price(p.get("price")), parse_price(p.get("sale_price"))
-    lines = [f"✨ {title}"]
+    opener = pick_opener()
+    lines = ([opener, ""] if opener else []) + [f"✨ {title}"]
     if price and sale and sale < price and env("SHOW_DISCOUNT", "1") == "0":
         lines.append(f"💰 {tl(sale)} TL")
     elif price and sale and sale < price:
@@ -816,13 +880,21 @@ def build_caption(p):
     fab = fabric(p) if env("SHOW_FABRIC", "1") == "1" else ""
     if fab:
         lines.append(f"🧵 Ürün Kumaş Özelliği: {fab}")
+    code = product_code(p) if env("SHOW_POST_CODE", "1") == "1" else ""
+    if code:
+        lines.append(f"🏷️ Ürün kodu: {code}")
     desc = clean_text(p.get("description", ""), 280) if env("INCLUDE_DESC", "0") == "1" else ""
     if desc and desc.lower() != title.lower():
         lines += ["", desc]
     cta = env("CTA_TEXT", "Satın almak için profildeki linke tıklayın 👆")
     lines += ["", f"🛍️ {cta}"]
-    tags = env("HASHTAGS", "#relaxmode")
-    lines += ["", tags]
+    seen, tags = set(), []
+    for t in env("HASHTAGS", "#relaxmode").split() + category_tags(p):
+        t = t if t.startswith("#") else "#" + t
+        if tr_lower(t) not in seen and len(tags) < 30:          # Instagram en fazla 30 hashtag
+            seen.add(tr_lower(t))
+            tags.append(t)
+    lines += ["", " ".join(tags)]
     return "\n".join(lines)[:2200]
 
 
@@ -883,6 +955,7 @@ def main():
         sys.exit("HATA: XML'de urun bulunamadi. Linkin Facebook/Meta urun XML'i oldugunu kontrol edin.")
 
     state = load_state()
+    STATE_REF["state"] = state
     load_site_categories(state, products)
     state["categories"] = category_list(products)
     if dry:
