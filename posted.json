@@ -23,6 +23,17 @@
       "caption": "",
       "at": "2026-11-30T12:49:41+00:00",
       "media_id": "18137232862667257"
+    },
+    {
+      "type": "story",
+      "id": "3945",
+      "title": "Erkek Pantolon - 2799R",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Ferkek-pantolon-2799r-ba-7a9.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "category": "Erkek > Pantolon",
+      "link": "https://www.relaxmode.com.tr/erkek-pantolon-2799r",
+      "caption": "",
+      "at": "2026-11-30T12:52:58+00:00",
+      "media_id": "17970011463253641"
     }
   ],
   "preview": [
@@ -246,17 +257,66 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
       "at": "2026-11-30T12:40:39+00:00"
+    },
+    "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
+      "paths": [
+        "/erkek-3-iplik-esofman-alti-40071-183",
+        "/erkek-3-iplik-tek-esofman-alti-40073-184",
+        "/erkek-gomlek-pijama-10798-236",
+        "/erkek-gomlek-pijama-takim-10796-235",
+        "/erkek-patli-pijama-takim-10800-238",
+        "/kadin-2-iplik-esofman-alt-40140-214",
+        "/kadin-3-iplik-esofman-alt-40161-294",
+        "/kadin-3-iplik-esofman-alti-40069",
+        "/kadin-3-iplik-esofman-alti-40070",
+        "/kadin-3-iplik-esofman-alti-40074-185",
+        "/kadin-3-iplik-esofman-alti-40118-204",
+        "/kadin-3-iplik-esofman-alti-40119-208",
+        "/kadin-3-iplik-lastik-paca-esofman-alt-40160-293",
+        "/kadin-cimali-esofman-alt-40148-243",
+        "/kadin-dantelli-viskon-pijama-takim-10762-222",
+        "/kadin-dar-paca-esofman-alt-40149-244",
+        "/kadin-ekose-gomlek-gecelik-15227",
+        "/kadin-gomlek-gecelik-15224-239",
+        "/kadin-gomlek-gecelik-15226-229",
+        "/kadin-gomlek-gecelik-15228-240",
+        "/kadin-gomlek-pijama-takim-10778-226",
+        "/kadin-havlu-elbise-45054-192",
+        "/kadin-havlu-elbise-45597-290",
+        "/kadin-havlu-elbise-45609-193",
+        "/kadin-kadife-elbise-45209-170",
+        "/kadin-kapsonlu-tunik-41515-245",
+        "/kadin-kargo-cep-esofman-alt-40147-242",
+        "/kadin-keten-pantolon-26018-200",
+        "/kadin-klasik-esofman-alt-40172",
+        "/kadin-patli-pijama-takim-10763-223",
+        "/kadin-penye-gomlek-gecelik-15160-180",
+        "/kadin-siyah-patli-dantelli-gecelik-15235",
+        "/kadin-tayt-27003",
+        "/kadin-tek-esofman-alti-40058-169",
+        "/kadin-uzun-kol-aksesuarli-bluz-41595-319",
+        "/kadin-v-yaka-pijama-takim-10775-232",
+        "/kadin-v-yaka-pijama-takimi-10773-230",
+        "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
+        "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
+      ],
+      "at": "2026-11-30T12:52:54+00:00"
     }
   },
   "categories": [
+    [
+      "2027 SONBAHAR/KIŞ KOLEKSİYONU",
+      69,
+      "site"
+    ],
     [
       "%70'E VARAN İNDİRİMLİ ÜRÜNLER",
       130,
       "site"
     ],
     [
-      "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      69,
+      "SEÇİLİ ÜRÜNLER 550TL 650TL 750TL",
+      39,
       "site"
     ],
     [
@@ -422,6 +482,7 @@
   ],
   "story_posted": [
     "p-590",
-    "p-447"
+    "p-447",
+    "p-396"
   ]
 }
