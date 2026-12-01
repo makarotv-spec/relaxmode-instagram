@@ -1769,6 +1769,28 @@ def selected_categories(mode):
     return [c.strip() for c in raw.split("||") if c.strip()]
 
 
+def selected_codes(mode):
+    """Panelden urun koduyla secim: STORY_CODES / POST_CODES / REELS_CODES
+    {"codes": ["R1019R", ...], "date": "YYYY-AA-GG" (sadece o gun) ya da ""}."""
+    prefix = {"story": "STORY", "reels": "REELS"}.get(mode, "POST")
+    v = _json_var(f"{prefix}_CODES")
+    if not v:
+        return []
+    d = (v.get("date") or "").strip()
+    if d and d != story_day().date().isoformat():
+        return []
+    return [norm_code(c) for c in v.get("codes", []) if norm_code(c)]
+
+
+def norm_code(c):
+    return re.sub(r"\s+", "", str(c or "")).upper()
+
+
+def product_codes(p):
+    """Bir urunun eslesebilecegi kodlar: basliktaki kod, urun id'si, mpn."""
+    return {norm_code(x) for x in (product_code(p), p.get("id"), p.get("mpn")) if norm_code(x)}
+
+
 def in_categories(p, cats):
     path = norm(" > ".join(cat_parts(p)))
     lp = None
@@ -1823,7 +1845,23 @@ def pick_candidates(products, state, mode, refill=False):
     for p in products:
         if in_stock(p):
             groups.setdefault(group_key(p), p)
-    cats = selected_categories(mode)
+    codes = selected_codes(mode)
+    if codes:
+        wanted = set(codes)
+        filtered = {g: p for g, p in groups.items() if product_codes(p) & wanted}
+        found = set().union(*(product_codes(p) for p in filtered.values())) & wanted if filtered else set()
+        missing = [c for c in codes if c not in found]
+        if missing:
+            print("UYARI: su urun kodlari stokta/XML'de bulunamadi: " + ", ".join(missing))
+        if filtered:
+            print(f"Urun kodu secimi: {', '.join(codes)} -> {len(filtered)} urun (kategori secimi bu tur icin kullanilmadi)")
+            groups = filtered
+            cats = None
+        else:
+            print("UYARI: Girilen urun kodlarinin hicbiri stokta degil; kategori secimine donuluyor.")
+            cats = selected_categories(mode)
+    else:
+        cats = selected_categories(mode)
     if cats:
         filtered = {g: p for g, p in groups.items() if in_categories(p, cats)}
         if filtered:
@@ -1852,6 +1890,20 @@ def pick_candidates(products, state, mode, refill=False):
         again.sort(key=lambda p: order.get(group_key(p), -1))
         out += again
     return out
+
+
+def code_list(products):
+    """Panel icin: stoktaki urunlerin kodlari ve adlari [[kod, ad], ...]."""
+    seen = {}
+    for p in products:
+        if not in_stock(p):
+            continue
+        c = product_code(p)
+        if c and norm_code(c) not in seen:
+            t = clean_text(p.get("title", ""), 120)
+            t = re.sub(r"\s*-+\s*[A-Za-z]*\d[\w-]*\s*$", "", re.sub(r"^Erkak\b", "Erkek", t))
+            seen[norm_code(c)] = [c, t]
+    return sorted(seen.values(), key=lambda x: x[1])
 
 
 def is_on_sale(p):
@@ -2180,6 +2232,7 @@ def main():
     STATE_REF["state"] = state
     load_site_categories(state, products)
     state["categories"] = category_list(products)
+    state["codes"] = code_list(products)
     if dry:
         state["preview"] = []
     errors = []
@@ -2191,6 +2244,11 @@ def main():
         if err:
             print("HATA: " + err)
             errors.append(err)
+            if not dry:
+                state["last_error"] = {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                                       "mode": m, "message": err[:500]}
+        elif not dry:
+            state.pop("last_error", None)
         save_state(state)
     if errors and len(errors) == len(modes):
         sys.exit("HATA: " + " | ".join(errors))
