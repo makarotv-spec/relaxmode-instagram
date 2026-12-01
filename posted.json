@@ -282,6 +282,19 @@
       "at": "2026-12-01T18:03:34+00:00",
       "variant": "fiyatli",
       "media_id": "18137510347681793"
+    },
+    {
+      "type": "story",
+      "id": "5057",
+      "title": "Erkek Yeşil %100 Pamuk Patlı Penye Pijama Takımı - 65146-2R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5057-1796151662.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-yesil-100-pamuk-patli-penye-pija--31407.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-yesil-100-pamuk-patli-penye-pijama-takimi-65146-2r",
+      "caption": "",
+      "at": "2026-12-01T19:01:04+00:00",
+      "variant": "fiyatli",
+      "media_id": "18140097046731744"
     }
   ],
   "preview": [
@@ -746,7 +759,8 @@
     "p-244",
     "p-185|Lacivert",
     "p-397",
-    "p-596"
+    "p-596",
+    "p-610"
   ],
   "story_skipped": {
     "p-284": {
@@ -778,6 +792,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın 3 İplik Eşofman Alt",
       "at": "2026-12-01T17:15:38+00:00"
+    },
+    "p-239": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Gömlek Gecelik",
+      "at": "2026-12-01T19:00:56+00:00"
     }
   },
   "last_opener": "Evde rahatlığın keyfini çıkarın 🌙",
@@ -795,6 +814,628 @@
     "p-420"
   ],
   "last_reels_day": "2026-11-30",
-  "last_story_slot": "2026-12-01T18",
-  "last_post_day": "2026-12-01"
+  "last_story_slot": "2026-12-01T19",
+  "last_post_day": "2026-12-01",
+  "codes": [
+    [
+      "27011R",
+      "Arkadan İp Bağlamalı İp Askılı Yazlık Elbise Elbise"
+    ],
+    [
+      "M2838R",
+      "Boş Kaplı Toparlayıcı Mayo Siyah"
+    ],
+    [
+      "40071",
+      "Erkek 3 İplik Eşofman Altı"
+    ],
+    [
+      "40073",
+      "Erkek 3 İplik Tek Eşofman Altı"
+    ],
+    [
+      "30304R",
+      "Erkek Antrasit %100 Pamuk Patlı Penye Pijama Takımı"
+    ],
+    [
+      "6800-31R",
+      "Erkek Antrasit Penye %100 Pamuk Patlı Pijama Takımı"
+    ],
+    [
+      "2276R",
+      "Erkek Antrasit Penye %100 Pamuk Patlı Pijama Takımı"
+    ],
+    [
+      "DM26109R",
+      "Erkek Antrasit V Yaka Boydan Düğmeli Pijama Takımı"
+    ],
+    [
+      "2283R",
+      "Erkek Bordo Penye %100 Pamuk Patlı Pijama Takımı"
+    ],
+    [
+      "9222R",
+      "Erkek Füme Yuvarlak Yaka Pijama Takımı"
+    ],
+    [
+      "10798",
+      "Erkek Gömlek Pijama"
+    ],
+    [
+      "10796",
+      "Erkek Gömlek Pijama Takım"
+    ],
+    [
+      "KG26611R",
+      "Erkek Haki Midi Yaka Ara Biyeli Pijama Takımı"
+    ],
+    [
+      "65146R",
+      "Erkek Kahve%100 Pamuk Patlı Penye Pijama Takımı"
+    ],
+    [
+      "6510-4ER",
+      "Erkek Kırmızı %100 Pamuk Patlı Pijama Takımı"
+    ],
+    [
+      "2275R",
+      "Erkek Lacivert %100 Pamuk Patlı Penye Pijama Takımı"
+    ],
+    [
+      "DM26112R",
+      "Erkek Lacivert Polo Yaka Pijama Takımı"
+    ],
+    [
+      "KG26603R",
+      "Erkek Lacivert V Yaka Pijama Takımı"
+    ],
+    [
+      "2799R",
+      "Erkek Pantolon"
+    ],
+    [
+      "10800",
+      "Erkek Patlı Pijama Takım"
+    ],
+    [
+      "4040R",
+      "Erkek Siyah Dokuma Pazen Apaj Yaka Pijama Takımı"
+    ],
+    [
+      "CY4014",
+      "Erkek Siyah Ekose Termal Pijama Takımı"
+    ],
+    [
+      "41622R",
+      "Erkek Tek Tişört"
+    ],
+    [
+      "75461",
+      "Erkek Usa Yaka Yarım Kol Fanila"
+    ],
+    [
+      "75463",
+      "Erkek V Yaka Yarım Kol Fanila"
+    ],
+    [
+      "65146-2R",
+      "Erkek Yeşil %100 Pamuk Patlı Penye Pijama Takımı"
+    ],
+    [
+      "R871R",
+      "Erkek İçi Polarlı Yağmurluk"
+    ],
+    [
+      "40140",
+      "Kadın 2 İplik Eşofman Alt"
+    ],
+    [
+      "26051R",
+      "Kadın 2 İplik Spor Eşofman Takım"
+    ],
+    [
+      "40069",
+      "Kadın 3 İplik %100 Pamuk Eşofman Altı"
+    ],
+    [
+      "40161",
+      "Kadın 3 İplik Eşofman Alt"
+    ],
+    [
+      "40070",
+      "Kadın 3 İplik Eşofman Altı"
+    ],
+    [
+      "40074",
+      "Kadın 3 İplik Eşofman Altı"
+    ],
+    [
+      "40118",
+      "Kadın 3 İplik Eşofman Altı"
+    ],
+    [
+      "40119",
+      "Kadın 3 İplik Eşofman Altı"
+    ],
+    [
+      "40160",
+      "Kadın 3 İplik Lastik Paça Eşofman Alt"
+    ],
+    [
+      "27005R",
+      "Kadın 3'Lü Takım"
+    ],
+    [
+      "1855-8R",
+      "Kadın Bej %100 Pamuk İp Askılı Şortlu Pijama Takım"
+    ],
+    [
+      "90792-1R",
+      "Kadın Bej Bisiklet Yaka Penye Pijama Takımı"
+    ],
+    [
+      "2054R",
+      "Kadın Bej Kapri Pijama Takımı"
+    ],
+    [
+      "28095R",
+      "Kadın Bej Spor Eşofman Takımı"
+    ],
+    [
+      "7624-9R",
+      "Kadın Bej İp Askılı Şortlu Pijama Takım"
+    ],
+    [
+      "297RLX",
+      "Kadın Beyaz Baskılı %100 Pamuk Tişört"
+    ],
+    [
+      "297RLX-1",
+      "Kadın Beyaz Baskılı %100 Pamuk Tişört"
+    ],
+    [
+      "297RLX-2",
+      "Kadın Beyaz Baskılı %100 Pamuk Tişört"
+    ],
+    [
+      "297RLX-3",
+      "Kadın Beyaz Baskılı %100 Pamuk Tişört"
+    ],
+    [
+      "26039",
+      "Kadın Camel Pantolon"
+    ],
+    [
+      "10762",
+      "Kadın Dantelli Viskon Pijama Takım"
+    ],
+    [
+      "40149",
+      "Kadın Dar Paça Eşofman Alt"
+    ],
+    [
+      "45005",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45046",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45278",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45279",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45463",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45459",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45280",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45285",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45276",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45292",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45458",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45441",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45402",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45549",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45550",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45559",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45577",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45431",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "45290",
+      "Kadın Dokuma Elbise"
+    ],
+    [
+      "12220R",
+      "Kadın Düğme Detaylı Örgü Triko Hırka"
+    ],
+    [
+      "15227",
+      "Kadın Ekose Gömlek Gecelik"
+    ],
+    [
+      "286RLX",
+      "Kadın Ekru Bol Paça Keten Pantolon"
+    ],
+    [
+      "7900-15R",
+      "Kadın Ekru Termal Bisiklet Yaka Pijama Takımı"
+    ],
+    [
+      "8816-11R",
+      "Kadın Ekru İnce Patlı Pijama Takımı"
+    ],
+    [
+      "5355-5R",
+      "Kadın Gri Dublin Raporlu Büstiyerli Şortlu 3'Lü Pijama Takım"
+    ],
+    [
+      "5102RLX",
+      "Kadın Gri Havuç Paça Keten Pantolon"
+    ],
+    [
+      "7900-7R",
+      "Kadın Gri Termal Bisiklet Yaka Pijama Takımı"
+    ],
+    [
+      "1900R",
+      "Kadın Gri/Bej Ceket"
+    ],
+    [
+      "15226",
+      "Kadın Gömlek Gecelik"
+    ],
+    [
+      "15224",
+      "Kadın Gömlek Gecelik"
+    ],
+    [
+      "15228",
+      "Kadın Gömlek Gecelik"
+    ],
+    [
+      "10778",
+      "Kadın Gömlek Pijama Takım"
+    ],
+    [
+      "LB1009R",
+      "Kadın Haki Müslin Gömlek Pantolon Takım"
+    ],
+    [
+      "45054",
+      "Kadın Havlu Elbise"
+    ],
+    [
+      "45609",
+      "Kadın Havlu Elbise"
+    ],
+    [
+      "45597",
+      "Kadın Havlu Elbise"
+    ],
+    [
+      "26013R",
+      "Kadın Jakar Kalp Desen Beyaz İp Askılı Şortlu Pijama Takımı"
+    ],
+    [
+      "45209",
+      "Kadın Kadife Elbise"
+    ],
+    [
+      "3249R",
+      "Kadın Kahverengi Deri Pantolon"
+    ],
+    [
+      "200R",
+      "Kadın Kahverengi Tokalı Pantolon"
+    ],
+    [
+      "75613",
+      "Kadın Kalın Askılı Jakarlı Atlet"
+    ],
+    [
+      "41515",
+      "Kadın Kapşonlu Tunik"
+    ],
+    [
+      "40147",
+      "Kadın Kargo Cep Eşofman Alt"
+    ],
+    [
+      "45367",
+      "Kadın Keten Elbise"
+    ],
+    [
+      "45569",
+      "Kadın Keten Elbise"
+    ],
+    [
+      "45556",
+      "Kadın Keten Elbise"
+    ],
+    [
+      "45649",
+      "Kadın Keten Elbise"
+    ],
+    [
+      "45571",
+      "Kadın Keten Elbise"
+    ],
+    [
+      "26018",
+      "Kadın Keten Pantolon"
+    ],
+    [
+      "40172",
+      "Kadın Klasik Eşofman Alt"
+    ],
+    [
+      "90799R",
+      "Kadın Koyu Lacivert %100 Pamuk Bisiklet Yaka Penye Pijama Takımı"
+    ],
+    [
+      "26028R",
+      "Kadın Kupra Gri Kolsuz Modal Elbise"
+    ],
+    [
+      "LB1002R",
+      "Kadın Kırmızı Viskon Gömlek Pijama Takımı"
+    ],
+    [
+      "23116",
+      "Kadın Kısa Şort"
+    ],
+    [
+      "8980-2R",
+      "Kadın Lacivert Waffle Göğüs Cepli Uzunkol Pijama Takımı"
+    ],
+    [
+      "5547-4R",
+      "Kadın Lila Fransız Kadife Baskılı 3'Lü Pijama Takımı"
+    ],
+    [
+      "7900-13R",
+      "Kadın Mavi Termal Bisiklet Yaka Pijama Takımı"
+    ],
+    [
+      "26036R",
+      "Kadın Mavi Çizgili Gömlek Pijama Takım"
+    ],
+    [
+      "75456",
+      "Kadın Modal Basic Yüksel Bel Slip"
+    ],
+    [
+      "45304",
+      "Kadın Modal Elbise"
+    ],
+    [
+      "45302",
+      "Kadın Modal Elbise"
+    ],
+    [
+      "45330",
+      "Kadın Modal Elbise"
+    ],
+    [
+      "45307",
+      "Kadın Modal Elbise"
+    ],
+    [
+      "45308",
+      "Kadın Modal Elbise"
+    ],
+    [
+      "45322",
+      "Kadın Modal Elbise"
+    ],
+    [
+      "75470",
+      "Kadın Modal İp Askılı Atlet"
+    ],
+    [
+      "10763",
+      "Kadın Patlı Pijama Takım"
+    ],
+    [
+      "708371R",
+      "Kadın Pembe Kaşkorse Önü Fiyonk Şortlu Takım"
+    ],
+    [
+      "7900-14R",
+      "Kadın Pembe Termal Bisiklet Yaka Pijama Takımı"
+    ],
+    [
+      "8940-6R",
+      "Kadın Pembe Waffle Uzunkol Cepli Bisiklet Yaka Pijama Takımı"
+    ],
+    [
+      "D99786R",
+      "Kadın Retro Süet Kahverengi Oversize Ceket"
+    ],
+    [
+      "15199",
+      "Kadın Saten Gecelik"
+    ],
+    [
+      "90800R",
+      "Kadın Siyah %100 Pamuk Bisiklet Yaka Penye Pijama Takımı"
+    ],
+    [
+      "15235",
+      "Kadın Siyah Patlı Dantelli Gecelik"
+    ],
+    [
+      "26053R",
+      "Kadın Siyah Spor Eşofman Takım"
+    ],
+    [
+      "11121989",
+      "Kadın Siyah İnce Bisiklet Yaka Pijama Takımı"
+    ],
+    [
+      "28039R",
+      "Kadın Siyah/Leopar Pijama Takım"
+    ],
+    [
+      "27003",
+      "Kadın Tayt"
+    ],
+    [
+      "40058",
+      "Kadın Tek Eşofman Altı"
+    ],
+    [
+      "15160",
+      "Kadın Termal Gömlek Gecelik"
+    ],
+    [
+      "41595",
+      "Kadın Uzun Kol Aksesuarlı Bluz"
+    ],
+    [
+      "10775",
+      "Kadın V Yaka Pijama Takım"
+    ],
+    [
+      "10779",
+      "Kadın V Yaka Pijama Takım"
+    ],
+    [
+      "10773",
+      "Kadın V Yaka Pijama Takımı"
+    ],
+    [
+      "30211R",
+      "Kadın Yeni Yıl Temalı Pembe Yumoş Viskon Pijama Takım"
+    ],
+    [
+      "40148",
+      "Kadın Çımalı Eşofman Alt"
+    ],
+    [
+      "45274",
+      "Kadın Örme Viskon Elbise"
+    ],
+    [
+      "45269",
+      "Kadın Örme Viskon Elbise"
+    ],
+    [
+      "45273",
+      "Kadın Örme Viskon Elbise"
+    ],
+    [
+      "45272",
+      "Kadın Örme Viskon Elbise"
+    ],
+    [
+      "R1019R",
+      "Kadın İçi Polarlı Yağmurluk"
+    ],
+    [
+      "23113",
+      "Kadın Şort"
+    ],
+    [
+      "23127",
+      "Kadın Şort"
+    ],
+    [
+      "B1803R",
+      "Kaplı Bikini Takım Fuşya"
+    ],
+    [
+      "M2803R",
+      "Kaplı Mayo Bordo"
+    ],
+    [
+      "05274",
+      "Kız/Erkek Çocuk %100 Pamuk Kapşonlu Eşofman Takımı"
+    ],
+    [
+      "27015R",
+      "Mor İp Askılı Yazlık Elbise"
+    ],
+    [
+      "MK3751R",
+      "Siyah Telli Mayokini"
+    ],
+    [
+      "M2800R",
+      "Straplez Mayo Siyah"
+    ],
+    [
+      "M2818R",
+      "Toparlayıcı Mayo Mavi"
+    ],
+    [
+      "M2813R",
+      "Toparlayıcı V Yaka Mayo Kırmızı"
+    ],
+    [
+      "M2810R",
+      "U Yaka Desen Çapraz Mayo Yeşil"
+    ],
+    [
+      "M2957R",
+      "U Yaka Mayo - Mavi"
+    ],
+    [
+      "78275R",
+      "Unisex Mavi %100 Pamuk Kapşonlu Peştemal Bornoz"
+    ],
+    [
+      "75602",
+      "Unisex V Yaka Uzun Kol Fanila"
+    ],
+    [
+      "M2831R",
+      "İnce Askılı Mayo Bej"
+    ]
+  ]
 }
