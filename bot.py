@@ -2081,7 +2081,7 @@ def detect_mode():
     dakikasi 1 olan zamanlama story, 2 olan reels, 0 olan post.
     Diger dakikalar (yedek tetikleyici) 'auto': o an yapilmasi gereken ne varsa onu yapar."""
     mode = env("MODE", "").lower()
-    if mode in ("post", "story", "reels"):
+    if mode in ("post", "story", "reels", "auto"):
         return mode
     sched = env("SCHEDULE", "")
     minute = sched.split()[0] if sched else ""
@@ -2153,7 +2153,7 @@ def main():
     feed_url = env("FEED_URL", required=True)
     dry = env("DRY_RUN", "0") == "1"
     mode = detect_mode()
-    manual = env("MODE", "") != ""
+    manual = env("MODE", "").lower() in ("post", "story", "reels")
     state = load_state()
     if mode == "auto":
         modes = due_modes(state)
