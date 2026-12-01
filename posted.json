@@ -218,6 +218,18 @@
       "caption": "",
       "at": "2026-12-01T11:47:04+00:00",
       "media_id": "18152786389604497"
+    },
+    {
+      "type": "story",
+      "id": "4940",
+      "title": "Kadın Pembe Waffle Uzunkol Cepli Bisiklet Yaka Pijama Takımı - 8940-6R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4940-1796131114.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-pembe-waffle-uzunkol-cepli-bisik-94-a7c.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-pembe-waffle-uzunkol-cepli-bisiklet-yaka-pijama-takimi-8940-6r",
+      "caption": "",
+      "at": "2026-12-01T13:18:36+00:00",
+      "media_id": "17935305324165683"
     }
   ],
   "preview": [
@@ -489,7 +501,7 @@
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      83,
+      84,
       "site"
     ],
     [
@@ -554,7 +566,7 @@
     ],
     [
       "Kadın",
-      137,
+      140,
       "xml"
     ],
     [
@@ -614,7 +626,7 @@
     ],
     [
       "Kadın > Pijama Takım",
-      34,
+      37,
       "xml"
     ],
     [
@@ -677,7 +689,8 @@
     "p-182|Mavi",
     "p-572",
     "p-589",
-    "p-554"
+    "p-554",
+    "p-582"
   ],
   "story_skipped": {
     "p-284": {
@@ -706,6 +719,6 @@
     "p-420"
   ],
   "last_reels_day": "2026-11-30",
-  "last_story_slot": "2026-12-01T11",
+  "last_story_slot": "2026-12-01T13",
   "last_post_day": "2026-12-01"
 }
