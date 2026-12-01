@@ -47,7 +47,7 @@ Ayarlar ortam degiskenleriyle verilir (GitHub'da "Secrets" ve "Variables"):
   REELS_SUBTITLE  : Basligin altindaki yazi (vars. "RELAX MODE")
   REELS_WORDS     : Kapanistan once tek tek belirecek kelimeler, | ile (vars. "RAHAT.|ŞIK.|SENİN.")
   REELS_NAMES     : "1" ise cekimlerde urun adi kucuk yazilir (vars. 0)
-  REELS_SHOT      : Her cekimin suresi, saniye (vars. 1.1)
+  REELS_SHOT      : Her cekimin suresi, saniye (vars. 2.5)
   REELS_QUESTION  : "0" ise Reels aciklamasinin sonuna soru eklenmez (vars. 1)
   REELS_QUESTIONS : Kendi sorulariniz, | ile ayrilmis
   REELS_EVERY_DAYS: Reels kac gunde bir paylasilsin (vars. 2). Elle baslatilan paylasimlar bu kurala bakmaz.
@@ -1125,7 +1125,7 @@ def build_ritim(c):
             (c["title"], "bold", int(88 * sc), (255, 255, 255), (RW // 2, RH // 2), "mm", t / 0.15, 0),
             (c["sub"], "medium", 38, (255, 230, 230), (RW // 2, RH // 2 + 110), "mm", (t - 0.4) / 0.2, 14)])
     segs.append((intro, 1.0, "flash"))
-    dur = max(0.45, c["shot"] * 0.5)
+    dur = max(1.2, c["shot"] * 0.6)
     wi = 0
     for i, (img, p) in enumerate(shots):
         mv = ["zin", "zout"][i % 2]
@@ -1249,9 +1249,14 @@ def render_reels(products, style=None):
         return ch
     title = pick("REELS_TITLE", REELS_TITLES, "last_reels_title")
     # muzik temposu ile cekim suresi eslesir: her cekim 2 vurus
-    want = float(env("REELS_SHOT", "1.1") or 1.1)
-    bpm = int(max(84, min(128, round(120 / want))))
-    shot = 120.0 / bpm
+    # her cekim 4 vurus (uzun cekimlerde) ya da 2 vurus surer; kesmeler vurusa denk gelir
+    try:
+        want = max(0.8, min(5.0, float(env("REELS_SHOT", "2.5") or 2.5)))
+    except ValueError:
+        want = 2.5
+    beats = 4 if want >= 1.8 else 2
+    bpm = int(max(84, min(128, round(60 * beats / want))))
+    shot = 60.0 * beats / bpm
     words_raw = pick("REELS_WORDS", REELS_WORD_SETS, "last_reels_words")
     ctx = {
         "Image": Image, "ImageDraw": ImageDraw, "ImageOps": ImageOps, "ImageEnhance": ImageEnhance,
@@ -1966,7 +1971,8 @@ def publish(ig_user, token, image_url, caption=None, story=False):
 # ------------------------------------------------------------------------ ana
 def detect_mode():
     """MODE (elle calistirma) yoksa, zamanlamadan anlar:
-    dakikasi 1 olan zamanlama (ornek "1 7-21 * * *") story, digerleri post."""
+    dakikasi 1 olan zamanlama story, 2 olan reels, 0 olan post.
+    Diger dakikalar (yedek tetikleyici) 'auto': o an yapilmasi gereken ne varsa onu yapar."""
     mode = env("MODE", "").lower()
     if mode in ("post", "story", "reels"):
         return mode
@@ -1976,20 +1982,87 @@ def detect_mode():
         return "story"
     if minute == "2":
         return "reels"
-    return "post"
+    if minute == "0" or not sched:
+        return "post"
+    return "auto"
+
+
+def schedule_hours():
+    """Workflow dosyasindaki (panelin yazdigi) post/story/reels saatlerini UTC olarak okur.
+    Basinda # olan satir kapali sayilir."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".github", "workflows", "instagram.yml")
+    hours = {"post": set(), "story": set(), "reels": set()}
+    try:
+        text = open(path, encoding="utf-8").read()
+    except OSError:
+        return hours
+    names = {"0": "post", "1": "story", "2": "reels"}
+    for m in re.finditer(r'^\s*(#\s*)?-\s*cron:\s*"(\d+)\s+(\S+)\s+\*\s+\*\s+\*"', text, re.M):
+        if m.group(1) or m.group(2) not in names:
+            continue
+        for part in m.group(3).split(","):
+            if "-" in part:
+                a, b = part.split("-", 1)
+                hours[names[m.group(2)]].update(range(int(a), int(b) + 1))
+            elif part.isdigit():
+                hours[names[m.group(2)]].add(int(part))
+    return hours
+
+
+def slot_key():
+    """Bu saatin story kimligi (UTC saat)."""
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H")
+
+
+def already_done(mode, state):
+    """Zamanlanmis bir calisma, bu saatin/gunun paylasimi zaten yapildiysa tekrar etmesin."""
+    if mode == "story":
+        return state.get("last_story_slot") == slot_key()
+    if mode == "post":
+        return state.get("last_post_day") == now_tr().date().isoformat()
+    return False
+
+
+def due_modes(state):
+    """Yedek tetikleyici: GitHub zamanlamayi atlarsa kacan paylasimi yakala."""
+    hours = schedule_hours()
+    h = datetime.now(timezone.utc).hour
+    out = []
+    if h in hours["story"] and not already_done("story", state):
+        out.append("story")
+    # post: bugunun post saati gectiyse ve bugun post yapilmadiysa (TR gunu ayni kalsin diye gece 21 UTC'ye kadar)
+    if any(x <= h for x in hours["post"]) and h <= 20 and not already_done("post", state):
+        out.append("post")
+    if any(x <= h for x in hours["reels"]) and h <= 20:
+        every = max(1, int(env("REELS_EVERY_DAYS", "2") or 2))
+        last = state.get("last_reels_day")
+        today = now_tr().date()
+        if not last or (today - datetime.fromisoformat(last).date()).days >= every:
+            out.append("reels")
+    return out
 
 
 def main():
     feed_url = env("FEED_URL", required=True)
     dry = env("DRY_RUN", "0") == "1"
     mode = detect_mode()
+    manual = env("MODE", "") != ""
+    state = load_state()
+    if mode == "auto":
+        modes = due_modes(state)
+        if not modes:
+            print("Yedek kontrol: su an yapilmasi gereken paylasim yok (hepsi zamaninda yapilmis).")
+            return
+        print("Yedek kontrol: kacirilan paylasim yakalandi -> " + ", ".join(modes))
+    else:
+        if not manual and not dry and already_done(mode, state):
+            print(f"{mode.upper()}: bu saatin/gunun paylasimi zaten yapilmis; atlandi.")
+            return
+        modes = [mode]
     ig_user = token = None
     if not dry:
         ig_user = env("IG_USER_ID", required=True)
         token = env("ACCESS_TOKEN", required=True)
-    per_run = 1 if mode == "story" else int(env("POSTS_PER_RUN", "1"))
-    also_story = mode == "post" and env("POST_STORY", "0") == "1"
-    print(f"Calisma turu: {mode.upper()}" + (" (test)" if dry else ""))
 
     print(f"XML indiriliyor: {feed_url}")
     products = parse_feed(http_get(feed_url, timeout=120))
@@ -1997,16 +2070,30 @@ def main():
     if not products:
         sys.exit("HATA: XML'de urun bulunamadi. Linkin Facebook/Meta urun XML'i oldugunu kontrol edin.")
 
-    state = load_state()
     STATE_REF["state"] = state
     load_site_categories(state, products)
     state["categories"] = category_list(products)
     if dry:
         state["preview"] = []
+    errors = []
+    for m in modes:
+        try:
+            err = run_mode(m, products, state, dry, manual, ig_user, token)
+        except Exception as e:            # bir tur hata verirse digeri yine denensin
+            err = f"{m.upper()} hatasi: {e}"
+        if err:
+            print("HATA: " + err)
+            errors.append(err)
+        save_state(state)
+    if errors and len(errors) == len(modes):
+        sys.exit("HATA: " + " | ".join(errors))
+
+
+def run_mode(mode, products, state, dry, manual, ig_user, token):
+    """Tek bir turu (post / story / reels) calistirir. Hata metni ya da None dondurur."""
+    print(f"\n===== Calisma turu: {mode.upper()}" + (" (test)" if dry else "") + " =====")
     k = KEYS[mode]
-    done = 0
     if mode == "reels":
-        manual = env("MODE", "") != ""
         every = max(1, int(env("REELS_EVERY_DAYS", "2") or 2))
         last = state.get("last_reels_day")
         today = now_tr().date()
@@ -2014,16 +2101,17 @@ def main():
             gap = (today - datetime.fromisoformat(last).date()).days
             if gap < every:
                 print(f"Reels {every} gunde bir paylasiliyor; son Reels {gap} gun once. Bugun atlandi.")
-                save_state(state)
-                return
+                return None
         done = run_reels(products, state, dry, ig_user, token)
         if done and not dry:
             state["last_reels_day"] = today.isoformat()
-        save_state(state)
         if not done:
-            sys.exit("HATA: Reels icin uygun urun bulunamadi.")
+            return "Reels icin uygun urun bulunamadi."
         print(f"Bitti: Reels ({done} urun).")
-        return
+        return None
+    per_run = 1 if mode == "story" else int(env("POSTS_PER_RUN", "1"))
+    also_story = mode == "post" and env("POST_STORY", "0") == "1"
+    done = 0
     for attempt in range(2):
         candidates = pick_candidates(products, state, mode)
         print(f"Paylasilabilecek aday urun grubu: {len(candidates)}")
@@ -2032,11 +2120,15 @@ def main():
             break
         print("Kalan urunlerde uygun gorsel yok; liste sifirlaniyor ve basa donuluyor.")
         state[k["posted"]] = []
-
-    save_state(state)
     if done == 0:
-        sys.exit("HATA: Paylasilabilecek uygun urun bulunamadi (gorsel formati/orani loglarda).")
+        return "Paylasilabilecek uygun urun bulunamadi (gorsel formati/orani loglarda)."
+    if not dry:
+        if mode == "story":
+            state["last_story_slot"] = slot_key()
+        else:
+            state["last_post_day"] = now_tr().date().isoformat()
     print(f"Bitti: {done} urun islendi.")
+    return None
 
 
 def post_from(candidates, state, mode, per_run, dry, also_story, ig_user, token):
