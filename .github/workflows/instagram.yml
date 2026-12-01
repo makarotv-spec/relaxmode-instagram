@@ -9,6 +9,8 @@ on:
     - cron: "1 7,8,9,10,11,12,13,14,15,16,17,18,19,20,21 * * *"
     # REELS : dakikasi 2 olan satir.  16 UTC = 19:02 TR
     - cron: "2 16 * * *"
+    # YEDEK : kacan paylasimi yakalar
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
