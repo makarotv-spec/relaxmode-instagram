@@ -469,6 +469,82 @@ def render_story(base_bytes, p):
     return buf.getvalue()
 
 
+def render_story_strip(src_bytes, p, show_price=True):
+    """Urunu hic kapatmayan story: arka plan urunun bulanik hali, urun ortada tam gorunur,
+    fiyat ve kod urunun ALTINDAKI bos serit uzerinde. Instagram'in ust (profil adi) ve alt
+    (mesaj yaz) alanlarina yazi denk gelmez. JPEG bytes dondurur."""
+    import io
+    Image, ImageDraw, _, ImageOps = pil()
+    from PIL import ImageFilter, ImageEnhance
+    W, H = 1080, 1920
+    brand = hex_rgb(env("BRAND_COLOR", "#99061E"))
+    src = Image.open(io.BytesIO(src_bytes)).convert("RGB")
+
+    # arka plan: urunun kendisi, buyutulmus + bulanik + karartilmis (renkler uyumlu olur)
+    bg = ImageOps.fit(src, (W // 4, H // 4), centering=(0.5, 0.45)).filter(ImageFilter.GaussianBlur(12))
+    bg = ImageEnhance.Brightness(bg.resize((W, H), Image.BILINEAR)).enhance(0.42)
+    canvas = bg.convert("RGBA")
+
+    # urun: 120..1390 arasina sigdir (oran korunur, kirpilmaz)
+    top, bot, maxw = 120, 1390, 1000
+    sc = min(maxw / src.width, (bot - top) / src.height)
+    pw, ph = int(src.width * sc), int(src.height * sc)
+    prod = src.resize((pw, ph), Image.LANCZOS)
+    px, py = (W - pw) // 2, top + ((bot - top) - ph) // 2
+    rad = 28
+    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rounded_rectangle((px, py + 14, px + pw, py + ph + 14), rad, fill=(0, 0, 0, 120))
+    canvas = Image.alpha_composite(canvas, shadow.filter(ImageFilter.GaussianBlur(18)))
+    mask = Image.new("L", (pw, ph), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, pw - 1, ph - 1), rad, fill=255)
+    canvas.paste(prod, (px, py), mask)
+
+    # alt serit: fiyat / kod
+    d = ImageDraw.Draw(canvas)
+    price, sale = parse_price(p.get("price")), parse_price(p.get("sale_price"))
+    discounted = bool(price and sale and sale < price)
+    final = sale if discounted else price
+    code = product_code(p) if env("SHOW_CODE", "1") == "1" else ""
+    note = env("STORY_NOTE", "Ürün profildeki linkte")
+    cx, y = W // 2, py + ph + 44
+    white, soft = (255, 255, 255, 255), (235, 228, 224, 255)
+
+    def center(txt, f, yy, fill):
+        d.text((cx, yy), txt, font=f, fill=fill, anchor="mt")
+        return d.textbbox((cx, yy), txt, font=f, anchor="mt")
+
+    if show_price and final:
+        if discounted:
+            pct = round((price - sale) / price * 100)
+            f_old, f_pill = font("medium", 46), font("bold", 34)
+            old_txt, pill_txt = f"{tl(price)} TL", f"%{pct} İNDİRİM"
+            ow, pwid = d.textlength(old_txt, font=f_old), d.textlength(pill_txt, font=f_pill) + 44
+            gap = 26
+            x = cx - (ow + gap + pwid) / 2
+            d.text((x, y + 4), old_txt, font=f_old, fill=soft)
+            bb = d.textbbox((x, y + 4), old_txt, font=f_old)
+            mid = (bb[1] + bb[3]) // 2 + 2
+            d.line((bb[0] - 4, mid, bb[2] + 4, mid), fill=brand + (255,), width=5)
+            px0 = x + ow + gap
+            d.rounded_rectangle((px0, y, px0 + pwid, y + 62), 31, fill=brand + (255,))
+            d.text((px0 + pwid / 2, y + 31), pill_txt, font=f_pill, fill=white, anchor="mm")
+            y += 78
+        bb = center(f"{tl(final)} TL", font("bold", 100), y - 8, white)
+        y = bb[3] + 22
+        line = " · ".join(x for x in (f"Ürün kodu: {code}" if code else "", note) if x)
+        if line:
+            center(line, font("medium", 32), y, soft)
+    else:
+        if code:
+            bb = center(f"Ürün kodu: {code}", font("bold", 62), y, white)
+            y = bb[3] + 22
+        if note:
+            center(note, font("medium", 38), y, soft)
+    buf = io.BytesIO()
+    canvas.convert("RGB").save(buf, "JPEG", quality=92, optimize=True)
+    return buf.getvalue()
+
+
 CARD_BOX = {}     # son cizilen fiyat kutusunun konumu (buzlu cam efekti icin)
 
 
@@ -648,14 +724,45 @@ def _host(files):
     return None
 
 
+def price_test_variant(day=None):
+    """2 haftalik fiyat testi: STORY_TEST_START (YYYY-AA-GG) ayarliysa gun gun
+    'fiyatli' / 'fiyatsiz' doner. Test yoksa ya da bittiyse None."""
+    start = env("STORY_TEST_START", "").strip()
+    if not start:
+        return None
+    try:
+        d0 = datetime.fromisoformat(start).date()
+    except ValueError:
+        return None
+    try:
+        days = max(2, int(env("STORY_TEST_DAYS", "14") or 14))
+    except ValueError:
+        days = 14
+    day = day or story_day().date()
+    n = (day - d0).days
+    if n < 0 or n >= days:
+        return None
+    return "fiyatli" if n % 2 == 0 else "fiyatsiz"
+
+
+def story_shows_price():
+    v = price_test_variant()
+    if v:
+        return v == "fiyatli"
+    return env("STORY_PRICE", "1") == "1"
+
+
 def story_with_badge(p, base_url, src):
     """Story gorselini indirip fiyat etiketini ekler ve yayinlar. Olmazsa None."""
     try:
-        try:
-            base = http_get(base_url, timeout=60)
-        except Exception:
-            base = http_get(src, timeout=60)
-        data = render_story(base, p)
+        if env("STORY_LAYOUT", "serit") == "serit":
+            data = render_story_strip(http_get(src, timeout=60), p, story_shows_price())
+        else:
+            try:
+                base = http_get(base_url, timeout=60)
+            except Exception:
+                base = http_get(src, timeout=60)
+            data = render_story(base, p)
     except Exception as e:
         print(f"UYARI: fiyat etiketi eklenemedi ({e}); etiketsiz gorsel kullanilacak.")
         return None
@@ -2155,6 +2262,8 @@ def post_from(candidates, state, mode, per_run, dry, also_story, ig_user, token)
             "link": p.get("link", ""), "caption": caption,
             "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         }
+        if mode == "story" and price_test_variant():
+            info["variant"] = price_test_variant()
         if dry:
             print("DRY_RUN acik: paylasim yapilmadi.")
             state.setdefault("preview", []).append(info)
