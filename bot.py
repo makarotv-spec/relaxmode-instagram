@@ -229,8 +229,40 @@ def clean_text(s, limit=280):
 
 
 # ------------------------------------------------------ gorsel uygunluk testi
+def jpeg_orientation(data):
+    """JPEG icindeki EXIF 'dondur' bilgisi (1 = duz; 5-8 = 90 derece donuk). Bulunamazsa 1."""
+    try:
+        i = 2
+        while i < len(data) - 4 and data[i] == 0xFF:
+            marker, seg = data[i + 1], int.from_bytes(data[i + 2:i + 4], "big")
+            if marker == 0xE1 and data[i + 4:i + 10] == b"Exif\x00\x00":
+                t = i + 10
+                le = data[t:t + 2] == b"II"
+                bo = "little" if le else "big"
+                ifd = t + int.from_bytes(data[t + 4:t + 8], bo)
+                for k in range(int.from_bytes(data[ifd:ifd + 2], bo)):
+                    e = ifd + 2 + k * 12
+                    if int.from_bytes(data[e:e + 2], bo) == 0x0112:
+                        return int.from_bytes(data[e + 8:e + 10], bo) or 1
+                return 1
+            if marker == 0xDA:
+                break
+            i += 2 + seg
+    except Exception:
+        pass
+    return 1
+
+
 def jpeg_size(data):
-    """JPEG baslik bilgisinden (genislik, yukseklik) okur."""
+    """JPEG baslik bilgisinden (genislik, yukseklik) okur; EXIF ile 90 derece
+    donuk kaydedilmis fotograflarda ekranda gorunen (dik) olculeri dondurur."""
+    size = _jpeg_raw_size(data)
+    if size and jpeg_orientation(data) in (5, 6, 7, 8):
+        return size[1], size[0]
+    return size
+
+
+def _jpeg_raw_size(data):
     if data[:2] != b"\xff\xd8":
         return None
     i = 2
@@ -303,6 +335,8 @@ def usable_image(url):
     size = jpeg_size(data)
     if not size:
         return False, "JPEG degil (Instagram sadece JPEG kabul ediyor)"
+    if jpeg_orientation(data) != 1 and "wsrv.nl" not in url:
+        return False, "fotografta dondurme bilgisi var; Instagram yan gosterebilir, duzeltilecek"
     w, h = size
     if w < min(min_width(), 1080) and "wsrv.nl" not in url:
         return False, f"cok kucuk ({w}x{h}); bulanik gorunur"
@@ -447,7 +481,7 @@ def render_story(base_bytes, p):
     """1080x1920 story gorselinin uzerine fiyat kutusu ve indirim rozeti cizer; JPEG bytes dondurur."""
     import io
     Image, _, _, ImageOps = pil()
-    img = Image.open(io.BytesIO(base_bytes)).convert("RGB")
+    img = upright(Image.open(io.BytesIO(base_bytes))).convert("RGB")
     if img.size != (1080, 1920):
         img = ImageOps.fit(img, (1080, 1920), centering=(0.5, 0.4))
     try:
@@ -469,6 +503,16 @@ def render_story(base_bytes, p):
     return buf.getvalue()
 
 
+def upright(img):
+    """Telefonla cekilip 'dondur' bilgisi (EXIF) dosyaya yazilmis fotograflari dik cevirir.
+    Site bu bilgiye gore dik gosterir; Pillow ise kendiliginden uygulamaz."""
+    try:
+        from PIL import ImageOps
+        return ImageOps.exif_transpose(img)
+    except Exception:
+        return img
+
+
 def render_story_strip(src_bytes, p, show_price=True):
     """Urunu hic kapatmayan story: arka plan urunun bulanik hali, urun ortada tam gorunur,
     fiyat ve kod urunun ALTINDAKI bos serit uzerinde. Instagram'in ust (profil adi) ve alt
@@ -478,7 +522,7 @@ def render_story_strip(src_bytes, p, show_price=True):
     from PIL import ImageFilter, ImageEnhance
     W, H = 1080, 1920
     brand = hex_rgb(env("BRAND_COLOR", "#99061E"))
-    src = Image.open(io.BytesIO(src_bytes)).convert("RGB")
+    src = upright(Image.open(io.BytesIO(src_bytes))).convert("RGB")
 
     # arka plan: urunun kendisi, buyutulmus + bulanik + karartilmis (renkler uyumlu olur)
     bg = ImageOps.fit(src, (W // 4, H // 4), centering=(0.5, 0.45)).filter(ImageFilter.GaussianBlur(12))
@@ -808,7 +852,7 @@ def load_frame_image(src):
     Image, _, _, ImageOps = pil()
     for url in (wsrv(src, RW, RH, "cover"), src):
         try:
-            img = Image.open(io.BytesIO(http_get(url, timeout=60))).convert("RGB")
+            img = upright(Image.open(io.BytesIO(http_get(url, timeout=60)))).convert("RGB")
             if img.size != (RW, RH):
                 img = ImageOps.fit(img, (RW, RH), centering=(0.5, 0.4))
             return img
