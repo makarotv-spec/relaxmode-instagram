@@ -360,6 +360,19 @@
       "at": "2026-12-02T09:01:03+00:00",
       "variant": "fiyatsiz",
       "media_id": "18118952816131280"
+    },
+    {
+      "type": "story",
+      "id": "2549",
+      "title": "Kadın Termal Gömlek Gecelik - 15160",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2549-1796205658.jpg",
+      "category": "Kadın > Gecelik",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-penye-gomlek-gecelik-15160-9f08e-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-penye-gomlek-gecelik-15160-180",
+      "caption": "",
+      "at": "2026-12-02T10:01:01+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18161932384514132"
     }
   ],
   "preview": [
@@ -830,7 +843,8 @@
     "p-390|Haki",
     "p-403|Grimelanj",
     "p-181|Yeşil",
-    "p-570"
+    "p-570",
+    "p-180"
   ],
   "story_skipped": {
     "p-284": {
@@ -872,6 +886,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Keten Pantolon",
       "at": "2026-12-01T20:00:51+00:00"
+    },
+    "p-222": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Dantelli Viskon Pijama Takım",
+      "at": "2026-12-02T10:00:55+00:00"
     }
   },
   "last_opener": "Evde rahatlığın keyfini çıkarın 🌙",
@@ -889,7 +908,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-11-30",
-  "last_story_slot": "2026-12-02T09",
+  "last_story_slot": "2026-12-02T10",
   "last_post_day": "2026-12-01",
   "codes": [
     [
