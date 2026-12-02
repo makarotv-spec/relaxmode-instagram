@@ -451,6 +451,32 @@
       "at": "2026-12-02T15:01:10+00:00",
       "variant": "fiyatsiz",
       "media_id": "18134288152616402"
+    },
+    {
+      "type": "story",
+      "id": "4950",
+      "title": "Kadın Mor Fransız Kadife Baskılı 3'Lü Pijama Takımı - 5547-4R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4950-1796227265.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-mor-fransiz-kadife-baskili-3lu-p-9-463b.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-mor-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
+      "caption": "",
+      "at": "2026-12-02T16:01:08+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18355056316249209"
+    },
+    {
+      "type": "reels",
+      "id": "4875,5047,4979,4871",
+      "title": "Erkek Lacivert Polo Yaka Pijama Takımı · Erkek Siyah Ekose Termal Pijama Takımı · Erkek Lacivert %100 Pamuk Patlı Penye Pijama Takımı · Erkek Lacivert V Yaka Boydan Düğmeli Pijama Takımı",
+      "caption": "Kaçırmamanız gereken parçalar 🔥\n\n1️⃣ Erkek Lacivert Polo Yaka Pijama Takımı – 4.600 TL yerine 2.760 TL (Kod: DM26112R)\n2️⃣ Erkek Siyah Ekose Termal Pijama Takımı – 4.850 TL yerine 2.425 TL (Kod: CY4014)\n3️⃣ Erkek Lacivert %100 Pamuk Patlı Penye Pijama Takımı – 3.750 TL yerine 2.250 TL (Kod: 2276R)\n4️⃣ Erkek Lacivert V Yaka Boydan Düğmeli Pijama Takımı – 4.600 TL yerine 2.300 TL (Kod: DM26109R)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nSizce en şık hangisi? Yorumlarda buluşalım 💬\n\n#relaxmode #reels #pijamatakımı #erkekpijamatakımı #erkekmodası",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1796227318.jpg",
+      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1796227318.mp4",
+      "category": "Erkek > Pijama Takımı",
+      "link": "https://www.relaxmode.com.tr/erkek-lacivert-polo-yaka-pijama-takimi-dm26112r",
+      "style": "ritim",
+      "at": "2026-12-02T16:02:01+00:00",
+      "media_id": "18072906719514949"
     }
   ],
   "preview": [
@@ -926,7 +952,8 @@
     "p-390|Siyah",
     "p-182|Siyah",
     "p-568",
-    "p-396|Antrasit"
+    "p-396|Antrasit",
+    "p-584"
   ],
   "story_skipped": {
     "p-284": {
@@ -976,21 +1003,25 @@
     }
   },
   "last_opener": "Tatlı rüyalar burada başlar 💤",
-  "last_reels_style": "sinematik",
-  "last_reels_title": "RAHATLIK ZAMANI",
-  "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
-  "last_reels_opener": "Günün favorileri sizlerle ✨",
-  "last_reels_question": "Hangisini dolabınıza eklerdiniz? Yorumlara yazın 💬",
+  "last_reels_style": "ritim",
+  "last_reels_title": "STİL NOTLARI",
+  "last_reels_words": "RAHAT.|ŞIK.|SENİN.",
+  "last_reels_opener": "Kaçırmamanız gereken parçalar 🔥",
+  "last_reels_question": "Sizce en şık hangisi? Yorumlarda buluşalım 💬",
   "reels_skipped": {},
   "reels_posted": [
     "p-421",
     "p-420",
     "p-388",
     "p-421",
-    "p-420"
+    "p-420",
+    "p-568",
+    "p-607",
+    "p-591",
+    "p-567"
   ],
-  "last_reels_day": "2026-11-30",
-  "last_story_slot": "2026-12-02T15",
+  "last_reels_day": "2026-12-02",
+  "last_story_slot": "2026-12-02T16",
   "last_post_day": "2026-12-02",
   "codes": [
     [
