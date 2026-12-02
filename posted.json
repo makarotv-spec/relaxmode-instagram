@@ -490,6 +490,19 @@
       "at": "2026-12-02T17:01:09+00:00",
       "variant": "fiyatsiz",
       "media_id": "18201872548388167"
+    },
+    {
+      "type": "story",
+      "id": "4234",
+      "title": "Kız/Erkek Çocuk %100 Pamuk Kapşonlu Eşofman Takımı - 05274",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4234-1796234460.jpg",
+      "category": "Eşofman Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkizerkek-cocuk-100-pamuk-kapsonlu-esof-d90ac-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741",
+      "caption": "",
+      "at": "2026-12-02T18:01:03+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18108228386018276"
     }
   ],
   "preview": [
@@ -967,7 +980,8 @@
     "p-568",
     "p-396|Antrasit",
     "p-584",
-    "p-578"
+    "p-578",
+    "p-440"
   ],
   "story_skipped": {
     "p-284": {
@@ -1040,7 +1054,7 @@
     "p-567"
   ],
   "last_reels_day": "2026-12-02",
-  "last_story_slot": "2026-12-02T17",
+  "last_story_slot": "2026-12-02T18",
   "last_post_day": "2026-12-02",
   "codes": [
     [
