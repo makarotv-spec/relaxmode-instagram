@@ -1,7 +1,8 @@
 {
   "posted": [
     "p-587",
-    "p-601"
+    "p-601",
+    "p-569"
   ],
   "skipped": {},
   "history": [
@@ -373,6 +374,31 @@
       "at": "2026-12-02T10:01:01+00:00",
       "variant": "fiyatsiz",
       "media_id": "18161932384514132"
+    },
+    {
+      "type": "story",
+      "id": "5053",
+      "title": "Erkek Kahve%100 Pamuk Patlı Penye Pijama Takımı - 65146R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5053-1796209267.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-kahve100-pamuk-patli-penye-pijam-6-ca65.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-kahve100-pamuk-patli-penye-pijama-takimi-65146r1",
+      "caption": "",
+      "at": "2026-12-02T11:01:09+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18115234571247497"
+    },
+    {
+      "type": "post",
+      "id": "4883",
+      "title": "Erkek Füme Yuvarlak Yaka Pijama Takımı - 9222R",
+      "image": "https://static.ticimax.cloud/74836/Uploads/UrunResimleri/buyuk/erkek-fume-yuvarlak-yaka-pijama-takimi-3f-107.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://static.ticimax.cloud/74836/Uploads/UrunResimleri/buyuk/erkek-fume-yuvarlak-yaka-pijama-takimi-3f-107.jpg",
+      "link": "https://www.relaxmode.com.tr/erkek-fume-yuvarlak-yaka-pijama-takimi-9222r",
+      "caption": "Tatlı rüyalar burada başlar 💤\n\n✨ Erkek Füme Yuvarlak Yaka Pijama Takımı\n🔥 %50 indirim: 4.900 TL yerine 2.450 TL\n🧵 Ürün Kumaş Özelliği: %100 PAMUK\n🏷️ Ürün kodu: 9222R\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #pijamatakımı #erkekpijamatakımı #erkekmodası",
+      "at": "2026-12-02T11:01:21+00:00",
+      "media_id": "18120324827466626"
     }
   ],
   "preview": [
@@ -844,7 +870,8 @@
     "p-403|Grimelanj",
     "p-181|Yeşil",
     "p-570",
-    "p-180"
+    "p-180",
+    "p-609"
   ],
   "story_skipped": {
     "p-284": {
@@ -893,7 +920,7 @@
       "at": "2026-12-02T10:00:55+00:00"
     }
   },
-  "last_opener": "Evde rahatlığın keyfini çıkarın 🌙",
+  "last_opener": "Tatlı rüyalar burada başlar 💤",
   "last_reels_style": "sinematik",
   "last_reels_title": "RAHATLIK ZAMANI",
   "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
@@ -908,8 +935,8 @@
     "p-420"
   ],
   "last_reels_day": "2026-11-30",
-  "last_story_slot": "2026-12-02T10",
-  "last_post_day": "2026-12-01",
+  "last_story_slot": "2026-12-02T11",
+  "last_post_day": "2026-12-02",
   "codes": [
     [
       "27011R",
