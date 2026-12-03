@@ -717,6 +717,19 @@
       "at": "2026-12-03T18:01:03+00:00",
       "variant": "fiyatli",
       "media_id": "18108955559366399"
+    },
+    {
+      "type": "story",
+      "id": "4964",
+      "title": "Kadın Siyah Spor Eşofman Takım - 26053R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4964-1796324460.jpg",
+      "category": "Kadın > Eşofman Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-siyah-spor-esofman-takim-26053r-4f91-b.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-siyah-spor-esofman-takim-26053r",
+      "caption": "",
+      "at": "2026-12-03T19:01:03+00:00",
+      "variant": "fiyatli",
+      "media_id": "17890096305624247"
     }
   ],
   "preview": [
@@ -1209,7 +1222,8 @@
     "p-245|Pembe",
     "p-439",
     "p-181|Lacivert",
-    "p-185|Siyah"
+    "p-185|Siyah",
+    "p-587"
   ],
   "story_skipped": {
     "p-284": {
@@ -1312,7 +1326,7 @@
     "p-567"
   ],
   "last_reels_day": "2026-12-02",
-  "last_story_slot": "2026-12-03T18",
+  "last_story_slot": "2026-12-03T19",
   "last_post_day": "2026-12-03",
   "codes": [
     [
