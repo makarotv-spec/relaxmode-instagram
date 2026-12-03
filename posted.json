@@ -678,6 +678,19 @@
       "at": "2026-12-03T15:01:04+00:00",
       "variant": "fiyatli",
       "media_id": "18391052698239162"
+    },
+    {
+      "type": "story",
+      "id": "4226",
+      "title": "Kız/Erkek Çocuk %100 Pamuk Kapşonlu Eşofman Takımı - 05274",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4226-1796314545.jpg",
+      "category": "Eşofman Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkizerkek-cocuk-100-pamuk-kapsonlu-esof-c17-44.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
+      "caption": "",
+      "at": "2026-12-03T16:15:48+00:00",
+      "variant": "fiyatli",
+      "media_id": "18093723890256331"
     }
   ],
   "preview": [
@@ -1167,7 +1180,8 @@
     "p-567",
     "p-586",
     "p-245|Ekru",
-    "p-245|Pembe"
+    "p-245|Pembe",
+    "p-439"
   ],
   "story_skipped": {
     "p-284": {
@@ -1239,6 +1253,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Havlu Elbise",
       "at": "2026-12-03T12:01:05+00:00"
+    },
+    "p-240": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Gömlek Gecelik",
+      "at": "2026-12-03T16:15:37+00:00"
     }
   },
   "last_opener": "Yeni favoriniz olabilir ✨",
@@ -1260,7 +1279,7 @@
     "p-567"
   ],
   "last_reels_day": "2026-12-02",
-  "last_story_slot": "2026-12-03T15",
+  "last_story_slot": "2026-12-03T16",
   "last_post_day": "2026-12-03",
   "codes": [
     [
@@ -1875,10 +1894,5 @@
       "M2831R",
       "İnce Askılı Mayo Bej"
     ]
-  ],
-  "last_error": {
-    "at": "2026-12-03T16:01:19+00:00",
-    "mode": "story",
-    "message": "STORY hatasi: Instagram API hatasi (400): The requested resource does not exist"
-  }
+  ]
 }
