@@ -2,9 +2,16 @@
   "posted": [
     "p-587",
     "p-601",
-    "p-569"
+    "p-569",
+    "p-390|Siyah"
   ],
-  "skipped": {},
+  "skipped": {
+    "p-222": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Dantelli Viskon Pijama Takım",
+      "at": "2026-12-03T11:01:19+00:00"
+    }
+  },
   "history": [
     {
       "type": "story",
@@ -594,6 +601,31 @@
       "at": "2026-12-03T10:01:03+00:00",
       "variant": "fiyatli",
       "media_id": "18085359821372124"
+    },
+    {
+      "type": "story",
+      "id": "5020",
+      "title": "Kadın Ekru Termal Bisiklet Yaka Pijama Takımı - 7900-15R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5020-1796295662.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-ekru-termal-bisiklet-yaka-pijama-4332-8.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-ekru-termal-bisiklet-yaka-pijama-takimi-7900-15r",
+      "caption": "",
+      "at": "2026-12-03T11:01:06+00:00",
+      "variant": "fiyatli",
+      "media_id": "18091856192273958"
+    },
+    {
+      "type": "post",
+      "id": "3885",
+      "title": "Erkek İçi Polarlı Yağmurluk - R871R",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-ici-polarli-yagmurluk-r871r--c3c9-.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Erkek > Ceket",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-ici-polarli-yagmurluk-r871r--c3c9-.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/erkek-ici-polarli-yagmurluk-r871r",
+      "caption": "Yeni favoriniz olabilir ✨\n\n✨ Erkek İçi Polarlı Yağmurluk · Siyah\n🔥 %40 indirim: 4.750 TL yerine 2.850 TL\n🧵 Ürün Kumaş Özelliği: %92 PAMUK %8 ELASTAN\n🏷️ Ürün kodu: R871R\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #ceket #erkekceket #erkekmodası",
+      "at": "2026-12-03T11:01:24+00:00",
+      "media_id": "18047863568832238"
     }
   ],
   "preview": [
@@ -1078,7 +1110,8 @@
     "p-184",
     "p-421",
     "p-613",
-    "p-604"
+    "p-604",
+    "p-601"
   ],
   "story_skipped": {
     "p-284": {
@@ -1132,7 +1165,7 @@
       "at": "2026-12-02T17:01:02+00:00"
     }
   },
-  "last_opener": "Tatlı rüyalar burada başlar 💤",
+  "last_opener": "Yeni favoriniz olabilir ✨",
   "last_reels_style": "ritim",
   "last_reels_title": "STİL NOTLARI",
   "last_reels_words": "RAHAT.|ŞIK.|SENİN.",
@@ -1151,8 +1184,8 @@
     "p-567"
   ],
   "last_reels_day": "2026-12-02",
-  "last_story_slot": "2026-12-03T10",
-  "last_post_day": "2026-12-02",
+  "last_story_slot": "2026-12-03T11",
+  "last_post_day": "2026-12-03",
   "codes": [
     [
       "27011R",
