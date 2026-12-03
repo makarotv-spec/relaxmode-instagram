@@ -555,6 +555,19 @@
       "at": "2026-12-03T07:01:30+00:00",
       "variant": "fiyatli",
       "media_id": "17916077796588812"
+    },
+    {
+      "type": "story",
+      "id": "4112",
+      "title": "Kadın Retro Süet Kahverengi Oversize Ceket- D99786R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4112-1796284885.jpg",
+      "category": "Kadın > Ceket",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-retro-suet-kahverengi-oversize-c-e-625e.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-retro-suet-kahverengi-oversize-ceket-d99786r",
+      "caption": "",
+      "at": "2026-12-03T08:01:28+00:00",
+      "variant": "fiyatli",
+      "media_id": "17994758930864709"
     }
   ],
   "preview": [
@@ -1036,7 +1049,8 @@
     "p-242",
     "p-605",
     "p-614",
-    "p-184"
+    "p-184",
+    "p-421"
   ],
   "story_skipped": {
     "p-284": {
@@ -1109,7 +1123,7 @@
     "p-567"
   ],
   "last_reels_day": "2026-12-02",
-  "last_story_slot": "2026-12-03T07",
+  "last_story_slot": "2026-12-03T08",
   "last_post_day": "2026-12-02",
   "codes": [
     [
