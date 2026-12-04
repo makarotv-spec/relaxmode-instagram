@@ -964,6 +964,19 @@
       "at": "2026-12-04T20:15:40+00:00",
       "variant": "fiyatsiz",
       "media_id": "18650245366007884"
+    },
+    {
+      "type": "story",
+      "id": "4007",
+      "title": "Kadın Tayt - 27003",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4007-1796418064.jpg",
+      "category": "Kadın > Tayt",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-tayt-27003-7aee36.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-tayt-27003",
+      "caption": "",
+      "at": "2026-12-04T21:01:08+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18101283629689968"
     }
   ],
   "preview": [
@@ -1474,7 +1487,8 @@
     "p-602",
     "p-170|Mor",
     "p-183",
-    "p-593"
+    "p-593",
+    "p-404"
   ],
   "story_skipped": {
     "p-222": {
@@ -1545,7 +1559,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-04",
-  "last_story_slot": "2026-12-04T20",
+  "last_story_slot": "2026-12-04T21",
   "last_post_day": "2026-12-04",
   "codes": [
     [
