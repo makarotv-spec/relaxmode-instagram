@@ -1095,7 +1095,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-04T14:00:54+00:00"
+      "at": "2026-12-04T20:00:55+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -1123,6 +1123,7 @@
         "/erkek-siyah-dokuma-pazen-apaj-yaka-pijama-takimi-4040r",
         "/erkek-siyah-yuvarlak-yaka-pijama-takimi-9222r",
         "/erkek-yesil-100-pamuk-patli-penye-pijama-takimi-65146-2r",
+        "/erkek-yesil-100-pamuk-patli-pijama-takimi-6510-3er",
         "/erkek-yesil-penye-100-pamuk-patli-pijama-takimi-2283r",
         "/kadin-2-iplik-esofman-alt-40140-214",
         "/kadin-3-iplik-esofman-alt-40161-294",
@@ -1132,6 +1133,7 @@
         "/kadin-3-iplik-esofman-alti-40118-204",
         "/kadin-3-iplik-esofman-alti-40119-208",
         "/kadin-3-iplik-lastik-paca-esofman-alt-40160-293",
+        "/kadin-bej-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90796r",
         "/kadin-bej-bisiklet-yaka-penye-pijama-takimi-90792-1r",
         "/kadin-bej-spor-esofman-takimi-28095r",
         "/kadin-cimali-esofman-alt-40148-243",
@@ -1147,6 +1149,7 @@
         "/kadin-kadife-elbise-45209-170",
         "/kadin-kahverengi-tokali-pantolon-200r",
         "/kadin-kargo-cep-esofman-alt-40147-242",
+        "/kadin-kirmizi-100-pamuk-patli-pijama-takimi-6510-4kr",
         "/kadin-klasik-esofman-alt-40172",
         "/kadin-koyu-lacivert-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90799r",
         "/kadin-lacivert-waffle-gogus-cepli-uzunkol-pijama-takimi-8980-2r",
@@ -1168,7 +1171,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-04T14:00:54+00:00"
+      "at": "2026-12-04T20:00:55+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -1212,13 +1215,13 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-04T14:00:54+00:00"
+      "at": "2026-12-04T20:00:55+00:00"
     }
   },
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      83,
+      86,
       "site"
     ],
     [
@@ -1460,11 +1463,6 @@
     "p-183"
   ],
   "story_skipped": {
-    "p-200": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Keten Pantolon",
-      "at": "2026-12-01T20:00:51+00:00"
-    },
     "p-222": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Dantelli Viskon Pijama Takım",
@@ -2151,5 +2149,10 @@
       "M2831R",
       "İnce Askılı Mayo Bej"
     ]
-  ]
+  ],
+  "last_error": {
+    "at": "2026-12-04T20:01:21+00:00",
+    "mode": "story",
+    "message": "STORY hatasi: Instagram API hatasi (400): The requested resource does not exist"
+  }
 }
