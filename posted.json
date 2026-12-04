@@ -873,6 +873,19 @@
       "at": "2026-12-04T14:01:28+00:00",
       "variant": "fiyatsiz",
       "media_id": "18223346710347888"
+    },
+    {
+      "type": "story",
+      "id": "4864",
+      "title": "Erkek Antrasit V Yaka Boydan Düğmeli Pijama Takımı - DM26109R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4864-1796396462.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-antrasit-v-yaka-boydan-dugmeli-p-715fec.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-antrasit-v-yaka-boydan-dugmeli-pijama-takimi-dm26109r",
+      "caption": "",
+      "at": "2026-12-04T15:01:04+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18091553555303030"
     }
   ],
   "preview": [
@@ -1165,7 +1178,7 @@
     ],
     [
       "Erkek",
-      34,
+      35,
       "xml"
     ],
     [
@@ -1190,7 +1203,7 @@
     ],
     [
       "Erkek > Pijama Takımı",
-      24,
+      25,
       "xml"
     ],
     [
@@ -1374,7 +1387,8 @@
     "p-573",
     "p-208",
     "p-387",
-    "p-420"
+    "p-420",
+    "p-566"
   ],
   "story_skipped": {
     "p-223": {
@@ -1467,7 +1481,7 @@
     "p-567"
   ],
   "last_reels_day": "2026-12-02",
-  "last_story_slot": "2026-12-04T14",
+  "last_story_slot": "2026-12-04T15",
   "last_post_day": "2026-12-04",
   "codes": [
     [
@@ -1569,6 +1583,10 @@
     [
       "65146-2R",
       "Erkek Yeşil %100 Pamuk Patlı Penye Pijama Takımı"
+    ],
+    [
+      "6510-3ER",
+      "Erkek Yeşil %100 Pamuk Patlı Pijama Takımı"
     ],
     [
       "R871R",
