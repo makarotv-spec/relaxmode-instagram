@@ -912,6 +912,19 @@
       "style": "sinematik",
       "at": "2026-12-04T16:01:50+00:00",
       "media_id": "18142188649648533"
+    },
+    {
+      "type": "story",
+      "id": "5025",
+      "title": "Kadın Mavi Termal Bisiklet Yaka Pijama Takımı - 7900-13R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5025-1796403660.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-mavi-termal-bisiklet-yaka-pijama-d0a-b2.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-mavi-termal-bisiklet-yaka-pijama-takimi-7900-13r",
+      "caption": "",
+      "at": "2026-12-04T17:01:03+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "17875840173659741"
     }
   ],
   "preview": [
@@ -1415,7 +1428,8 @@
     "p-387",
     "p-420",
     "p-566",
-    "p-193"
+    "p-193",
+    "p-602"
   ],
   "story_skipped": {
     "p-223": {
@@ -1511,7 +1525,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-04",
-  "last_story_slot": "2026-12-04T16",
+  "last_story_slot": "2026-12-04T17",
   "last_post_day": "2026-12-04",
   "codes": [
     [
