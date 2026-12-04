@@ -886,6 +886,32 @@
       "at": "2026-12-04T15:01:04+00:00",
       "variant": "fiyatsiz",
       "media_id": "18091553555303030"
+    },
+    {
+      "type": "story",
+      "id": "2703",
+      "title": "Kadın Havlu Elbise - 45609",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2703-1796400059.jpg",
+      "category": "Kadın > Elbise",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-havlu-elbise-45609-3-669d.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-havlu-elbise-45609-193",
+      "caption": "",
+      "at": "2026-12-04T16:01:02+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18151168021576754"
+    },
+    {
+      "type": "reels",
+      "id": "4112,4108",
+      "title": "Kadın Retro Süet Kahverengi Oversize Ceket · Kadın Gri/Bej Ceket",
+      "caption": "Rahatlık ve şıklık bir arada 🌿\n\n1️⃣ Kadın Retro Süet Kahverengi Oversize Ceket – 5.500 TL yerine 1.499 TL (Kod: D99786R)\n2️⃣ Kadın Gri/Bej Ceket – 5.015 TL yerine 1.499 TL (Kod: 1900R)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nHangisi favoriniz? Numarasını yorumlara yazın 👇\n\n#relaxmode #reels #ceket #kadınceket #kadınmodası",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1796400107.jpg",
+      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1796400107.mp4",
+      "category": "Kadın > Ceket",
+      "link": "https://www.relaxmode.com.tr/kadin-retro-suet-kahverengi-oversize-ceket-d99786r",
+      "style": "sinematik",
+      "at": "2026-12-04T16:01:50+00:00",
+      "media_id": "18142188649648533"
     }
   ],
   "preview": [
@@ -1388,7 +1414,8 @@
     "p-208",
     "p-387",
     "p-420",
-    "p-566"
+    "p-566",
+    "p-193"
   ],
   "story_skipped": {
     "p-223": {
@@ -1460,28 +1487,31 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Tek Eşofman Altı",
       "at": "2026-12-03T18:00:56+00:00"
+    },
+    "p-229": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Gömlek Gecelik",
+      "at": "2026-12-04T16:00:56+00:00"
     }
   },
   "last_opener": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
-  "last_reels_style": "ritim",
-  "last_reels_title": "STİL NOTLARI",
-  "last_reels_words": "RAHAT.|ŞIK.|SENİN.",
-  "last_reels_opener": "Kaçırmamanız gereken parçalar 🔥",
-  "last_reels_question": "Sizce en şık hangisi? Yorumlarda buluşalım 💬",
+  "last_reels_style": "sinematik",
+  "last_reels_title": "BU HAFTA NE GİYSEK?",
+  "last_reels_words": "KONFOR.|STİL.|SEN.",
+  "last_reels_opener": "Rahatlık ve şıklık bir arada 🌿",
+  "last_reels_question": "Hangisi favoriniz? Numarasını yorumlara yazın 👇",
   "reels_skipped": {},
   "reels_posted": [
-    "p-421",
-    "p-420",
     "p-388",
-    "p-421",
-    "p-420",
     "p-568",
     "p-607",
     "p-591",
-    "p-567"
+    "p-567",
+    "p-421",
+    "p-420"
   ],
-  "last_reels_day": "2026-12-02",
-  "last_story_slot": "2026-12-04T15",
+  "last_reels_day": "2026-12-04",
+  "last_story_slot": "2026-12-04T16",
   "last_post_day": "2026-12-04",
   "codes": [
     [
