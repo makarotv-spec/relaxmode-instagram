@@ -782,6 +782,19 @@
       "at": "2026-12-04T08:00:58+00:00",
       "variant": "fiyatsiz",
       "media_id": "18101572430450760"
+    },
+    {
+      "type": "story",
+      "id": "4080",
+      "title": "Kadın Kahverengi Tokalı Pantolon - 200R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4080-1796374859.jpg",
+      "category": "Kadın > Pantolon",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-tokali-pantolon-200r-40aa-b.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-kahverengi-tokali-pantolon-200r",
+      "caption": "",
+      "at": "2026-12-04T09:01:02+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "17958823659295960"
     }
   ],
   "preview": [
@@ -1277,7 +1290,8 @@
     "p-600",
     "p-612",
     "p-583",
-    "p-403|Lacivert"
+    "p-403|Lacivert",
+    "p-413"
   ],
   "story_skipped": {
     "p-284": {
@@ -1380,7 +1394,7 @@
     "p-567"
   ],
   "last_reels_day": "2026-12-02",
-  "last_story_slot": "2026-12-04T08",
+  "last_story_slot": "2026-12-04T09",
   "last_post_day": "2026-12-03",
   "codes": [
     [
