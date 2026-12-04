@@ -925,6 +925,19 @@
       "at": "2026-12-04T17:01:03+00:00",
       "variant": "fiyatsiz",
       "media_id": "17875840173659741"
+    },
+    {
+      "type": "story",
+      "id": "3710",
+      "title": "Kadın Kadife Elbise - 45209",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3710-1796407264.jpg",
+      "category": "Kadın > Elbise",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kadife-elbise-45209-8e164f.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-kadife-elbise-45209-170",
+      "caption": "",
+      "at": "2026-12-04T18:01:07+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "17999042130064075"
     }
   ],
   "preview": [
@@ -1429,29 +1442,10 @@
     "p-420",
     "p-566",
     "p-193",
-    "p-602"
+    "p-602",
+    "p-170|Mor"
   ],
   "story_skipped": {
-    "p-223": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Patlı Pijama Takım",
-      "at": "2026-12-01T17:01:05+00:00"
-    },
-    "p-293": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın 3 İplik Lastik Paça Eşofman Alt",
-      "at": "2026-12-01T17:01:08+00:00"
-    },
-    "p-230": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın V Yaka Pijama Takımı",
-      "at": "2026-12-01T17:01:11+00:00"
-    },
-    "p-294": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın 3 İplik Eşofman Alt",
-      "at": "2026-12-01T17:15:38+00:00"
-    },
     "p-239": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Gömlek Gecelik",
@@ -1525,7 +1519,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-04",
-  "last_story_slot": "2026-12-04T17",
+  "last_story_slot": "2026-12-04T18",
   "last_post_day": "2026-12-04",
   "codes": [
     [
