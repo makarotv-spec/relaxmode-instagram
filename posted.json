@@ -756,6 +756,19 @@
       "at": "2026-12-03T21:01:23+00:00",
       "variant": "fiyatli",
       "media_id": "18103596179099158"
+    },
+    {
+      "type": "story",
+      "id": "4945",
+      "title": "Kadın Lila Fransız Kadife Baskılı 3'Lü Pijama Takımı - 5547-4R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4945-1796367689.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-lila-fransiz-kadife-baskili-3lu--48-6c8.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-lila-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
+      "caption": "",
+      "at": "2026-12-04T07:01:32+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18135103954774614"
     }
   ],
   "preview": [
@@ -839,7 +852,6 @@
         "/kadin-havlu-elbise-45609-193",
         "/kadin-jakar-kalp-desen-beyaz-ip-askili-sortlu-pijama-takimi-26013r",
         "/kadin-kadife-elbise-45209-170",
-        "/kadin-kahverengi-deri-pantolon-3249r",
         "/kadin-kahverengi-tokali-pantolon-200r",
         "/kadin-kapsonlu-tunik-41515-245",
         "/kadin-kargo-cep-esofman-alt-40147-242",
@@ -901,7 +913,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-03T21:00:57+00:00"
+      "at": "2026-12-04T07:00:59+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -951,7 +963,6 @@
         "/kadin-gribej-ceket-1900r",
         "/kadin-ici-polarli-yagmurluk-r1019r",
         "/kadin-kadife-elbise-45209-170",
-        "/kadin-kahverengi-deri-pantolon-3249r",
         "/kadin-kahverengi-tokali-pantolon-200r",
         "/kadin-kargo-cep-esofman-alt-40147-242",
         "/kadin-klasik-esofman-alt-40172",
@@ -975,7 +986,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-03T21:00:57+00:00"
+      "at": "2026-12-04T07:00:59+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -1019,18 +1030,18 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-03T21:00:57+00:00"
+      "at": "2026-12-04T07:00:59+00:00"
     }
   },
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      84,
+      83,
       "site"
     ],
     [
       "%70'E VARAN İNDİRİMLİ ÜRÜNLER",
-      141,
+      140,
       "site"
     ],
     [
@@ -1090,7 +1101,7 @@
     ],
     [
       "Kadın",
-      139,
+      138,
       "xml"
     ],
     [
@@ -1145,7 +1156,7 @@
     ],
     [
       "Kadın > Pantolon",
-      7,
+      6,
       "xml"
     ],
     [
@@ -1251,7 +1262,8 @@
     "p-185|Siyah",
     "p-587",
     "p-600",
-    "p-612"
+    "p-612",
+    "p-583"
   ],
   "story_skipped": {
     "p-284": {
@@ -1354,7 +1366,7 @@
     "p-567"
   ],
   "last_reels_day": "2026-12-02",
-  "last_story_slot": "2026-12-03T21",
+  "last_story_slot": "2026-12-04T07",
   "last_post_day": "2026-12-03",
   "codes": [
     [
@@ -1696,10 +1708,6 @@
     [
       "45209",
       "Kadın Kadife Elbise"
-    ],
-    [
-      "3249R",
-      "Kadın Kahverengi Deri Pantolon"
     ],
     [
       "200R",
