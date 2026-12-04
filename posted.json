@@ -951,6 +951,19 @@
       "at": "2026-12-04T19:01:06+00:00",
       "variant": "fiyatsiz",
       "media_id": "17999312925110507"
+    },
+    {
+      "type": "story",
+      "id": "4987",
+      "title": "Erkek Antrasit %100 Pamuk Patlı Penye Pijama Takımı - 2275R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4987-1796415337.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-antrasit-100-pamuk-patli-penye-p-4515-b.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-antrasit-100-pamuk-patli-penye-pijama-takimi-2275r",
+      "caption": "",
+      "at": "2026-12-04T20:15:40+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18650245366007884"
     }
   ],
   "preview": [
@@ -1460,7 +1473,8 @@
     "p-193",
     "p-602",
     "p-170|Mor",
-    "p-183"
+    "p-183",
+    "p-593"
   ],
   "story_skipped": {
     "p-222": {
@@ -1507,6 +1521,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Gömlek Gecelik",
       "at": "2026-12-04T16:00:56+00:00"
+    },
+    "p-293": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın 3 İplik Lastik Paça Eşofman Alt",
+      "at": "2026-12-04T20:15:33+00:00"
     }
   },
   "last_opener": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
@@ -1526,7 +1545,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-04",
-  "last_story_slot": "2026-12-04T19",
+  "last_story_slot": "2026-12-04T20",
   "last_post_day": "2026-12-04",
   "codes": [
     [
@@ -2149,10 +2168,5 @@
       "M2831R",
       "İnce Askılı Mayo Bej"
     ]
-  ],
-  "last_error": {
-    "at": "2026-12-04T20:01:21+00:00",
-    "mode": "story",
-    "message": "STORY hatasi: Instagram API hatasi (400): The requested resource does not exist"
-  }
+  ]
 }
