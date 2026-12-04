@@ -3,7 +3,8 @@
     "p-587",
     "p-601",
     "p-569",
-    "p-390|Siyah"
+    "p-390|Siyah",
+    "p-581"
   ],
   "skipped": {
     "p-222": {
@@ -808,6 +809,31 @@
       "at": "2026-12-04T10:01:12+00:00",
       "variant": "fiyatsiz",
       "media_id": "17998753821117380"
+    },
+    {
+      "type": "story",
+      "id": "4904",
+      "title": "Erkek Lacivert Midi Yaka Ara Biyeli Pijama Takımı - KG26611R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4904-1796382057.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-lacivert-midi-yaka-ara-biyeli-pi-3cd943.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-lacivert-midi-yaka-ara-biyeli-pijama-takimi-kg26611r",
+      "caption": "",
+      "at": "2026-12-04T11:01:00+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18183694969446621"
+    },
+    {
+      "type": "post",
+      "id": "4937",
+      "title": "Kadın Lacivert Waffle Göğüs Cepli Uzunkol Pijama Takımı - 8980-2R",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-lacivert-waffle-gogus-cepli-uzun-c1-898.jpeg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-lacivert-waffle-gogus-cepli-uzun-c1-898.jpeg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/kadin-lacivert-waffle-gogus-cepli-uzunkol-pijama-takimi-8980-2r",
+      "caption": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥\n\n✨ Kadın Lacivert Waffle Göğüs Cepli Uzunkol Pijama Takımı\n🔥 %30 indirim: 2.750 TL yerine 1.925 TL\n🧵 Ürün Kumaş Özelliği: %95 POLYESTER %5 ELASTAN\n🏷️ Ürün kodu: 8980-2R\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #pijamatakım #kadınpijamatakım #kadınmodası",
+      "at": "2026-12-04T11:01:09+00:00",
+      "media_id": "18124960568072286"
     }
   ],
   "preview": [
@@ -1305,7 +1331,8 @@
     "p-583",
     "p-403|Lacivert",
     "p-413",
-    "p-182|Gri Melanj"
+    "p-182|Gri Melanj",
+    "p-573"
   ],
   "story_skipped": {
     "p-284": {
@@ -1389,7 +1416,7 @@
       "at": "2026-12-03T18:00:56+00:00"
     }
   },
-  "last_opener": "Yeni favoriniz olabilir ✨",
+  "last_opener": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
   "last_reels_style": "ritim",
   "last_reels_title": "STİL NOTLARI",
   "last_reels_words": "RAHAT.|ŞIK.|SENİN.",
@@ -1408,8 +1435,8 @@
     "p-567"
   ],
   "last_reels_day": "2026-12-02",
-  "last_story_slot": "2026-12-04T10",
-  "last_post_day": "2026-12-03",
+  "last_story_slot": "2026-12-04T11",
+  "last_post_day": "2026-12-04",
   "codes": [
     [
       "27011R",
