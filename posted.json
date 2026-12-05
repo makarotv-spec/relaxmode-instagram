@@ -1172,6 +1172,19 @@
       "at": "2026-12-05T20:01:14+00:00",
       "variant": "fiyatli",
       "media_id": "17947755633382445"
+    },
+    {
+      "type": "story",
+      "id": "2595",
+      "title": "Kadın 3 İplik  Eşofman Altı - 40070",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2595-1796505344.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40070-44ca68.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40070",
+      "caption": "",
+      "at": "2026-12-05T21:15:47+00:00",
+      "variant": "fiyatli",
+      "media_id": "18154140253560412"
     }
   ],
   "preview": [
@@ -1696,7 +1709,8 @@
     "p-588",
     "p-569",
     "p-182|Vizon",
-    "p-182|Lacivert"
+    "p-182|Lacivert",
+    "p-182|Bej"
   ],
   "story_skipped": {
     "p-226": {
@@ -1782,7 +1796,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-04",
-  "last_story_slot": "2026-12-05T20",
+  "last_story_slot": "2026-12-05T21",
   "last_post_day": "2026-12-05",
   "codes": [
     [
@@ -2401,10 +2415,5 @@
       "M2831R",
       "İnce Askılı Mayo Bej"
     ]
-  ],
-  "last_error": {
-    "at": "2026-12-05T21:01:14+00:00",
-    "mode": "story",
-    "message": "STORY hatasi: Instagram API hatasi (400): The requested resource does not exist"
-  }
+  ]
 }
