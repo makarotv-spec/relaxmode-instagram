@@ -215,6 +215,48 @@ def tl(amount):
     return s[:-3] if s.endswith(",00") else s
 
 
+CART_CACHE = {}
+
+
+def cart_discount(p):
+    """Sitedeki 'SEPETTE %10 / %20 INDIRIM' kampanyasi.
+    Ticimax temasindaki ozel kod: urunun Ozel Alan 3'u doluysa IndirimOrani3 (ör. 0.90),
+    Ozel Alan 4'u doluysa IndirimOrani4 (ör. 0.80) sepette uygulanir. Bu bilgi XML'de yok,
+    urun sayfasindan okunur. (oran, yuzde) ya da (None, 0) dondurur."""
+    if env("CART_DISCOUNT", "1") != "1" or not p.get("link"):
+        return None, 0
+    link = p["link"]
+    if link not in CART_CACHE:
+        res = (None, 0)
+        try:
+            page = http_get(link, timeout=30).decode("utf-8", "replace")
+            for n in ("4", "3"):           # %20 varsa o oncelikli
+                m = re.search(r'<div id="divOzelAlan' + n + r'">\s*([^<{\s][^<{]*?)\s*</div>', page)
+                if not m:
+                    continue
+                r = re.search(r"IndirimOrani" + n + r"\s*=\s*([0-9.]+)", page)
+                rate = float(r.group(1)) if r else (0.9 if n == "3" else 0.8)
+                if 0 < rate < 1:
+                    res = (rate, round((1 - rate) * 100))
+                    break
+        except Exception as e:
+            print(f"  - sepet indirimi okunamadi ({e})")
+        CART_CACHE[link] = res
+        if res[0]:
+            print(f"  + sepette %{res[1]} indirim var: {clean_title(p)}")
+    return CART_CACHE[link]
+
+
+def price_info(p):
+    """(liste fiyati, indirimli fiyat, sepet fiyati, sepet yuzdesi). Olmayan None/0."""
+    price, sale = parse_price(p.get("price")), parse_price(p.get("sale_price"))
+    discounted = bool(price and sale and sale < price)
+    now = sale if discounted else price
+    rate, pct = cart_discount(p) if now else (None, 0)
+    cart = round(now * rate, 2) if rate else None
+    return (price if discounted else None), now, cart, pct
+
+
 def in_stock(p):
     a = p.get("availability", "in stock").lower().replace("_", " ")
     return a in ("in stock", "instock", "available for order", "preorder", "stokta")
@@ -557,7 +599,40 @@ def render_story_strip(src_bytes, p, show_price=True):
         d.text((cx, yy), txt, font=f, fill=fill, anchor="mt")
         return d.textbbox((cx, yy), txt, font=f, anchor="mt")
 
+    cart_price, cart_pct = (None, 0)
     if show_price and final:
+        rate, cart_pct = cart_discount(p)
+        cart_price = round(final * rate, 2) if rate else None
+    if show_price and final and cart_price:
+        f_old, f_pill = font("medium", 46), font("bold", 32)
+        old_val = price if discounted else final
+        old_txt = f"{tl(old_val)} TL"
+        pills = []
+        if discounted:
+            pills.append(f"%{round((price - sale) / price * 100)} İNDİRİM")
+        pills.append(f"SEPETTE +%{cart_pct}" if discounted else f"SEPETTE %{cart_pct} İNDİRİM")
+        gap = 20
+        ow = d.textlength(old_txt, font=f_old)
+        pws = [d.textlength(t, font=f_pill) + 40 for t in pills]
+        x = cx - (ow + gap + sum(pws) + gap * (len(pws) - 1)) / 2
+        d.text((x, y + 4), old_txt, font=f_old, fill=soft)
+        bb = d.textbbox((x, y + 4), old_txt, font=f_old)
+        mid = (bb[1] + bb[3]) // 2 + 2
+        d.line((bb[0] - 4, mid, bb[2] + 4, mid), fill=brand + (255,), width=5)
+        px0 = x + ow + gap
+        for t, w_ in zip(pills, pws):
+            fill = brand + (255,) if t.startswith("%") or not discounted else (255, 255, 255, 255)
+            txt_fill = white if fill != (255, 255, 255, 255) else brand + (255,)
+            d.rounded_rectangle((px0, y, px0 + w_, y + 60), 30, fill=fill)
+            d.text((px0 + w_ / 2, y + 30), t, font=f_pill, fill=txt_fill, anchor="mm")
+            px0 += w_ + gap
+        y += 76
+        bb = center(f"{tl(cart_price)} TL", font("bold", 100), y - 8, white)
+        y = bb[3] + 22
+        line = " · ".join(x for x in (f"Ürün kodu: {code}" if code else "", note) if x)
+        if line:
+            center(line, font("medium", 32), y, soft)
+    elif show_price and final:
         if discounted:
             pct = round((price - sale) / price * 100)
             f_old, f_pill = font("medium", 46), font("bold", 34)
@@ -1519,7 +1594,10 @@ def reels_caption(items):
         discounted = bool(price and sale and sale < price)
         code = product_code(p) if env("SHOW_POST_CODE", "1") == "1" else ""
         txt = f"{nums[i] if i < len(nums) else '•'} {clean_title(p)}"
-        if discounted and env("SHOW_DISCOUNT", "1") == "1":
+        _, now, cart, cpct = price_info(p)
+        if cart:
+            txt += f" – {tl(price if discounted else now)} TL yerine sepette {tl(cart)} TL"
+        elif discounted and env("SHOW_DISCOUNT", "1") == "1":
             txt += f" – {tl(price)} TL yerine {tl(sale)} TL"
         elif discounted:
             txt += f" – {tl(sale)} TL"
@@ -2125,6 +2203,9 @@ def build_caption(p):
         lines.append(f"🔥 %{pct} indirim: {tl(price)} TL yerine {tl(sale)} TL")
     elif price:
         lines.append(f"💰 {tl(price)} TL")
+    _, now, cart, cpct = price_info(p)
+    if cart:
+        lines.append(f"🛒 Sepette ek %{cpct} indirimle {tl(cart)} TL")
     fab = fabric(p) if env("SHOW_FABRIC", "1") == "1" else ""
     if fab:
         lines.append(f"🧵 Ürün Kumaş Özelliği: {fab}")
