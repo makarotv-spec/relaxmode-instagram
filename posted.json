@@ -1133,6 +1133,19 @@
       "at": "2026-12-05T17:00:59+00:00",
       "variant": "fiyatli",
       "media_id": "18164891248502136"
+    },
+    {
+      "type": "story",
+      "id": "4883",
+      "title": "Erkek Füme Yuvarlak Yaka Pijama Takımı - 9222R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4883-1796493658.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-fume-yuvarlak-yaka-pijama-takimi-3f-107.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-fume-yuvarlak-yaka-pijama-takimi-9222r",
+      "caption": "",
+      "at": "2026-12-05T18:01:01+00:00",
+      "variant": "fiyatli",
+      "media_id": "17984988993130474"
     }
   ],
   "preview": [
@@ -1654,14 +1667,10 @@
     "p-597",
     "p-580",
     "p-575",
-    "p-588"
+    "p-588",
+    "p-569"
   ],
   "story_skipped": {
-    "p-238": {
-      "reason": "uygun gorsel yok",
-      "title": "Erkek Patlı Pijama Takım",
-      "at": "2026-12-02T17:01:02+00:00"
-    },
     "p-226": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Gömlek Pijama Takım",
@@ -1721,6 +1730,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Keten Pantolon",
       "at": "2026-12-05T14:01:38+00:00"
+    },
+    "p-192": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Havlu Elbise",
+      "at": "2026-12-05T18:00:55+00:00"
     }
   },
   "last_opener": "Evde de şık olmak mümkün 🏡",
@@ -1740,7 +1754,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-04",
-  "last_story_slot": "2026-12-05T17",
+  "last_story_slot": "2026-12-05T18",
   "last_post_day": "2026-12-05",
   "codes": [
     [
