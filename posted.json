@@ -4,7 +4,8 @@
     "p-601",
     "p-569",
     "p-390|Siyah",
-    "p-581"
+    "p-581",
+    "p-582"
   ],
   "skipped": {
     "p-222": {
@@ -1029,6 +1030,31 @@
       "at": "2026-12-05T10:00:54+00:00",
       "variant": "fiyatli",
       "media_id": "18130547596920535"
+    },
+    {
+      "type": "story",
+      "id": "2551",
+      "title": "Kadın 3 İplik %100 Pamuk Eşofman Altı-40069",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2551-1796468456.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-822f-6.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40069",
+      "caption": "",
+      "at": "2026-12-05T11:00:58+00:00",
+      "variant": "fiyatli",
+      "media_id": "18129709162687474"
+    },
+    {
+      "type": "post",
+      "id": "4940",
+      "title": "Kadın Pembe Waffle Uzunkol Cepli Bisiklet Yaka Pijama Takımı - 8940-6R",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-pembe-waffle-uzunkol-cepli-bisik-94-a7c.jpeg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-pembe-waffle-uzunkol-cepli-bisik-94-a7c.jpeg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/kadin-pembe-waffle-uzunkol-cepli-bisiklet-yaka-pijama-takimi-8940-6r",
+      "caption": "Evde de şık olmak mümkün 🏡\n\n✨ Kadın Pembe Waffle Uzunkol Cepli Bisiklet Yaka Pijama Takımı\n🔥 %30 indirim: 2.500 TL yerine 1.750 TL\n🧵 Ürün Kumaş Özelliği: %95 POLYESTER %5 ELASTAN\n🏷️ Ürün kodu: 8940-6R\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #pijamatakım #kadınpijamatakım #kadınmodası",
+      "at": "2026-12-05T11:01:07+00:00",
+      "media_id": "18040782929898198"
     }
   ],
   "preview": [
@@ -1544,14 +1570,10 @@
     "p-204|Siyah",
     "p-170|Lacivert",
     "p-571",
-    "p-577"
+    "p-577",
+    "p-181|Siyah"
   ],
   "story_skipped": {
-    "p-222": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Dantelli Viskon Pijama Takım",
-      "at": "2026-12-02T10:00:55+00:00"
-    },
     "p-238": {
       "reason": "uygun gorsel yok",
       "title": "Erkek Patlı Pijama Takım",
@@ -1598,7 +1620,7 @@
       "at": "2026-12-04T20:15:33+00:00"
     }
   },
-  "last_opener": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
+  "last_opener": "Evde de şık olmak mümkün 🏡",
   "last_reels_style": "sinematik",
   "last_reels_title": "BU HAFTA NE GİYSEK?",
   "last_reels_words": "KONFOR.|STİL.|SEN.",
@@ -1615,8 +1637,8 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-04",
-  "last_story_slot": "2026-12-05T10",
-  "last_post_day": "2026-12-04",
+  "last_story_slot": "2026-12-05T11",
+  "last_post_day": "2026-12-05",
   "codes": [
     [
       "27011R",
