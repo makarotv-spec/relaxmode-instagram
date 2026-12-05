@@ -1003,6 +1003,19 @@
       "at": "2026-12-05T08:00:58+00:00",
       "variant": "fiyatli",
       "media_id": "18152687953581533"
+    },
+    {
+      "type": "story",
+      "id": "4892",
+      "title": "Erkek Lacivert V Yaka Pijama Takımı - KG26603R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4892-1796461260.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-lacivert-v-yaka-pijama-takimi-kg-51-8a1.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-lacivert-v-yaka-pijama-takimi-kg26603r",
+      "caption": "",
+      "at": "2026-12-05T09:01:03+00:00",
+      "variant": "fiyatli",
+      "media_id": "17963929743070584"
     }
   ],
   "preview": [
@@ -1273,7 +1286,7 @@
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      86,
+      85,
       "site"
     ],
     [
@@ -1338,7 +1351,7 @@
     ],
     [
       "Kadın",
-      140,
+      139,
       "xml"
     ],
     [
@@ -1398,7 +1411,7 @@
     ],
     [
       "Kadın > Pijama Takım",
-      39,
+      38,
       "xml"
     ],
     [
@@ -1516,7 +1529,8 @@
     "p-593",
     "p-404",
     "p-204|Siyah",
-    "p-170|Lacivert"
+    "p-170|Lacivert",
+    "p-571"
   ],
   "story_skipped": {
     "p-222": {
@@ -1587,7 +1601,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-04",
-  "last_story_slot": "2026-12-05T08",
+  "last_story_slot": "2026-12-05T09",
   "last_post_day": "2026-12-04",
   "codes": [
     [
@@ -2009,10 +2023,6 @@
     [
       "5547-4R",
       "Kadın Lila Fransız Kadife Baskılı 3'Lü Pijama Takımı"
-    ],
-    [
-      "7900-13R",
-      "Kadın Mavi Termal Bisiklet Yaka Pijama Takımı"
     ],
     [
       "26036R",
