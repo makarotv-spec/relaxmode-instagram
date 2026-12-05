@@ -1094,6 +1094,19 @@
       "at": "2026-12-05T14:01:46+00:00",
       "variant": "fiyatli",
       "media_id": "18158204494491263"
+    },
+    {
+      "type": "story",
+      "id": "4933",
+      "title": "Erkek Yeşil %100 Pamuk Patlı Pijama Takımı - 6510-3ER",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4933-1796482858.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-yesil-100-pamuk-patli-pijama-tak-d4f3b7.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-yesil-100-pamuk-patli-pijama-takimi-6510-3er",
+      "caption": "",
+      "at": "2026-12-05T15:01:01+00:00",
+      "variant": "fiyatli",
+      "media_id": "18438985885149540"
     }
   ],
   "preview": [
@@ -1612,7 +1625,8 @@
     "p-181|Siyah",
     "p-592",
     "p-396|Lacivert",
-    "p-597"
+    "p-597",
+    "p-580"
   ],
   "story_skipped": {
     "p-238": {
@@ -1698,7 +1712,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-04",
-  "last_story_slot": "2026-12-05T14",
+  "last_story_slot": "2026-12-05T15",
   "last_post_day": "2026-12-05",
   "codes": [
     [
