@@ -1320,6 +1320,32 @@
       "at": "2026-12-06T15:00:56+00:00",
       "variant": "fiyatsiz",
       "media_id": "18626116843064799"
+    },
+    {
+      "type": "story",
+      "id": "2849",
+      "title": "Kadın 3 İplik Eşofman Altı - 40119",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2849-1796572856.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40119-4ef7-a.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40119-208",
+      "caption": "",
+      "at": "2026-12-06T16:00:59+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18112183727219123"
+    },
+    {
+      "type": "reels",
+      "id": "3040,2987,2564,3026",
+      "title": "Kadın Çımalı Eşofman Alt · Erkek Gömlek Pijama · Kadın 3 İplik Eşofman Altı · Siyah · Kadın Kargo Cep Eşofman Alt",
+      "caption": "Günün favorileri sizlerle ✨\n\n1️⃣ Kadın Çımalı Eşofman Alt – 2.081,50 TL yerine 650 TL (Kod: 40148)\n2️⃣ Erkek Gömlek Pijama – 3.806,50 TL yerine 650 TL (Kod: 10798)\n3️⃣ Kadın 3 İplik Eşofman Altı · Siyah – 2.450 TL yerine 750 TL (Kod: 40070)\n4️⃣ Kadın Kargo Cep Eşofman Alt – 2.196,50 TL yerine 650 TL (Kod: 40147)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nHangisini dolabınıza eklerdiniz? Yorumlara yazın 💬\n\n#relaxmode #reels #eşofmanaltı #kadıneşofmanaltı #kadınmodası #pijamatakımı #erkekpijamatakımı #erkekmodası",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1796572911.jpg",
+      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1796572911.mp4",
+      "category": "Kadın > Eşofman Altı",
+      "link": "https://www.relaxmode.com.tr/kadin-cimali-esofman-alt-40148-243",
+      "style": "ritim",
+      "at": "2026-12-06T16:01:54+00:00",
+      "media_id": "17916181656569437"
     }
   ],
   "preview": [
@@ -1771,7 +1797,8 @@
     "p-607",
     "p-554",
     "p-602",
-    "p-440"
+    "p-440",
+    "p-208"
   ],
   "story_skipped": {
     "p-240": {
@@ -1876,11 +1903,11 @@
     }
   },
   "last_opener": "Tatlı rüyalar burada başlar 💤",
-  "last_reels_style": "sinematik",
-  "last_reels_title": "BU HAFTA NE GİYSEK?",
-  "last_reels_words": "KONFOR.|STİL.|SEN.",
-  "last_reels_opener": "Rahatlık ve şıklık bir arada 🌿",
-  "last_reels_question": "Hangisi favoriniz? Numarasını yorumlara yazın 👇",
+  "last_reels_style": "ritim",
+  "last_reels_title": "STİL NOTLARI",
+  "last_reels_words": "YUMUŞAK.|ZAMANSIZ.|RAHAT.",
+  "last_reels_opener": "Günün favorileri sizlerle ✨",
+  "last_reels_question": "Hangisini dolabınıza eklerdiniz? Yorumlara yazın 💬",
   "reels_skipped": {},
   "reels_posted": [
     "p-388",
@@ -1889,10 +1916,14 @@
     "p-591",
     "p-567",
     "p-421",
-    "p-420"
+    "p-420",
+    "p-243",
+    "p-236",
+    "p-182|Siyah",
+    "p-242"
   ],
-  "last_reels_day": "2026-12-04",
-  "last_story_slot": "2026-12-06T15",
+  "last_reels_day": "2026-12-06",
+  "last_story_slot": "2026-12-06T16",
   "last_post_day": "2026-12-06",
   "codes": [
     [
