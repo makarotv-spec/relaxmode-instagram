@@ -1294,6 +1294,19 @@
       "at": "2026-12-06T13:01:27+00:00",
       "variant": "fiyatsiz",
       "media_id": "17954697669344872"
+    },
+    {
+      "type": "story",
+      "id": "4979",
+      "title": "Erkek Lacivert %100 Pamuk Patlı Penye Pijama Takımı - 2276R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4979-1796565663.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-lacivert-100-pamuk-patli-penye-p-fe2866.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-lacivert-100-pamuk-patli-penye-pijama-takimi-2276r",
+      "caption": "",
+      "at": "2026-12-06T14:01:06+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18401310535201186"
     }
   ],
   "preview": [
@@ -1826,7 +1839,8 @@
     "p-611",
     "p-243",
     "p-403|Siyah",
-    "p-595"
+    "p-595",
+    "p-591"
   ],
   "story_skipped": {
     "p-240": {
@@ -1918,6 +1932,16 @@
       "reason": "uygun gorsel yok",
       "title": "Erkek Gömlek Pijama Takım",
       "at": "2026-12-06T13:01:18+00:00"
+    },
+    "p-226": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Gömlek Pijama Takım",
+      "at": "2026-12-06T14:00:56+00:00"
+    },
+    "p-290": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Havlu Elbise",
+      "at": "2026-12-06T14:00:58+00:00"
     }
   },
   "last_opener": "Tatlı rüyalar burada başlar 💤",
@@ -1937,7 +1961,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-04",
-  "last_story_slot": "2026-12-06T13",
+  "last_story_slot": "2026-12-06T14",
   "last_post_day": "2026-12-06",
   "codes": [
     [
