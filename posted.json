@@ -1346,6 +1346,19 @@
       "style": "ritim",
       "at": "2026-12-06T16:01:54+00:00",
       "media_id": "17916181656569437"
+    },
+    {
+      "type": "story",
+      "id": "3885",
+      "title": "Erkek İçi Polarlı Yağmurluk - R871R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3885-1796576474.jpg",
+      "category": "Erkek > Ceket",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-ici-polarli-yagmurluk-r871r--c3c9-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-ici-polarli-yagmurluk-r871r",
+      "caption": "",
+      "at": "2026-12-06T17:01:16+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "17957972259322321"
     }
   ],
   "preview": [
@@ -1798,14 +1811,10 @@
     "p-554",
     "p-602",
     "p-440",
-    "p-208"
+    "p-208",
+    "p-390|Siyah"
   ],
   "story_skipped": {
-    "p-240": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Gömlek Gecelik",
-      "at": "2026-12-03T16:15:37+00:00"
-    },
     "p-169": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Tek Eşofman Altı",
@@ -1923,7 +1932,7 @@
     "p-242"
   ],
   "last_reels_day": "2026-12-06",
-  "last_story_slot": "2026-12-06T16",
+  "last_story_slot": "2026-12-06T17",
   "last_post_day": "2026-12-06",
   "codes": [
     [
