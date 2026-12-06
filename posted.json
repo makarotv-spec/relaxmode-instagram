@@ -1398,6 +1398,19 @@
       "at": "2026-12-06T20:00:53+00:00",
       "variant": "fiyatsiz",
       "media_id": "18363952753219305"
+    },
+    {
+      "type": "story",
+      "id": "4924",
+      "title": "Erkek Kırmızı %100 Pamuk Patlı Pijama Takımı - 6510-4ER",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4924-1796590859.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-kirmizi-100-pamuk-patli-pijama-t-f6f777.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-kirmizi-100-pamuk-patli-pijama-takimi-6510-4er",
+      "caption": "",
+      "at": "2026-12-06T21:01:02+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "17967409701226642"
     }
   ],
   "preview": [
@@ -1854,7 +1867,8 @@
     "p-390|Siyah",
     "p-568",
     "p-242",
-    "p-204|Siyah"
+    "p-204|Siyah",
+    "p-578"
   ],
   "story_skipped": {
     "p-229": {
@@ -1969,7 +1983,7 @@
     "p-242"
   ],
   "last_reels_day": "2026-12-06",
-  "last_story_slot": "2026-12-06T20",
+  "last_story_slot": "2026-12-06T21",
   "last_post_day": "2026-12-06",
   "codes": [
     [
