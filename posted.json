@@ -1562,6 +1562,19 @@
       "at": "2026-12-07T17:01:09+00:00",
       "variant": "fiyatli",
       "media_id": "17976168642199074"
+    },
+    {
+      "type": "story",
+      "id": "5060",
+      "title": "Kadın Bej Bisiklet Yaka Penye Pijama Takımı - 90792-1R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5060-1796666424.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-bej-bisiklet-yaka-penye-pijama-t-be843d.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-bej-bisiklet-yaka-penye-pijama-takimi-90792-1r",
+      "caption": "",
+      "at": "2026-12-07T18:00:27+00:00",
+      "variant": "fiyatli",
+      "media_id": "18361798369220756"
     }
   ],
   "preview": [
@@ -1996,7 +2009,8 @@
     "p-609",
     "p-403|Lacivert",
     "p-185|Siyah",
-    "p-580"
+    "p-580",
+    "p-611"
   ],
   "story_skipped": {
     "p-293": {
@@ -2111,7 +2125,7 @@
     "p-242"
   ],
   "last_reels_day": "2026-12-06",
-  "last_story_slot": "2026-12-07T17",
+  "last_story_slot": "2026-12-07T18",
   "last_post_day": "2026-12-07",
   "codes": [
     [
