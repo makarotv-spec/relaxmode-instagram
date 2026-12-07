@@ -1575,6 +1575,19 @@
       "at": "2026-12-07T18:00:27+00:00",
       "variant": "fiyatli",
       "media_id": "18361798369220756"
+    },
+    {
+      "type": "story",
+      "id": "5072",
+      "title": "Kadın Yeni Yıl Temalı Siyah Yumoş Viskon Pijama Takım - 30211R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5072-1796670080.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-yeni-yil-temali-siyah-yumos-visk--435b5.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-yeni-yil-temali-siyah-yumos-viskon-pijama-takim-30211r",
+      "caption": "",
+      "at": "2026-12-07T19:01:24+00:00",
+      "variant": "fiyatli",
+      "media_id": "17873103960661730"
     }
   ],
   "preview": [
@@ -2010,7 +2023,8 @@
     "p-403|Lacivert",
     "p-185|Siyah",
     "p-580",
-    "p-611"
+    "p-611",
+    "p-613"
   ],
   "story_skipped": {
     "p-293": {
@@ -2125,7 +2139,7 @@
     "p-242"
   ],
   "last_reels_day": "2026-12-06",
-  "last_story_slot": "2026-12-07T18",
+  "last_story_slot": "2026-12-07T19",
   "last_post_day": "2026-12-07",
   "codes": [
     [
