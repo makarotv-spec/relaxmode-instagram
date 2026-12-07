@@ -1588,6 +1588,19 @@
       "at": "2026-12-07T19:01:24+00:00",
       "variant": "fiyatli",
       "media_id": "17873103960661730"
+    },
+    {
+      "type": "story",
+      "id": "4888",
+      "title": "Erkek Siyah Yuvarlak Yaka Pijama Takımı - 9222R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4888-1796673712.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-siyah-yuvarlak-yaka-pijama-takim-6b9-9a.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-siyah-yuvarlak-yaka-pijama-takimi-9222r",
+      "caption": "",
+      "at": "2026-12-07T20:01:55+00:00",
+      "variant": "fiyatli",
+      "media_id": "18122797334055574"
     }
   ],
   "preview": [
@@ -1730,7 +1743,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-07T14:00:53+00:00"
+      "at": "2026-12-07T20:01:02+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -1805,7 +1818,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-07T14:00:53+00:00"
+      "at": "2026-12-07T20:01:02+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -1847,7 +1860,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-07T14:00:53+00:00"
+      "at": "2026-12-07T20:01:02+00:00"
     }
   },
   "categories": [
@@ -2024,7 +2037,8 @@
     "p-185|Siyah",
     "p-580",
     "p-611",
-    "p-613"
+    "p-613",
+    "p-570"
   ],
   "story_skipped": {
     "p-293": {
@@ -2139,7 +2153,7 @@
     "p-242"
   ],
   "last_reels_day": "2026-12-06",
-  "last_story_slot": "2026-12-07T19",
+  "last_story_slot": "2026-12-07T20",
   "last_post_day": "2026-12-07",
   "codes": [
     [
