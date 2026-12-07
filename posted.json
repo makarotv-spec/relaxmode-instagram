@@ -1497,6 +1497,19 @@
       "at": "2026-12-07T12:01:05+00:00",
       "variant": "fiyatli",
       "media_id": "18102642914434279"
+    },
+    {
+      "type": "story",
+      "id": "3860",
+      "title": "Kadın İçi Polarlı Yağmurluk - R1019R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3860-1796648461.jpg",
+      "category": "Kadın > Mont",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-ici-polarli-yagmurluk-r1019r-2c-b52.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-ici-polarli-yagmurluk-r1019r",
+      "caption": "",
+      "at": "2026-12-07T13:01:04+00:00",
+      "variant": "fiyatli",
+      "media_id": "18072882503619962"
     }
   ],
   "preview": [
@@ -1789,12 +1802,7 @@
     ],
     [
       "Erkek",
-      34,
-      "xml"
-    ],
-    [
-      "Erkek > Atlet",
-      3,
+      31,
       "xml"
     ],
     [
@@ -1829,12 +1837,7 @@
     ],
     [
       "Kadın",
-      138,
-      "xml"
-    ],
-    [
-      "Kadın > Atlet",
-      2,
+      130,
       "xml"
     ],
     [
@@ -1844,7 +1847,7 @@
     ],
     [
       "Kadın > Elbise",
-      41,
+      39,
       "xml"
     ],
     [
@@ -1859,17 +1862,7 @@
     ],
     [
       "Kadın > Gecelik",
-      4,
-      "xml"
-    ],
-    [
-      "Kadın > Hırka",
-      2,
-      "xml"
-    ],
-    [
-      "Kadın > Külot",
-      1,
+      3,
       "xml"
     ],
     [
@@ -1919,12 +1912,7 @@
     ],
     [
       "Unisex",
-      7,
-      "xml"
-    ],
-    [
-      "Unisex > Atlet",
-      1,
+      6,
       "xml"
     ],
     [
@@ -1953,7 +1941,8 @@
     "p-614",
     "p-588",
     "p-181|Lacivert",
-    "p-182|Vizon"
+    "p-182|Vizon",
+    "p-388|Siyah"
   ],
   "story_skipped": {
     "p-229": {
@@ -2073,7 +2062,7 @@
     "p-242"
   ],
   "last_reels_day": "2026-12-06",
-  "last_story_slot": "2026-12-07T12",
+  "last_story_slot": "2026-12-07T13",
   "last_post_day": "2026-12-07",
   "codes": [
     [
@@ -2159,14 +2148,6 @@
     [
       "41622R",
       "Erkek Tek Tişört"
-    ],
-    [
-      "75461",
-      "Erkek Usa Yaka Yarım Kol Fanila"
-    ],
-    [
-      "75463",
-      "Erkek V Yaka Yarım Kol Fanila"
     ],
     [
       "65146-2R",
@@ -2341,14 +2322,6 @@
       "Kadın Dokuma Elbise"
     ],
     [
-      "45290",
-      "Kadın Dokuma Elbise"
-    ],
-    [
-      "12220R",
-      "Kadın Düğme Detaylı Örgü Triko Hırka"
-    ],
-    [
       "15227",
       "Kadın Ekose Gömlek Gecelik"
     ],
@@ -2425,10 +2398,6 @@
       "Kadın Kahverengi Tokalı Pantolon"
     ],
     [
-      "75613",
-      "Kadın Kalın Askılı Jakarlı Atlet"
-    ],
-    [
       "41515",
       "Kadın Kapşonlu Tunik"
     ],
@@ -2497,10 +2466,6 @@
       "Kadın Mavi Çizgili Gömlek Pijama Takım"
     ],
     [
-      "75456",
-      "Kadın Modal Basic Yüksel Bel Slip"
-    ],
-    [
       "45304",
       "Kadın Modal Elbise"
     ],
@@ -2525,10 +2490,6 @@
       "Kadın Modal Elbise"
     ],
     [
-      "75470",
-      "Kadın Modal İp Askılı Atlet"
-    ],
-    [
       "10763",
       "Kadın Patlı Pijama Takım"
     ],
@@ -2547,10 +2508,6 @@
     [
       "D99786R",
       "Kadın Retro Süet Kahverengi Oversize Ceket"
-    ],
-    [
-      "15199",
-      "Kadın Saten Gecelik"
     ],
     [
       "90800R",
@@ -2675,10 +2632,6 @@
     [
       "78275R",
       "Unisex Mavi %100 Pamuk Kapşonlu Peştemal Bornoz"
-    ],
-    [
-      "75602",
-      "Unisex V Yaka Uzun Kol Fanila"
     ],
     [
       "M2831R",
