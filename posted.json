@@ -6,14 +6,10 @@
     "p-390|Siyah",
     "p-581",
     "p-582",
-    "p-570"
+    "p-570",
+    "p-614"
   ],
   "skipped": {
-    "p-222": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Dantelli Viskon Pijama Takım",
-      "at": "2026-12-03T11:01:19+00:00"
-    },
     "p-239": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Gömlek Gecelik",
@@ -1463,6 +1459,31 @@
       "at": "2026-12-07T10:01:02+00:00",
       "variant": "fiyatli",
       "media_id": "18133948576916849"
+    },
+    {
+      "type": "story",
+      "id": "2555",
+      "title": "Kadın 3 İplik %100 Pamuk Eşofman Altı-40069",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2555-1796641264.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-560514.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40069",
+      "caption": "",
+      "at": "2026-12-07T11:01:07+00:00",
+      "variant": "fiyatli",
+      "media_id": "17878798755593903"
+    },
+    {
+      "type": "post",
+      "id": "5076",
+      "title": "Kadın Yeni Yıl Temalı Antrasit Yumoş Viskon Pijama Takım - 30211R",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-yeni-yil-temali-antrasit-yumos-v-1-4ad3.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-yeni-yil-temali-antrasit-yumos-v-1-4ad3.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/kadin-yeni-yil-temali-antrasit-yumos-viskon-pijama-takim-30211r",
+      "caption": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥\n\n✨ Kadın Yeni Yıl Temalı Antrasit Yumoş Viskon Pijama Takım\n🔥 %40 indirim: 3.850 TL yerine 2.310 TL\n🛒 Sepette ek %10 indirimle 2.079 TL\n🧵 Ürün Kumaş Özelliği: %63 VİSKON, %34 POLYESTER, %3 ELASTAN\n🏷️ Ürün kodu: 30211R\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #pijamatakım #kadınpijamatakım #kadınmodası",
+      "at": "2026-12-07T11:01:21+00:00",
+      "media_id": "18104732423071659"
     }
   ],
   "preview": [
@@ -1735,12 +1756,12 @@
     ],
     [
       "%70'E VARAN İNDİRİMLİ ÜRÜNLER",
-      139,
+      138,
       "site"
     ],
     [
       "SEÇİLİ ÜRÜNLER 550TL 650TL 750TL",
-      51,
+      50,
       "site"
     ],
     [
@@ -1755,7 +1776,7 @@
     ],
     [
       "Erkek",
-      35,
+      34,
       "xml"
     ],
     [
@@ -1780,7 +1801,7 @@
     ],
     [
       "Erkek > Pijama Takımı",
-      25,
+      24,
       "xml"
     ],
     [
@@ -1917,7 +1938,8 @@
     "p-403|Grimelanj",
     "p-413",
     "p-614",
-    "p-588"
+    "p-588",
+    "p-181|Lacivert"
   ],
   "story_skipped": {
     "p-229": {
@@ -2016,7 +2038,7 @@
       "at": "2026-12-07T07:01:17+00:00"
     }
   },
-  "last_opener": "Tatlı rüyalar burada başlar 💤",
+  "last_opener": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
   "last_reels_style": "ritim",
   "last_reels_title": "STİL NOTLARI",
   "last_reels_words": "YUMUŞAK.|ZAMANSIZ.|RAHAT.",
@@ -2037,8 +2059,8 @@
     "p-242"
   ],
   "last_reels_day": "2026-12-06",
-  "last_story_slot": "2026-12-07T10",
-  "last_post_day": "2026-12-06",
+  "last_story_slot": "2026-12-07T11",
+  "last_post_day": "2026-12-07",
   "codes": [
     [
       "27011R",
@@ -2083,10 +2105,6 @@
     [
       "10798",
       "Erkek Gömlek Pijama"
-    ],
-    [
-      "10796",
-      "Erkek Gömlek Pijama Takım"
     ],
     [
       "KG26611R",
