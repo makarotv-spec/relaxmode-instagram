@@ -1614,6 +1614,19 @@
       "at": "2026-12-07T21:01:07+00:00",
       "variant": "fiyatli",
       "media_id": "18104214482532613"
+    },
+    {
+      "type": "story",
+      "id": "4937",
+      "title": "Kadın Lacivert Waffle Göğüs Cepli Uzunkol Pijama Takımı - 8980-2R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4937-1796713274.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-lacivert-waffle-gogus-cepli-uzun-c1-898.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-lacivert-waffle-gogus-cepli-uzunkol-pijama-takimi-8980-2r",
+      "caption": "",
+      "at": "2026-12-08T07:01:17+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18080021987780851"
     }
   ],
   "preview": [
@@ -1756,7 +1769,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-07T20:01:02+00:00"
+      "at": "2026-12-08T07:00:53+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -1831,7 +1844,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-07T20:01:02+00:00"
+      "at": "2026-12-08T07:00:53+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -1873,7 +1886,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-07T20:01:02+00:00"
+      "at": "2026-12-08T07:00:53+00:00"
     }
   },
   "categories": [
@@ -2052,7 +2065,8 @@
     "p-611",
     "p-613",
     "p-570",
-    "p-427"
+    "p-427",
+    "p-581"
   ],
   "story_skipped": {
     "p-319": {
@@ -2162,7 +2176,7 @@
     "p-242"
   ],
   "last_reels_day": "2026-12-06",
-  "last_story_slot": "2026-12-07T21",
+  "last_story_slot": "2026-12-08T07",
   "last_post_day": "2026-12-07",
   "codes": [
     [
