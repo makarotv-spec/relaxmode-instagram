@@ -1653,6 +1653,19 @@
       "at": "2026-12-08T09:00:59+00:00",
       "variant": "fiyatsiz",
       "media_id": "17942743224123647"
+    },
+    {
+      "type": "story",
+      "id": "3948",
+      "title": "Erkek Pantolon - 2799R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3948-1796724058.jpg",
+      "category": "Erkek > Pantolon",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-pantolon-2799r-671b89.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-pantolon-2799r",
+      "caption": "",
+      "at": "2026-12-08T10:01:01+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18362020279175188"
     }
   ],
   "preview": [
@@ -2094,7 +2107,8 @@
     "p-427",
     "p-581",
     "p-569",
-    "p-597"
+    "p-597",
+    "p-396|Lacivert"
   ],
   "story_skipped": {
     "p-319": {
@@ -2204,7 +2218,7 @@
     "p-242"
   ],
   "last_reels_day": "2026-12-06",
-  "last_story_slot": "2026-12-08T09",
+  "last_story_slot": "2026-12-08T10",
   "last_post_day": "2026-12-07",
   "codes": [
     [
