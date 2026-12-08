@@ -1744,6 +1744,32 @@
       "at": "2026-12-08T15:01:17+00:00",
       "variant": "fiyatsiz",
       "media_id": "18131612989667349"
+    },
+    {
+      "type": "story",
+      "id": "4007",
+      "title": "Kadın Tayt - 27003",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4007-1796745662.jpg",
+      "category": "Kadın > Tayt",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-tayt-27003-7aee36.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-tayt-27003",
+      "caption": "",
+      "at": "2026-12-08T16:01:05+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18124936654948360"
+    },
+    {
+      "type": "reels",
+      "id": "5061,4544,4996,3844",
+      "title": "Kadın Bej Bisiklet Yaka Penye Pijama Takımı · Kadın Haki Müslin Gömlek Pantolon Takım · Kadın Bej %100 Pamuk Bisiklet Yaka Penye Pijama Takımı · Kadın Ekose Gömlek Gecelik",
+      "caption": "Yeni favorinizi seçin 💫\n\n1️⃣ Kadın Bej Bisiklet Yaka Penye Pijama Takımı – 2.750 TL yerine sepette 1.732,50 TL (Kod: 90792-1R)\n2️⃣ Kadın Haki Müslin Gömlek Pantolon Takım – 4.620 TL yerine 1.386 TL (Kod: LB1009R)\n3️⃣ Kadın Bej %100 Pamuk Bisiklet Yaka Penye Pijama Takımı – 2.750 TL yerine sepette 1.732,50 TL (Kod: 90796R)\n4️⃣ Kadın Ekose Gömlek Gecelik – 3.250 TL yerine 750 TL (Kod: 15227)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nHangisi favoriniz? Numarasını yorumlara yazın 👇\n\n#relaxmode #reels #pijamatakım #kadınpijamatakım #kadınmodası",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1796745722.jpg",
+      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1796745722.mp4",
+      "category": "Kadın > Pijama Takım",
+      "link": "https://www.relaxmode.com.tr/kadin-bej-bisiklet-yaka-penye-pijama-takimi-90792-1r",
+      "style": "sinematik",
+      "at": "2026-12-08T16:02:07+00:00",
+      "media_id": "18198512386398325"
     }
   ],
   "preview": [
@@ -2191,7 +2217,8 @@
     "p-182|Gri Melanj",
     "p-592",
     "p-593",
-    "p-587"
+    "p-587",
+    "p-404"
   ],
   "story_skipped": {
     "p-192": {
@@ -2261,12 +2288,18 @@
     }
   },
   "last_opener": "Spordan sokağa, gün boyu konfor 👟",
-  "last_reels_style": "ritim",
-  "last_reels_title": "STİL NOTLARI",
-  "last_reels_words": "YUMUŞAK.|ZAMANSIZ.|RAHAT.",
-  "last_reels_opener": "Günün favorileri sizlerle ✨",
-  "last_reels_question": "Hangisini dolabınıza eklerdiniz? Yorumlara yazın 💬",
-  "reels_skipped": {},
+  "last_reels_style": "sinematik",
+  "last_reels_title": "RAHATLIK ZAMANI",
+  "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
+  "last_reels_opener": "Yeni favorinizi seçin 💫",
+  "last_reels_question": "Hangisi favoriniz? Numarasını yorumlara yazın 👇",
+  "reels_skipped": {
+    "p-240": {
+      "reason": "net gorsel yok",
+      "title": "Kadın Gömlek Gecelik",
+      "at": "2026-12-08T16:01:20+00:00"
+    }
+  },
   "reels_posted": [
     "p-388",
     "p-568",
@@ -2278,10 +2311,14 @@
     "p-243",
     "p-236",
     "p-182|Siyah",
-    "p-242"
+    "p-242",
+    "p-611",
+    "p-507",
+    "p-595",
+    "p-387"
   ],
-  "last_reels_day": "2026-12-06",
-  "last_story_slot": "2026-12-08T15",
+  "last_reels_day": "2026-12-08",
+  "last_story_slot": "2026-12-08T16",
   "last_post_day": "2026-12-08",
   "codes": [
     [
