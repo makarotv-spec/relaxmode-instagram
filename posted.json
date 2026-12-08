@@ -1796,6 +1796,19 @@
       "at": "2026-12-08T18:01:10+00:00",
       "variant": "fiyatsiz",
       "media_id": "18654606877045676"
+    },
+    {
+      "type": "story",
+      "id": "3071",
+      "title": "Kadın Kapşonlu Tunik - 41515",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3071-1796756456.jpg",
+      "category": "Kadın > Sweatshirt",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kapsonlu-tunik-41515-f274e9.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-kapsonlu-tunik-41515-245",
+      "caption": "",
+      "at": "2026-12-08T19:00:59+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18379770388244476"
     }
   ],
   "preview": [
@@ -2246,7 +2259,8 @@
     "p-587",
     "p-404",
     "p-170|Mor",
-    "p-590"
+    "p-590",
+    "p-245|Pembe"
   ],
   "story_skipped": {
     "p-236": {
@@ -2341,7 +2355,7 @@
     "p-387"
   ],
   "last_reels_day": "2026-12-08",
-  "last_story_slot": "2026-12-08T18",
+  "last_story_slot": "2026-12-08T19",
   "last_post_day": "2026-12-08",
   "codes": [
     [
