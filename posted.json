@@ -1731,6 +1731,19 @@
       "at": "2026-12-08T14:01:04+00:00",
       "variant": "fiyatsiz",
       "media_id": "18122367809006508"
+    },
+    {
+      "type": "story",
+      "id": "4964",
+      "title": "Kadın Siyah Spor Eşofman Takım - 26053R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4964-1796742074.jpg",
+      "category": "Kadın > Eşofman Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-siyah-spor-esofman-takim-26053r-4f91-b.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-siyah-spor-esofman-takim-26053r",
+      "caption": "",
+      "at": "2026-12-08T15:01:17+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18131612989667349"
     }
   ],
   "preview": [
@@ -2177,24 +2190,10 @@
     "p-403|Siyah",
     "p-182|Gri Melanj",
     "p-592",
-    "p-593"
+    "p-593",
+    "p-587"
   ],
   "story_skipped": {
-    "p-223": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Patlı Pijama Takım",
-      "at": "2026-12-05T14:01:35+00:00"
-    },
-    "p-574": {
-      "reason": "uygun gorsel yok",
-      "title": "Erkek Siyah Dokuma Pazen Apaj Yaka Pijama Takımı",
-      "at": "2026-12-05T14:01:37+00:00"
-    },
-    "p-200": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Keten Pantolon",
-      "at": "2026-12-05T14:01:38+00:00"
-    },
     "p-192": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Havlu Elbise",
@@ -2282,7 +2281,7 @@
     "p-242"
   ],
   "last_reels_day": "2026-12-06",
-  "last_story_slot": "2026-12-08T14",
+  "last_story_slot": "2026-12-08T15",
   "last_post_day": "2026-12-08",
   "codes": [
     [
