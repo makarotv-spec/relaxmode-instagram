@@ -2751,5 +2751,10 @@
       "M2831R",
       "İnce Askılı Mayo Bej"
     ]
-  ]
+  ],
+  "last_error": {
+    "at": "2026-12-08T08:01:03+00:00",
+    "mode": "story",
+    "message": "STORY hatasi: Instagram API hatasi (400): Only photo or video can be accepted as media type."
+  }
 }
