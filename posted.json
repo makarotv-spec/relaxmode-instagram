@@ -1640,6 +1640,19 @@
       "at": "2026-12-08T08:15:37+00:00",
       "variant": "fiyatsiz",
       "media_id": "18134449390882813"
+    },
+    {
+      "type": "story",
+      "id": "5005",
+      "title": "Erkek Gri %100 Pamuk Patlı Penye Pijama Takımı - 30304R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5005-1796720457.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-gri-100-pamuk-patli-penye-pijama--8ab4-.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-gri-100-pamuk-patli-penye-pijama-takimi-30304r",
+      "caption": "",
+      "at": "2026-12-08T09:00:59+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "17942743224123647"
     }
   ],
   "preview": [
@@ -2080,7 +2093,8 @@
     "p-570",
     "p-427",
     "p-581",
-    "p-569"
+    "p-569",
+    "p-597"
   ],
   "story_skipped": {
     "p-319": {
@@ -2190,7 +2204,7 @@
     "p-242"
   ],
   "last_reels_day": "2026-12-06",
-  "last_story_slot": "2026-12-08T08",
+  "last_story_slot": "2026-12-08T09",
   "last_post_day": "2026-12-07",
   "codes": [
     [
