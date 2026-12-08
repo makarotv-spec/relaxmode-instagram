@@ -1783,6 +1783,19 @@
       "at": "2026-12-08T17:01:03+00:00",
       "variant": "fiyatsiz",
       "media_id": "17915843904591840"
+    },
+    {
+      "type": "story",
+      "id": "4975",
+      "title": "Erkek Antrasit Penye %100 Pamuk Patlı Pijama Takımı - 2276R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4975-1796752867.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-antrasit-penye-100-pamuk-patli-p--4bc5-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-antrasit-penye-100-pamuk-patli-pijama-takimi-2276r",
+      "caption": "",
+      "at": "2026-12-08T18:01:10+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18654606877045676"
     }
   ],
   "preview": [
@@ -2232,14 +2245,10 @@
     "p-593",
     "p-587",
     "p-404",
-    "p-170|Mor"
+    "p-170|Mor",
+    "p-590"
   ],
   "story_skipped": {
-    "p-192": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Havlu Elbise",
-      "at": "2026-12-05T18:00:55+00:00"
-    },
     "p-236": {
       "reason": "uygun gorsel yok",
       "title": "Erkek Gömlek Pijama",
@@ -2332,7 +2341,7 @@
     "p-387"
   ],
   "last_reels_day": "2026-12-08",
-  "last_story_slot": "2026-12-08T17",
+  "last_story_slot": "2026-12-08T18",
   "last_post_day": "2026-12-08",
   "codes": [
     [
