@@ -1627,6 +1627,19 @@
       "at": "2026-12-08T07:01:17+00:00",
       "variant": "fiyatsiz",
       "media_id": "18080021987780851"
+    },
+    {
+      "type": "story",
+      "id": "4883",
+      "title": "Erkek Füme Yuvarlak Yaka Pijama Takımı - 9222R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4883-1796717734.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-fume-yuvarlak-yaka-pijama-takimi-3f-107.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-fume-yuvarlak-yaka-pijama-takimi-9222r",
+      "caption": "",
+      "at": "2026-12-08T08:15:37+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18134449390882813"
     }
   ],
   "preview": [
@@ -2066,7 +2079,8 @@
     "p-613",
     "p-570",
     "p-427",
-    "p-581"
+    "p-581",
+    "p-569"
   ],
   "story_skipped": {
     "p-319": {
@@ -2176,7 +2190,7 @@
     "p-242"
   ],
   "last_reels_day": "2026-12-06",
-  "last_story_slot": "2026-12-08T07",
+  "last_story_slot": "2026-12-08T08",
   "last_post_day": "2026-12-07",
   "codes": [
     [
@@ -2751,10 +2765,5 @@
       "M2831R",
       "İnce Askılı Mayo Bej"
     ]
-  ],
-  "last_error": {
-    "at": "2026-12-08T08:01:03+00:00",
-    "mode": "story",
-    "message": "STORY hatasi: Instagram API hatasi (400): Only photo or video can be accepted as media type."
-  }
+  ]
 }
