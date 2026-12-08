@@ -1822,6 +1822,19 @@
       "at": "2026-12-08T20:01:15+00:00",
       "variant": "fiyatsiz",
       "media_id": "18126518014989982"
+    },
+    {
+      "type": "story",
+      "id": "4999",
+      "title": "Erkek Antrasit %100 Pamuk Patlı Penye Pijama Takımı - 30304R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4999-1796763659.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-antrasit-100-pamuk-patli-penye-p-b-b25d.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-antrasit-100-pamuk-patli-penye-pijama-takimi-30304r",
+      "caption": "",
+      "at": "2026-12-08T21:01:04+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18113051066260436"
     }
   ],
   "preview": [
@@ -2274,7 +2287,8 @@
     "p-170|Mor",
     "p-590",
     "p-245|Pembe",
-    "p-595"
+    "p-595",
+    "p-596"
   ],
   "story_skipped": {
     "p-236": {
@@ -2369,7 +2383,7 @@
     "p-387"
   ],
   "last_reels_day": "2026-12-08",
-  "last_story_slot": "2026-12-08T20",
+  "last_story_slot": "2026-12-08T21",
   "last_post_day": "2026-12-08",
   "codes": [
     [
