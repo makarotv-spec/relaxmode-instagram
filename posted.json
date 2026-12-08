@@ -7,7 +7,8 @@
     "p-581",
     "p-582",
     "p-570",
-    "p-614"
+    "p-614",
+    "p-440"
   ],
   "skipped": {
     "p-239": {
@@ -1666,6 +1667,31 @@
       "at": "2026-12-08T10:01:01+00:00",
       "variant": "fiyatsiz",
       "media_id": "18362020279175188"
+    },
+    {
+      "type": "story",
+      "id": "3992",
+      "title": "Kadın Klasik Eşofman Alt - 40172",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3992-1796727662.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-klasik-esofman-alt-40172-fbd7-4.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-klasik-esofman-alt-40172",
+      "caption": "",
+      "at": "2026-12-08T11:01:05+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18173751571489098"
+    },
+    {
+      "type": "post",
+      "id": "4234",
+      "title": "Kız/Erkek Çocuk %100 Pamuk Kapşonlu Eşofman Takımı - 05274",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkizerkek-cocuk-100-pamuk-kapsonlu-esof-d90ac-.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Eşofman Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkizerkek-cocuk-100-pamuk-kapsonlu-esof-d90ac-.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741",
+      "caption": "Spordan sokağa, gün boyu konfor 👟\n\n✨ Kız/Erkek Çocuk %100 Pamuk Kapşonlu Eşofman Takımı\n🔥 %69 indirim: 2.400 TL yerine 750 TL\n🧵 Ürün Kumaş Özelliği: %100 PAMUK\n🏷️ Ürün kodu: 05274\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #eşofmantakımı",
+      "at": "2026-12-08T11:01:18+00:00",
+      "media_id": "18119296946582947"
     }
   ],
   "preview": [
@@ -2108,7 +2134,8 @@
     "p-581",
     "p-569",
     "p-597",
-    "p-396|Lacivert"
+    "p-396|Lacivert",
+    "p-403|Siyah"
   ],
   "story_skipped": {
     "p-319": {
@@ -2197,7 +2224,7 @@
       "at": "2026-12-07T07:01:17+00:00"
     }
   },
-  "last_opener": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
+  "last_opener": "Spordan sokağa, gün boyu konfor 👟",
   "last_reels_style": "ritim",
   "last_reels_title": "STİL NOTLARI",
   "last_reels_words": "YUMUŞAK.|ZAMANSIZ.|RAHAT.",
@@ -2218,8 +2245,8 @@
     "p-242"
   ],
   "last_reels_day": "2026-12-06",
-  "last_story_slot": "2026-12-08T10",
-  "last_post_day": "2026-12-07",
+  "last_story_slot": "2026-12-08T11",
+  "last_post_day": "2026-12-08",
   "codes": [
     [
       "27011R",
