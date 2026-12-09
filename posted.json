@@ -2030,6 +2030,19 @@
       "at": "2026-12-09T20:01:15+00:00",
       "variant": "fiyatli",
       "media_id": "18225245752348853"
+    },
+    {
+      "type": "story",
+      "id": "4904",
+      "title": "Erkek Lacivert Midi Yaka Ara Biyeli Pijama Takımı - KG26611R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4904-1796850070.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-lacivert-midi-yaka-ara-biyeli-pi-3cd943.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-lacivert-midi-yaka-ara-biyeli-pijama-takimi-kg26611r",
+      "caption": "",
+      "at": "2026-12-09T21:01:15+00:00",
+      "variant": "fiyatli",
+      "media_id": "18016532531986269"
     }
   ],
   "preview": [
@@ -2352,7 +2365,7 @@
     ],
     [
       "Kadın",
-      129,
+      128,
       "xml"
     ],
     [
@@ -2392,7 +2405,7 @@
     ],
     [
       "Kadın > Pijama Takım",
-      37,
+      36,
       "xml"
     ],
     [
@@ -2494,7 +2507,8 @@
     "p-605",
     "p-182|Bej",
     "p-388|Kırmızı",
-    "p-582"
+    "p-582",
+    "p-573"
   ],
   "story_skipped": {
     "p-240": {
@@ -2554,7 +2568,7 @@
     "p-387"
   ],
   "last_reels_day": "2026-12-08",
-  "last_story_slot": "2026-12-09T20",
+  "last_story_slot": "2026-12-09T21",
   "last_post_day": "2026-12-09",
   "codes": [
     [
@@ -2696,10 +2710,6 @@
     [
       "90792-1R",
       "Kadın Bej Bisiklet Yaka Penye Pijama Takımı"
-    ],
-    [
-      "2054R",
-      "Kadın Bej Kapri Pijama Takımı"
     ],
     [
       "28095R",
