@@ -1926,6 +1926,19 @@
       "at": "2026-12-09T12:01:00+00:00",
       "variant": "fiyatli",
       "media_id": "18586437910072783"
+    },
+    {
+      "type": "story",
+      "id": "2447",
+      "title": "Kadın Kadife Elbise - 45209",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2447-1796821315.jpg",
+      "category": "Kadın > Elbise",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kadife-elbise-45209-901899.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-kadife-elbise-45209-170",
+      "caption": "",
+      "at": "2026-12-09T13:01:59+00:00",
+      "variant": "fiyatli",
+      "media_id": "18104748890390022"
     }
   ],
   "preview": [
@@ -2068,7 +2081,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-09T07:00:57+00:00"
+      "at": "2026-12-09T13:01:00+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -2116,7 +2129,6 @@
         "/kadin-ekru-ince-patli-pijama-takimi-8816-11r",
         "/kadin-ekru-termal-bisiklet-yaka-pijama-takimi-7900-15r",
         "/kadin-gomlek-gecelik-15224-239",
-        "/kadin-gri-termal-bisiklet-yaka-pijama-takimi-7900-7r",
         "/kadin-gribej-ceket-1900r",
         "/kadin-ici-polarli-yagmurluk-r1019r",
         "/kadin-kadife-elbise-45209-170",
@@ -2143,7 +2155,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-09T07:00:57+00:00"
+      "at": "2026-12-09T13:01:00+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -2185,7 +2197,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-09T07:00:57+00:00"
+      "at": "2026-12-09T13:01:00+00:00"
     }
   },
   "categories": [
@@ -2385,34 +2397,10 @@
     "p-604",
     "p-589",
     "p-583",
-    "p-575"
+    "p-575",
+    "p-170|Lacivert"
   ],
   "story_skipped": {
-    "p-232": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın V Yaka Pijama Takım",
-      "at": "2026-12-06T13:01:10+00:00"
-    },
-    "p-238": {
-      "reason": "uygun gorsel yok",
-      "title": "Erkek Patlı Pijama Takım",
-      "at": "2026-12-06T13:01:12+00:00"
-    },
-    "p-214": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın 2 İplik Eşofman Alt",
-      "at": "2026-12-06T13:01:14+00:00"
-    },
-    "p-222": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Dantelli Viskon Pijama Takım",
-      "at": "2026-12-06T13:01:15+00:00"
-    },
-    "p-235": {
-      "reason": "uygun gorsel yok",
-      "title": "Erkek Gömlek Pijama Takım",
-      "at": "2026-12-06T13:01:18+00:00"
-    },
     "p-226": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Gömlek Pijama Takım",
@@ -2470,7 +2458,7 @@
     "p-387"
   ],
   "last_reels_day": "2026-12-08",
-  "last_story_slot": "2026-12-09T12",
+  "last_story_slot": "2026-12-09T13",
   "last_post_day": "2026-12-09",
   "codes": [
     [
