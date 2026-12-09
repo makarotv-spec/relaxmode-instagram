@@ -2004,6 +2004,19 @@
       "at": "2026-12-09T18:01:08+00:00",
       "variant": "fiyatli",
       "media_id": "18021497054981593"
+    },
+    {
+      "type": "story",
+      "id": "3848",
+      "title": "Kadın İçi Polarlı Yağmurluk - R1019R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3848-1796842864.jpg",
+      "category": "Kadın > Mont",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-ici-polarli-yagmurluk-r1019r-5bfb4f.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-ici-polarli-yagmurluk-r1019r",
+      "caption": "",
+      "at": "2026-12-09T19:01:07+00:00",
+      "variant": "fiyatli",
+      "media_id": "17909449368351902"
     }
   ],
   "preview": [
@@ -2468,7 +2481,8 @@
     "p-184",
     "p-182|Lacivert",
     "p-605",
-    "p-182|Bej"
+    "p-182|Bej",
+    "p-388|Kırmızı"
   ],
   "story_skipped": {
     "p-240": {
@@ -2528,7 +2542,7 @@
     "p-387"
   ],
   "last_reels_day": "2026-12-08",
-  "last_story_slot": "2026-12-09T18",
+  "last_story_slot": "2026-12-09T19",
   "last_post_day": "2026-12-09",
   "codes": [
     [
