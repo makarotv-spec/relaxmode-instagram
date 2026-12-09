@@ -1978,6 +1978,19 @@
       "at": "2026-12-09T16:01:06+00:00",
       "variant": "fiyatli",
       "media_id": "18252319204310519"
+    },
+    {
+      "type": "story",
+      "id": "5037",
+      "title": "Kadın Siyah %100 Pamuk Bisiklet Yaka Penye Pijama Takımı - 90800R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5037-1796835664.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-siyah-100-pamuk-bisiklet-yaka-pe-376-9a.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-siyah-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90800r",
+      "caption": "",
+      "at": "2026-12-09T17:01:07+00:00",
+      "variant": "fiyatli",
+      "media_id": "17926879695456337"
     }
   ],
   "preview": [
@@ -2440,7 +2453,8 @@
     "p-170|Lacivert",
     "p-567",
     "p-184",
-    "p-182|Lacivert"
+    "p-182|Lacivert",
+    "p-605"
   ],
   "story_skipped": {
     "p-240": {
@@ -2490,7 +2504,7 @@
     "p-387"
   ],
   "last_reels_day": "2026-12-08",
-  "last_story_slot": "2026-12-09T16",
+  "last_story_slot": "2026-12-09T17",
   "last_post_day": "2026-12-09",
   "codes": [
     [
