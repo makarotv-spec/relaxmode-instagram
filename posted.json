@@ -8,13 +8,14 @@
     "p-582",
     "p-570",
     "p-614",
-    "p-440"
+    "p-440",
+    "p-208"
   ],
   "skipped": {
-    "p-239": {
+    "p-214": {
       "reason": "uygun gorsel yok",
-      "title": "Kadın Gömlek Gecelik",
-      "at": "2026-12-06T11:01:19+00:00"
+      "title": "Kadın 2 İplik Eşofman Alt",
+      "at": "2026-12-09T11:01:38+00:00"
     }
   },
   "history": [
@@ -1887,6 +1888,31 @@
       "at": "2026-12-09T10:01:03+00:00",
       "variant": "fiyatli",
       "media_id": "18042988961814687"
+    },
+    {
+      "type": "story",
+      "id": "4945",
+      "title": "Kadın Lila Fransız Kadife Baskılı 3'Lü Pijama Takımı - 5547-4R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4945-1796814084.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-lila-fransiz-kadife-baskili-3lu--48-6c8.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-lila-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
+      "caption": "",
+      "at": "2026-12-09T11:01:27+00:00",
+      "variant": "fiyatli",
+      "media_id": "18135740353702769"
+    },
+    {
+      "type": "post",
+      "id": "2849",
+      "title": "Kadın 3 İplik Eşofman Altı - 40119",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40119-4ef7-a.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40119-4ef7-a.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40119-208",
+      "caption": "Gün boyu yanınızda olacak bir parça ✨\n\n✨ Kadın 3 İplik Eşofman Altı\n🔥 %68 indirim: 1.736,50 TL yerine 550 TL\n🧵 Ürün Kumaş Özelliği: %100 COTTON\n🏷️ Ürün kodu: 40119\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #eşofmanaltı #kadıneşofmanaltı #kadınmodası",
+      "at": "2026-12-09T11:01:51+00:00",
+      "media_id": "18587427358073317"
     }
   ],
   "preview": [
@@ -2344,14 +2370,10 @@
     "p-244",
     "p-600",
     "p-604",
-    "p-589"
+    "p-589",
+    "p-583"
   ],
   "story_skipped": {
-    "p-230": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın V Yaka Pijama Takımı",
-      "at": "2026-12-06T11:00:54+00:00"
-    },
     "p-294": {
       "reason": "uygun gorsel yok",
       "title": "Kadın 3 İplik Eşofman Alt",
@@ -2406,9 +2428,14 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Gömlek Gecelik",
       "at": "2026-12-09T10:00:55+00:00"
+    },
+    "p-192": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Havlu Elbise",
+      "at": "2026-12-09T11:01:07+00:00"
     }
   },
-  "last_opener": "Spordan sokağa, gün boyu konfor 👟",
+  "last_opener": "Gün boyu yanınızda olacak bir parça ✨",
   "last_reels_style": "sinematik",
   "last_reels_title": "RAHATLIK ZAMANI",
   "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
@@ -2439,8 +2466,8 @@
     "p-387"
   ],
   "last_reels_day": "2026-12-08",
-  "last_story_slot": "2026-12-09T10",
-  "last_post_day": "2026-12-08",
+  "last_story_slot": "2026-12-09T11",
+  "last_post_day": "2026-12-09",
   "codes": [
     [
       "27011R",
