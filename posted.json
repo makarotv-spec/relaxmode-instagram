@@ -1848,6 +1848,19 @@
       "at": "2026-12-09T07:01:19+00:00",
       "variant": "fiyatli",
       "media_id": "18504147568103133"
+    },
+    {
+      "type": "story",
+      "id": "5017",
+      "title": "Kadın Pembe Termal Bisiklet Yaka Pijama Takımı - 7900-14R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5017-1796803258.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-pembe-termal-bisiklet-yaka-pijam-b66752.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-pembe-termal-bisiklet-yaka-pijama-takimi-7900-14r",
+      "caption": "",
+      "at": "2026-12-09T08:01:02+00:00",
+      "variant": "fiyatli",
+      "media_id": "18113764901187554"
     }
   ],
   "preview": [
@@ -2302,7 +2315,8 @@
     "p-245|Pembe",
     "p-595",
     "p-596",
-    "p-244"
+    "p-244",
+    "p-600"
   ],
   "story_skipped": {
     "p-236": {
@@ -2397,7 +2411,7 @@
     "p-387"
   ],
   "last_reels_day": "2026-12-08",
-  "last_story_slot": "2026-12-09T07",
+  "last_story_slot": "2026-12-09T08",
   "last_post_day": "2026-12-08",
   "codes": [
     [
