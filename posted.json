@@ -1952,6 +1952,19 @@
       "at": "2026-12-09T14:01:01+00:00",
       "variant": "fiyatli",
       "media_id": "17927383833223529"
+    },
+    {
+      "type": "story",
+      "id": "2621",
+      "title": "Erkek 3 İplik Tek  Eşofman Altı - 40073",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2621-1796828474.jpg",
+      "category": "Erkek > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-3-iplik-tek-esofman-alti-40073-b68c9c.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-3-iplik-tek-esofman-alti-40073-184",
+      "caption": "",
+      "at": "2026-12-09T15:01:18+00:00",
+      "variant": "fiyatli",
+      "media_id": "18135001270837924"
     }
   ],
   "preview": [
@@ -2216,7 +2229,7 @@
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      84,
+      83,
       "site"
     ],
     [
@@ -2241,7 +2254,7 @@
     ],
     [
       "Erkek",
-      31,
+      30,
       "xml"
     ],
     [
@@ -2261,7 +2274,7 @@
     ],
     [
       "Erkek > Pijama Takımı",
-      24,
+      23,
       "xml"
     ],
     [
@@ -2412,19 +2425,10 @@
     "p-583",
     "p-575",
     "p-170|Lacivert",
-    "p-567"
+    "p-567",
+    "p-184"
   ],
   "story_skipped": {
-    "p-226": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Gömlek Pijama Takım",
-      "at": "2026-12-06T14:00:56+00:00"
-    },
-    "p-290": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Havlu Elbise",
-      "at": "2026-12-06T14:00:58+00:00"
-    },
     "p-240": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Gömlek Gecelik",
@@ -2472,7 +2476,7 @@
     "p-387"
   ],
   "last_reels_day": "2026-12-08",
-  "last_story_slot": "2026-12-09T14",
+  "last_story_slot": "2026-12-09T15",
   "last_post_day": "2026-12-09",
   "codes": [
     [
@@ -2494,10 +2498,6 @@
     [
       "30304R",
       "Erkek Antrasit %100 Pamuk Patlı Penye Pijama Takımı"
-    ],
-    [
-      "6800-31R",
-      "Erkek Antrasit Penye %100 Pamuk Patlı Pijama Takımı"
     ],
     [
       "2276R",
