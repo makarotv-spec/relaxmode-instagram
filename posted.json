@@ -2017,6 +2017,19 @@
       "at": "2026-12-09T19:01:07+00:00",
       "variant": "fiyatli",
       "media_id": "17909449368351902"
+    },
+    {
+      "type": "story",
+      "id": "4940",
+      "title": "Kadın Pembe Waffle Uzunkol Cepli Bisiklet Yaka Pijama Takımı - 8940-6R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4940-1796846472.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-pembe-waffle-uzunkol-cepli-bisik-94-a7c.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-pembe-waffle-uzunkol-cepli-bisiklet-yaka-pijama-takimi-8940-6r",
+      "caption": "",
+      "at": "2026-12-09T20:01:15+00:00",
+      "variant": "fiyatli",
+      "media_id": "18225245752348853"
     }
   ],
   "preview": [
@@ -2054,7 +2067,6 @@
         "/kadin-3lu-takim-27005r",
         "/kadin-bej-100-pamuk-ip-askili-sortlu-pijama-takim-1855-8r",
         "/kadin-bej-ip-askili-sortlu-pijama-takim-7624-9r",
-        "/kadin-bej-kapri-pijama-takimi-2054r",
         "/kadin-beyaz-baskili-100-pamuk-tisort-297rlx",
         "/kadin-beyaz-baskili-100-pamuk-tisort-297rlx-1",
         "/kadin-beyaz-baskili-100-pamuk-tisort-297rlx-2",
@@ -2159,7 +2171,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-09T13:01:00+00:00"
+      "at": "2026-12-09T20:00:53+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -2168,7 +2180,6 @@
         "/erkek-antrasit-100-pamuk-patli-penye-pijama-takimi-2275r",
         "/erkek-antrasit-100-pamuk-patli-penye-pijama-takimi-30304r",
         "/erkek-antrasit-penye-100-pamuk-patli-pijama-takimi-2276r",
-        "/erkek-antrasit-penye-100-pamuk-patli-pijama-takimi-6800-31r",
         "/erkek-antrasit-v-yaka-boydan-dugmeli-pijama-takimi-dm26109r",
         "/erkek-bordo-penye-100-pamuk-patli-pijama-takimi-2283r",
         "/erkek-fume-yuvarlak-yaka-pijama-takimi-9222r",
@@ -2233,7 +2244,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-09T13:01:00+00:00"
+      "at": "2026-12-09T20:00:53+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -2275,7 +2286,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-09T13:01:00+00:00"
+      "at": "2026-12-09T20:00:53+00:00"
     }
   },
   "categories": [
@@ -2286,7 +2297,7 @@
     ],
     [
       "%70'E VARAN İNDİRİMLİ ÜRÜNLER",
-      138,
+      137,
       "site"
     ],
     [
@@ -2482,7 +2493,8 @@
     "p-182|Lacivert",
     "p-605",
     "p-182|Bej",
-    "p-388|Kırmızı"
+    "p-388|Kırmızı",
+    "p-582"
   ],
   "story_skipped": {
     "p-240": {
@@ -2542,7 +2554,7 @@
     "p-387"
   ],
   "last_reels_day": "2026-12-08",
-  "last_story_slot": "2026-12-09T19",
+  "last_story_slot": "2026-12-09T20",
   "last_post_day": "2026-12-09",
   "codes": [
     [
