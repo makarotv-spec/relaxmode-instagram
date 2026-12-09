@@ -1991,6 +1991,19 @@
       "at": "2026-12-09T17:01:07+00:00",
       "variant": "fiyatli",
       "media_id": "17926879695456337"
+    },
+    {
+      "type": "story",
+      "id": "2595",
+      "title": "Kadın 3 İplik  Eşofman Altı - 40070",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2595-1796839264.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40070-44ca68.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40070",
+      "caption": "",
+      "at": "2026-12-09T18:01:08+00:00",
+      "variant": "fiyatli",
+      "media_id": "18021497054981593"
     }
   ],
   "preview": [
@@ -2454,7 +2467,8 @@
     "p-567",
     "p-184",
     "p-182|Lacivert",
-    "p-605"
+    "p-605",
+    "p-182|Bej"
   ],
   "story_skipped": {
     "p-240": {
@@ -2471,6 +2485,16 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Havlu Elbise",
       "at": "2026-12-09T11:01:07+00:00"
+    },
+    "p-239": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Gömlek Gecelik",
+      "at": "2026-12-09T18:00:55+00:00"
+    },
+    "p-200": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Keten Pantolon",
+      "at": "2026-12-09T18:00:58+00:00"
     }
   },
   "last_opener": "Gün boyu yanınızda olacak bir parça ✨",
@@ -2504,7 +2528,7 @@
     "p-387"
   ],
   "last_reels_day": "2026-12-08",
-  "last_story_slot": "2026-12-09T17",
+  "last_story_slot": "2026-12-09T18",
   "last_post_day": "2026-12-09",
   "codes": [
     [
