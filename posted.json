@@ -2056,6 +2056,19 @@
       "at": "2026-12-09T22:09:26+00:00",
       "variant": "fiyatli",
       "media_id": "18163832137569297"
+    },
+    {
+      "type": "story",
+      "id": "4226",
+      "title": "Kız/Erkek Çocuk %100 Pamuk Kapşonlu Eşofman Takımı - 05274",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4226-1796886071.jpg",
+      "category": "Eşofman Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkizerkek-cocuk-100-pamuk-kapsonlu-esof-c17-44.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
+      "caption": "",
+      "at": "2026-12-10T07:01:15+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "17936579112424892"
     }
   ],
   "preview": [
@@ -2197,7 +2210,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-09T20:00:53+00:00"
+      "at": "2026-12-10T07:00:53+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -2270,7 +2283,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-09T20:00:53+00:00"
+      "at": "2026-12-10T07:00:53+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -2312,7 +2325,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-09T20:00:53+00:00"
+      "at": "2026-12-10T07:00:53+00:00"
     }
   },
   "categories": [
@@ -2522,7 +2535,8 @@
     "p-388|Kırmızı",
     "p-582",
     "p-573",
-    "p-421"
+    "p-421",
+    "p-439"
   ],
   "story_skipped": {
     "p-240": {
@@ -2549,6 +2563,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Keten Pantolon",
       "at": "2026-12-09T18:00:58+00:00"
+    },
+    "p-226": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Gömlek Pijama Takım",
+      "at": "2026-12-10T07:01:08+00:00"
     }
   },
   "last_opener": "Gün boyu yanınızda olacak bir parça ✨",
@@ -2582,7 +2601,7 @@
     "p-387"
   ],
   "last_reels_day": "2026-12-08",
-  "last_story_slot": "2026-12-09T22",
+  "last_story_slot": "2026-12-10T07",
   "last_post_day": "2026-12-09",
   "codes": [
     [
