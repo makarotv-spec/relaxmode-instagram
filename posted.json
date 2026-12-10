@@ -2212,6 +2212,19 @@
       "style": "ritim",
       "at": "2026-12-10T16:02:00+00:00",
       "media_id": "18657818923049529"
+    },
+    {
+      "type": "story",
+      "id": "3844",
+      "title": "Kadın Ekose Gömlek Gecelik - 15227",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3844-1796922067.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-ekose-gomlek-gecelik-15227-ba05-c.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-ekose-gomlek-gecelik-15227",
+      "caption": "",
+      "at": "2026-12-10T17:01:12+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18022322645979046"
     }
   ],
   "preview": [
@@ -2688,7 +2701,8 @@
     "p-584",
     "p-182|Mavi",
     "p-598",
-    "p-169"
+    "p-169",
+    "p-387"
   ],
   "story_skipped": {
     "p-229": {
@@ -2771,7 +2785,7 @@
     "p-180"
   ],
   "last_reels_day": "2026-12-10",
-  "last_story_slot": "2026-12-10T16",
+  "last_story_slot": "2026-12-10T17",
   "last_post_day": "2026-12-10",
   "codes": [
     [
