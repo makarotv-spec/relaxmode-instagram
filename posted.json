@@ -2186,6 +2186,32 @@
       "at": "2026-12-10T15:01:09+00:00",
       "variant": "fiyatsiz",
       "media_id": "18187257472429753"
+    },
+    {
+      "type": "story",
+      "id": "2441",
+      "title": "Kadın Tek Eşofman Altı - 40058",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2441-1796918463.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-tek-esofman-alti-40058--2d0cf.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-tek-esofman-alti-40058-169",
+      "caption": "",
+      "at": "2026-12-10T16:01:09+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18462249199121510"
+    },
+    {
+      "type": "reels",
+      "id": "3750,2956,2549",
+      "title": "Kadın Siyah Patlı Dantelli Gecelik · Kadın Gömlek Gecelik · Kadın Termal Gömlek Gecelik",
+      "caption": "Rahatlık ve şıklık bir arada 🌿\n\n1️⃣ Kadın Siyah Patlı Dantelli Gecelik – 2.656,50 TL yerine 650 TL (Kod: 15235)\n2️⃣ Kadın Gömlek Gecelik – 2.656,50 TL yerine 750 TL (Kod: 15226)\n3️⃣ Kadın Termal Gömlek Gecelik – 2.900 TL yerine 750 TL (Kod: 15160)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nHangisini dolabınıza eklerdiniz? Yorumlara yazın 💬\n\n#relaxmode #reels #gecelik #kadıngecelik #kadınmodası",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1796918517.jpg",
+      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1796918517.mp4",
+      "category": "Kadın > Gecelik",
+      "link": "https://www.relaxmode.com.tr/kadin-siyah-patli-dantelli-gecelik-15235",
+      "style": "ritim",
+      "at": "2026-12-10T16:02:00+00:00",
+      "media_id": "18657818923049529"
     }
   ],
   "preview": [
@@ -2473,7 +2499,7 @@
     ],
     [
       "Erkek",
-      30,
+      32,
       "xml"
     ],
     [
@@ -2493,7 +2519,7 @@
     ],
     [
       "Erkek > Pijama Takımı",
-      23,
+      25,
       "xml"
     ],
     [
@@ -2508,7 +2534,7 @@
     ],
     [
       "Kadın",
-      128,
+      130,
       "xml"
     ],
     [
@@ -2528,7 +2554,7 @@
     ],
     [
       "Kadın > Eşofman Takımı",
-      2,
+      3,
       "xml"
     ],
     [
@@ -2548,7 +2574,7 @@
     ],
     [
       "Kadın > Pijama Takım",
-      36,
+      37,
       "xml"
     ],
     [
@@ -2661,7 +2687,8 @@
     "p-577",
     "p-584",
     "p-182|Mavi",
-    "p-598"
+    "p-598",
+    "p-169"
   ],
   "story_skipped": {
     "p-229": {
@@ -2703,14 +2730,19 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Havlu Elbise",
       "at": "2026-12-10T15:00:59+00:00"
+    },
+    "p-236": {
+      "reason": "uygun gorsel yok",
+      "title": "Erkek Gömlek Pijama",
+      "at": "2026-12-10T16:00:59+00:00"
     }
   },
   "last_opener": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
-  "last_reels_style": "sinematik",
-  "last_reels_title": "RAHATLIK ZAMANI",
-  "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
-  "last_reels_opener": "Yeni favorinizi seçin 💫",
-  "last_reels_question": "Hangisi favoriniz? Numarasını yorumlara yazın 👇",
+  "last_reels_style": "ritim",
+  "last_reels_title": "SEZONUN SEÇKİSİ",
+  "last_reels_words": "YUMUŞAK.|ZAMANSIZ.|RAHAT.",
+  "last_reels_opener": "Rahatlık ve şıklık bir arada 🌿",
+  "last_reels_question": "Hangisini dolabınıza eklerdiniz? Yorumlara yazın 💬",
   "reels_skipped": {
     "p-240": {
       "reason": "net gorsel yok",
@@ -2733,10 +2765,13 @@
     "p-611",
     "p-507",
     "p-595",
-    "p-387"
+    "p-387",
+    "p-369",
+    "p-229",
+    "p-180"
   ],
-  "last_reels_day": "2026-12-08",
-  "last_story_slot": "2026-12-10T15",
+  "last_reels_day": "2026-12-10",
+  "last_story_slot": "2026-12-10T16",
   "last_post_day": "2026-12-10",
   "codes": [
     [
@@ -2776,12 +2811,20 @@
       "Erkek Füme Yuvarlak Yaka Pijama Takımı"
     ],
     [
+      "30313R",
+      "Erkek Gri İnterlok %100 Pamuk Patlı Pijama Takımı"
+    ],
+    [
       "10798",
       "Erkek Gömlek Pijama"
     ],
     [
       "KG26611R",
       "Erkek Haki Midi Yaka Ara Biyeli Pijama Takımı"
+    ],
+    [
+      "30314R",
+      "Erkek Kahve İnterlok %100 Pamuk Patlı Pijama Takımı"
     ],
     [
       "65146R",
@@ -2834,6 +2877,10 @@
     [
       "40140",
       "Kadın 2 İplik Eşofman Alt"
+    ],
+    [
+      "26051R",
+      "Kadın 2 İplik Spor Eşofman Takım"
     ],
     [
       "40069",
@@ -3010,6 +3057,10 @@
     [
       "5102RLX",
       "Kadın Gri Havuç Paça Keten Pantolon"
+    ],
+    [
+      "30223R",
+      "Kadın Gri Yumoş Viskon Pijama Takım"
     ],
     [
       "1900R",
