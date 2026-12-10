@@ -2264,6 +2264,19 @@
       "at": "2026-12-10T20:01:09+00:00",
       "variant": "fiyatsiz",
       "media_id": "18085701686757947"
+    },
+    {
+      "type": "story",
+      "id": "4108",
+      "title": "Kadın Gri/Bej Ceket- 1900R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4108-1796937082.jpg",
+      "category": "Kadın > Ceket",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-gribej-ceket-1900r--8b7b-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-gribej-ceket-1900r",
+      "caption": "",
+      "at": "2026-12-10T21:11:25+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18216382282365658"
     }
   ],
   "preview": [
@@ -2747,7 +2760,8 @@
     "p-387",
     "p-396|Antrasit",
     "p-185|Lacivert",
-    "p-566"
+    "p-566",
+    "p-420"
   ],
   "story_skipped": {
     "p-229": {
@@ -2835,7 +2849,7 @@
     "p-180"
   ],
   "last_reels_day": "2026-12-10",
-  "last_story_slot": "2026-12-10T20",
+  "last_story_slot": "2026-12-10T21",
   "last_post_day": "2026-12-10",
   "codes": [
     [
@@ -3410,10 +3424,5 @@
       "M2831R",
       "İnce Askılı Mayo Bej"
     ]
-  ],
-  "last_error": {
-    "at": "2026-12-10T21:01:05+00:00",
-    "mode": "story",
-    "message": "STORY hatasi: Instagram API hatasi (400): Media ID is not available"
-  }
+  ]
 }
