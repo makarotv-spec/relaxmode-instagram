@@ -2251,6 +2251,19 @@
       "at": "2026-12-10T19:01:21+00:00",
       "variant": "fiyatsiz",
       "media_id": "17920161669500793"
+    },
+    {
+      "type": "story",
+      "id": "4864",
+      "title": "Erkek Antrasit V Yaka Boydan Düğmeli Pijama Takımı - DM26109R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4864-1796932865.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-antrasit-v-yaka-boydan-dugmeli-p-715fec.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-antrasit-v-yaka-boydan-dugmeli-pijama-takimi-dm26109r",
+      "caption": "",
+      "at": "2026-12-10T20:01:09+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18085701686757947"
     }
   ],
   "preview": [
@@ -2733,7 +2746,8 @@
     "p-169",
     "p-387",
     "p-396|Antrasit",
-    "p-185|Lacivert"
+    "p-185|Lacivert",
+    "p-566"
   ],
   "story_skipped": {
     "p-229": {
@@ -2821,7 +2835,7 @@
     "p-180"
   ],
   "last_reels_day": "2026-12-10",
-  "last_story_slot": "2026-12-10T19",
+  "last_story_slot": "2026-12-10T20",
   "last_post_day": "2026-12-10",
   "codes": [
     [
