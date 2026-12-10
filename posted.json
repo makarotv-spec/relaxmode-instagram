@@ -9,7 +9,8 @@
     "p-570",
     "p-614",
     "p-440",
-    "p-208"
+    "p-208",
+    "p-170|Lacivert"
   ],
   "skipped": {
     "p-214": {
@@ -2108,6 +2109,31 @@
       "at": "2026-12-10T10:01:02+00:00",
       "variant": "fiyatsiz",
       "media_id": "18132003574862786"
+    },
+    {
+      "type": "story",
+      "id": "2549",
+      "title": "Kadın Termal Gömlek Gecelik - 15160",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2549-1796900463.jpg",
+      "category": "Kadın > Gecelik",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-penye-gomlek-gecelik-15160-9f08e-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-penye-gomlek-gecelik-15160-180",
+      "caption": "",
+      "at": "2026-12-10T11:01:06+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18180477451486143"
+    },
+    {
+      "type": "post",
+      "id": "2447",
+      "title": "Kadın Kadife Elbise - 45209",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kadife-elbise-45209-901899.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Kadın > Elbise",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kadife-elbise-45209-901899.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/kadin-kadife-elbise-45209-170",
+      "caption": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥\n\n✨ Kadın Kadife Elbise · Lacivert\n🔥 %77 indirim: 3.245 TL yerine 750 TL\n🧵 Ürün Kumaş Özelliği: %100 VİSKON\n🏷️ Ürün kodu: 45209\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #elbise #kadınelbise #kadınmodası",
+      "at": "2026-12-10T11:01:20+00:00",
+      "media_id": "18219268360362385"
     }
   ],
   "preview": [
@@ -2578,7 +2604,8 @@
     "p-439",
     "p-245|Ekru",
     "p-390|Haki",
-    "p-572"
+    "p-572",
+    "p-180"
   ],
   "story_skipped": {
     "p-229": {
@@ -2612,7 +2639,7 @@
       "at": "2026-12-10T08:00:53+00:00"
     }
   },
-  "last_opener": "Gün boyu yanınızda olacak bir parça ✨",
+  "last_opener": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
   "last_reels_style": "sinematik",
   "last_reels_title": "RAHATLIK ZAMANI",
   "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
@@ -2643,8 +2670,8 @@
     "p-387"
   ],
   "last_reels_day": "2026-12-08",
-  "last_story_slot": "2026-12-10T10",
-  "last_post_day": "2026-12-09",
+  "last_story_slot": "2026-12-10T11",
+  "last_post_day": "2026-12-10",
   "codes": [
     [
       "27011R",
