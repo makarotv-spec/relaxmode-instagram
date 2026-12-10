@@ -2225,6 +2225,19 @@
       "at": "2026-12-10T17:01:12+00:00",
       "variant": "fiyatsiz",
       "media_id": "18022322645979046"
+    },
+    {
+      "type": "story",
+      "id": "3945",
+      "title": "Erkek Pantolon - 2799R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3945-1796925659.jpg",
+      "category": "Erkek > Pantolon",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-pantolon-2799r-ba-7a9.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-pantolon-2799r",
+      "caption": "",
+      "at": "2026-12-10T18:01:02+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "17903062983584285"
     }
   ],
   "preview": [
@@ -2702,7 +2715,8 @@
     "p-182|Mavi",
     "p-598",
     "p-169",
-    "p-387"
+    "p-387",
+    "p-396|Antrasit"
   ],
   "story_skipped": {
     "p-229": {
@@ -2749,6 +2763,11 @@
       "reason": "uygun gorsel yok",
       "title": "Erkek Gömlek Pijama",
       "at": "2026-12-10T16:00:59+00:00"
+    },
+    "p-223": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Patlı Pijama Takım",
+      "at": "2026-12-10T18:00:55+00:00"
     }
   },
   "last_opener": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
@@ -2785,7 +2804,7 @@
     "p-180"
   ],
   "last_reels_day": "2026-12-10",
-  "last_story_slot": "2026-12-10T17",
+  "last_story_slot": "2026-12-10T18",
   "last_post_day": "2026-12-10",
   "codes": [
     [
