@@ -2147,6 +2147,19 @@
       "at": "2026-12-10T12:01:16+00:00",
       "variant": "fiyatsiz",
       "media_id": "18116553871891479"
+    },
+    {
+      "type": "story",
+      "id": "4950",
+      "title": "Kadın Mor Fransız Kadife Baskılı 3'Lü Pijama Takımı - 5547-4R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4950-1796907672.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-mor-fransiz-kadife-baskili-3lu-p-9-463b.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-mor-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
+      "caption": "",
+      "at": "2026-12-10T13:01:15+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18088872275706219"
     }
   ],
   "preview": [
@@ -2288,7 +2301,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-10T07:00:53+00:00"
+      "at": "2026-12-10T13:00:56+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -2361,7 +2374,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-10T07:00:53+00:00"
+      "at": "2026-12-10T13:00:56+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -2403,7 +2416,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-10T07:00:53+00:00"
+      "at": "2026-12-10T13:00:56+00:00"
     }
   },
   "categories": [
@@ -2619,7 +2632,8 @@
     "p-390|Haki",
     "p-572",
     "p-180",
-    "p-577"
+    "p-577",
+    "p-584"
   ],
   "story_skipped": {
     "p-229": {
@@ -2689,7 +2703,7 @@
     "p-387"
   ],
   "last_reels_day": "2026-12-08",
-  "last_story_slot": "2026-12-10T12",
+  "last_story_slot": "2026-12-10T13",
   "last_post_day": "2026-12-10",
   "codes": [
     [
