@@ -3410,5 +3410,10 @@
       "M2831R",
       "İnce Askılı Mayo Bej"
     ]
-  ]
+  ],
+  "last_error": {
+    "at": "2026-12-10T21:01:05+00:00",
+    "mode": "story",
+    "message": "STORY hatasi: Instagram API hatasi (400): Media ID is not available"
+  }
 }
