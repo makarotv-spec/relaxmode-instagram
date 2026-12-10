@@ -2238,6 +2238,19 @@
       "at": "2026-12-10T18:01:02+00:00",
       "variant": "fiyatsiz",
       "media_id": "17903062983584285"
+    },
+    {
+      "type": "story",
+      "id": "2626",
+      "title": "Kadın 3 İplik  Eşofman Altı - 40074",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2626-1796929278.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40074-8-51f1.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40074-185",
+      "caption": "",
+      "at": "2026-12-10T19:01:21+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "17920161669500793"
     }
   ],
   "preview": [
@@ -2379,7 +2392,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-10T13:00:56+00:00"
+      "at": "2026-12-10T19:00:56+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -2392,8 +2405,10 @@
         "/erkek-bordo-penye-100-pamuk-patli-pijama-takimi-2283r",
         "/erkek-fume-yuvarlak-yaka-pijama-takimi-9222r",
         "/erkek-gri-100-pamuk-patli-penye-pijama-takimi-30304r",
+        "/erkek-gri-interlok-100-pamuk-patli-pijama-takimi-30313r",
         "/erkek-haki-midi-yaka-ara-biyeli-pijama-takimi-kg26611r",
         "/erkek-ici-polarli-yagmurluk-r871r",
+        "/erkek-kahve-interlok-100-pamuk-patli-pijama-takimi-30314r",
         "/erkek-kahve100-pamuk-patli-penye-pijama-takimi-65146r1",
         "/erkek-kirmizi-100-pamuk-patli-pijama-takimi-6510-4er",
         "/erkek-lacivert-100-pamuk-patli-penye-pijama-takimi-2275r",
@@ -2409,6 +2424,7 @@
         "/erkek-yesil-100-pamuk-patli-pijama-takimi-6510-3er",
         "/erkek-yesil-penye-100-pamuk-patli-pijama-takimi-2283r",
         "/kadin-2-iplik-esofman-alt-40140-214",
+        "/kadin-2-iplik-spor-esofman-takim-26051r",
         "/kadin-3-iplik-esofman-alt-40161-294",
         "/kadin-3-iplik-esofman-alti-40069",
         "/kadin-3-iplik-esofman-alti-40070",
@@ -2426,6 +2442,7 @@
         "/kadin-ekru-ince-patli-pijama-takimi-8816-11r",
         "/kadin-ekru-termal-bisiklet-yaka-pijama-takimi-7900-15r",
         "/kadin-gomlek-gecelik-15224-239",
+        "/kadin-gri-yumos-viskon-pijama-takim-30223r",
         "/kadin-gribej-ceket-1900r",
         "/kadin-ici-polarli-yagmurluk-r1019r",
         "/kadin-kadife-elbise-45209-170",
@@ -2437,7 +2454,6 @@
         "/kadin-lacivert-waffle-gogus-cepli-uzunkol-pijama-takimi-8980-2r",
         "/kadin-lila-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
         "/kadin-mor-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
-        "/kadin-pembe-termal-bisiklet-yaka-pijama-takimi-7900-14r",
         "/kadin-pembe-waffle-uzunkol-cepli-bisiklet-yaka-pijama-takimi-8940-6r",
         "/kadin-penye-gomlek-gecelik-15160-180",
         "/kadin-retro-suet-kahverengi-oversize-ceket-d99786r",
@@ -2452,7 +2468,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-10T13:00:56+00:00"
+      "at": "2026-12-10T19:00:56+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -2494,13 +2510,13 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-10T13:00:56+00:00"
+      "at": "2026-12-10T19:00:56+00:00"
     }
   },
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      83,
+      86,
       "site"
     ],
     [
@@ -2560,7 +2576,7 @@
     ],
     [
       "Kadın",
-      130,
+      129,
       "xml"
     ],
     [
@@ -2600,7 +2616,7 @@
     ],
     [
       "Kadın > Pijama Takım",
-      37,
+      36,
       "xml"
     ],
     [
@@ -2716,7 +2732,8 @@
     "p-598",
     "p-169",
     "p-387",
-    "p-396|Antrasit"
+    "p-396|Antrasit",
+    "p-185|Lacivert"
   ],
   "story_skipped": {
     "p-229": {
@@ -2804,7 +2821,7 @@
     "p-180"
   ],
   "last_reels_day": "2026-12-10",
-  "last_story_slot": "2026-12-10T18",
+  "last_story_slot": "2026-12-10T19",
   "last_post_day": "2026-12-10",
   "codes": [
     [
@@ -3242,10 +3259,6 @@
     [
       "708371R",
       "Kadın Pembe Kaşkorse Önü Fiyonk Şortlu Takım"
-    ],
-    [
-      "7900-14R",
-      "Kadın Pembe Termal Bisiklet Yaka Pijama Takımı"
     ],
     [
       "8940-6R",
