@@ -2412,6 +2412,19 @@
       "at": "2026-12-11T15:01:04+00:00",
       "variant": "fiyatli",
       "media_id": "18657769006030688"
+    },
+    {
+      "type": "story",
+      "id": "2703",
+      "title": "Kadın Havlu Elbise - 45609",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2703-1797004873.jpg",
+      "category": "Kadın > Elbise",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-havlu-elbise-45609-3-669d.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-havlu-elbise-45609-193",
+      "caption": "",
+      "at": "2026-12-11T16:01:18+00:00",
+      "variant": "fiyatli",
+      "media_id": "18092542649294029"
     }
   ],
   "preview": [
@@ -2905,7 +2918,8 @@
     "p-601",
     "p-181|Siyah",
     "p-610",
-    "p-204|Lacivert"
+    "p-204|Lacivert",
+    "p-193"
   ],
   "story_skipped": {
     "p-229": {
@@ -2972,6 +2986,16 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın V Yaka Pijama Takımı",
       "at": "2026-12-11T13:01:09+00:00"
+    },
+    "p-232": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın V Yaka Pijama Takım",
+      "at": "2026-12-11T16:01:04+00:00"
+    },
+    "p-222": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Dantelli Viskon Pijama Takım",
+      "at": "2026-12-11T16:01:06+00:00"
     }
   },
   "last_opener": "Evde de şık olmak mümkün 🏡",
@@ -3008,7 +3032,7 @@
     "p-180"
   ],
   "last_reels_day": "2026-12-10",
-  "last_story_slot": "2026-12-11T15",
+  "last_story_slot": "2026-12-11T16",
   "last_post_day": "2026-12-11",
   "codes": [
     [
