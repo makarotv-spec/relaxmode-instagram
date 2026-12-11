@@ -2290,6 +2290,19 @@
       "at": "2026-12-11T07:00:45+00:00",
       "variant": "fiyatli",
       "media_id": "17929198755449011"
+    },
+    {
+      "type": "story",
+      "id": "3954",
+      "title": "Kadın Siyah/Leopar Pijama Takım - 28039R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3954-1796976061.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-siyahleopar-pijama-takim-28039r-d276d6.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-siyahleopar-pijama-takim-28039r",
+      "caption": "",
+      "at": "2026-12-11T08:01:05+00:00",
+      "variant": "fiyatli",
+      "media_id": "18052141400823693"
     }
   ],
   "preview": [
@@ -2775,7 +2788,8 @@
     "p-185|Lacivert",
     "p-566",
     "p-420",
-    "p-615"
+    "p-615",
+    "p-397"
   ],
   "story_skipped": {
     "p-229": {
@@ -2827,6 +2841,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Patlı Pijama Takım",
       "at": "2026-12-10T18:00:55+00:00"
+    },
+    "p-294": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın 3 İplik Eşofman Alt",
+      "at": "2026-12-11T08:00:57+00:00"
     }
   },
   "last_opener": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
@@ -2863,7 +2882,7 @@
     "p-180"
   ],
   "last_reels_day": "2026-12-10",
-  "last_story_slot": "2026-12-11T07",
+  "last_story_slot": "2026-12-11T08",
   "last_post_day": "2026-12-10",
   "codes": [
     [
