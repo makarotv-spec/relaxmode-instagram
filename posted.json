@@ -2477,6 +2477,19 @@
       "at": "2026-12-11T20:01:00+00:00",
       "variant": "fiyatli",
       "media_id": "18077309924784196"
+    },
+    {
+      "type": "story",
+      "id": "2605",
+      "title": "Erkek 3 İplik  Eşofman Altı - 40071",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2605-1797022868.jpg",
+      "category": "Erkek > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-3-iplik-esofman-alti-40071-25a4d1.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-3-iplik-esofman-alti-40071-183",
+      "caption": "",
+      "at": "2026-12-11T21:01:10+00:00",
+      "variant": "fiyatli",
+      "media_id": "18657460981031444"
     }
   ],
   "preview": [
@@ -2975,7 +2988,8 @@
     "p-243",
     "p-616",
     "p-591",
-    "p-391"
+    "p-391",
+    "p-183"
   ],
   "story_skipped": {
     "p-229": {
@@ -3057,6 +3071,11 @@
       "reason": "uygun gorsel yok",
       "title": "Erkek Patlı Pijama Takım",
       "at": "2026-12-11T19:01:14+00:00"
+    },
+    "p-214": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın 2 İplik Eşofman Alt",
+      "at": "2026-12-11T21:01:00+00:00"
     }
   },
   "last_opener": "Evde de şık olmak mümkün 🏡",
@@ -3093,7 +3112,7 @@
     "p-180"
   ],
   "last_reels_day": "2026-12-10",
-  "last_story_slot": "2026-12-11T20",
+  "last_story_slot": "2026-12-11T21",
   "last_post_day": "2026-12-11",
   "codes": [
     [
