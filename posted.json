@@ -2316,6 +2316,19 @@
       "at": "2026-12-11T09:01:07+00:00",
       "variant": "fiyatli",
       "media_id": "18651313627048535"
+    },
+    {
+      "type": "story",
+      "id": "5088",
+      "title": "Kadın Gri Yumoş Viskon Pijama Takım - 30223R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5088-1796983257.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-gri-yumos-viskon-pijama-takim-30-46e6-a.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-gri-yumos-viskon-pijama-takim-30223r",
+      "caption": "",
+      "at": "2026-12-11T10:01:00+00:00",
+      "variant": "fiyatli",
+      "media_id": "18114380840525214"
     }
   ],
   "preview": [
@@ -2803,7 +2816,8 @@
     "p-420",
     "p-615",
     "p-397",
-    "p-369"
+    "p-369",
+    "p-617"
   ],
   "story_skipped": {
     "p-229": {
@@ -2901,7 +2915,7 @@
     "p-180"
   ],
   "last_reels_day": "2026-12-10",
-  "last_story_slot": "2026-12-11T09",
+  "last_story_slot": "2026-12-11T10",
   "last_post_day": "2026-12-10",
   "codes": [
     [
