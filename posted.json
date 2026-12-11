@@ -2425,6 +2425,19 @@
       "at": "2026-12-11T16:01:18+00:00",
       "variant": "fiyatli",
       "media_id": "18092542649294029"
+    },
+    {
+      "type": "story",
+      "id": "3040",
+      "title": "Kadın Çımalı Eşofman Alt - 40148",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3040-1797008461.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-cimali-esofman-alt-40148-19-ffc.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-cimali-esofman-alt-40148-243",
+      "caption": "",
+      "at": "2026-12-11T17:01:04+00:00",
+      "variant": "fiyatli",
+      "media_id": "18655296850053897"
     }
   ],
   "preview": [
@@ -2919,7 +2932,8 @@
     "p-181|Siyah",
     "p-610",
     "p-204|Lacivert",
-    "p-193"
+    "p-193",
+    "p-243"
   ],
   "story_skipped": {
     "p-229": {
@@ -3032,7 +3046,7 @@
     "p-180"
   ],
   "last_reels_day": "2026-12-10",
-  "last_story_slot": "2026-12-11T16",
+  "last_story_slot": "2026-12-11T17",
   "last_post_day": "2026-12-11",
   "codes": [
     [
