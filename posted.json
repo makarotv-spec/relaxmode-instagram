@@ -2303,6 +2303,19 @@
       "at": "2026-12-11T08:01:05+00:00",
       "variant": "fiyatli",
       "media_id": "18052141400823693"
+    },
+    {
+      "type": "story",
+      "id": "3750",
+      "title": "Kadın Siyah Patlı Dantelli Gecelik - 15235",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3750-1796979664.jpg",
+      "category": "Kadın > Gecelik",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-siyah-patli-dantelli-gecelik-152-d14a-a.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-siyah-patli-dantelli-gecelik-15235",
+      "caption": "",
+      "at": "2026-12-11T09:01:07+00:00",
+      "variant": "fiyatli",
+      "media_id": "18651313627048535"
     }
   ],
   "preview": [
@@ -2789,7 +2802,8 @@
     "p-566",
     "p-420",
     "p-615",
-    "p-397"
+    "p-397",
+    "p-369"
   ],
   "story_skipped": {
     "p-229": {
@@ -2846,6 +2860,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın 3 İplik Eşofman Alt",
       "at": "2026-12-11T08:00:57+00:00"
+    },
+    "p-574": {
+      "reason": "uygun gorsel yok",
+      "title": "Erkek Siyah Dokuma Pazen Apaj Yaka Pijama Takımı",
+      "at": "2026-12-11T09:00:54+00:00"
     }
   },
   "last_opener": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
@@ -2882,7 +2901,7 @@
     "p-180"
   ],
   "last_reels_day": "2026-12-10",
-  "last_story_slot": "2026-12-11T08",
+  "last_story_slot": "2026-12-11T09",
   "last_post_day": "2026-12-10",
   "codes": [
     [
