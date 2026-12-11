@@ -2451,6 +2451,19 @@
       "at": "2026-12-11T18:00:58+00:00",
       "variant": "fiyatli",
       "media_id": "17988709481898780"
+    },
+    {
+      "type": "story",
+      "id": "4979",
+      "title": "Erkek Lacivert %100 Pamuk Patlı Penye Pijama Takımı - 2276R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4979-1797015678.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-lacivert-100-pamuk-patli-penye-p-fe2866.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-lacivert-100-pamuk-patli-penye-pijama-takimi-2276r",
+      "caption": "",
+      "at": "2026-12-11T19:01:22+00:00",
+      "variant": "fiyatli",
+      "media_id": "18109603877639143"
     }
   ],
   "preview": [
@@ -2592,7 +2605,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-11T13:00:53+00:00"
+      "at": "2026-12-11T19:00:54+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -2668,7 +2681,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-11T13:00:53+00:00"
+      "at": "2026-12-11T19:00:54+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -2710,7 +2723,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-11T13:00:53+00:00"
+      "at": "2026-12-11T19:00:54+00:00"
     }
   },
   "categories": [
@@ -2947,7 +2960,8 @@
     "p-204|Lacivert",
     "p-193",
     "p-243",
-    "p-616"
+    "p-616",
+    "p-591"
   ],
   "story_skipped": {
     "p-229": {
@@ -3024,6 +3038,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Dantelli Viskon Pijama Takım",
       "at": "2026-12-11T16:01:06+00:00"
+    },
+    "p-238": {
+      "reason": "uygun gorsel yok",
+      "title": "Erkek Patlı Pijama Takım",
+      "at": "2026-12-11T19:01:14+00:00"
     }
   },
   "last_opener": "Evde de şık olmak mümkün 🏡",
@@ -3060,7 +3079,7 @@
     "p-180"
   ],
   "last_reels_day": "2026-12-10",
-  "last_story_slot": "2026-12-11T18",
+  "last_story_slot": "2026-12-11T19",
   "last_post_day": "2026-12-11",
   "codes": [
     [
