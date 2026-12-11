@@ -2277,6 +2277,19 @@
       "at": "2026-12-10T21:11:25+00:00",
       "variant": "fiyatsiz",
       "media_id": "18216382282365658"
+    },
+    {
+      "type": "story",
+      "id": "5080",
+      "title": "Erkek Kahve İnterlok %100 Pamuk Patlı Pijama Takımı - 30314R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5080-1796972442.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-kahve-interlok-100-pamuk-patli-p-c721ea.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-kahve-interlok-100-pamuk-patli-pijama-takimi-30314r",
+      "caption": "",
+      "at": "2026-12-11T07:00:45+00:00",
+      "variant": "fiyatli",
+      "media_id": "17929198755449011"
     }
   ],
   "preview": [
@@ -2418,7 +2431,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-10T19:00:56+00:00"
+      "at": "2026-12-11T07:00:22+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -2494,7 +2507,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-10T19:00:56+00:00"
+      "at": "2026-12-11T07:00:22+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -2536,7 +2549,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-10T19:00:56+00:00"
+      "at": "2026-12-11T07:00:22+00:00"
     }
   },
   "categories": [
@@ -2761,7 +2774,8 @@
     "p-396|Antrasit",
     "p-185|Lacivert",
     "p-566",
-    "p-420"
+    "p-420",
+    "p-615"
   ],
   "story_skipped": {
     "p-229": {
@@ -2849,7 +2863,7 @@
     "p-180"
   ],
   "last_reels_day": "2026-12-10",
-  "last_story_slot": "2026-12-10T21",
+  "last_story_slot": "2026-12-11T07",
   "last_post_day": "2026-12-10",
   "codes": [
     [
