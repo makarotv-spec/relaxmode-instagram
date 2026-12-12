@@ -2659,6 +2659,19 @@
       "style": "kolaj",
       "at": "2026-12-12T16:16:17+00:00",
       "media_id": "18132616415302460"
+    },
+    {
+      "type": "story",
+      "id": "3996",
+      "title": "Kadın Klasik Eşofman Alt - 40172",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3996-1797095476.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-klasik-esofman-alt-40172-680883.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-klasik-esofman-alt-40172",
+      "caption": "",
+      "at": "2026-12-12T17:11:18+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18028472438719765"
     }
   ],
   "preview": [
@@ -3084,7 +3097,8 @@
     "p-183",
     "p-390|Siyah",
     "p-421",
-    "p-571"
+    "p-571",
+    "p-403|Grimelanj"
   ],
   "story_skipped": {
     "p-239": {
@@ -3201,7 +3215,7 @@
     "p-601"
   ],
   "last_reels_day": "2026-12-12",
-  "last_story_slot": "2026-12-12T16",
+  "last_story_slot": "2026-12-12T17",
   "last_post_day": "2026-12-12",
   "codes": [
     [
@@ -3776,10 +3790,5 @@
       "M2831R",
       "İnce Askılı Mayo Bej"
     ]
-  ],
-  "last_error": {
-    "at": "2026-12-12T17:01:07+00:00",
-    "mode": "story",
-    "message": "STORY hatasi: Instagram API hatasi (400): The requested resource does not exist"
-  }
+  ]
 }
