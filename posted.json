@@ -2542,6 +2542,19 @@
       "at": "2026-12-12T09:00:57+00:00",
       "variant": "fiyatsiz",
       "media_id": "17974723025962001"
+    },
+    {
+      "type": "story",
+      "id": "4108",
+      "title": "Kadın Gri/Bej Ceket- 1900R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4108-1797069664.jpg",
+      "category": "Kadın > Ceket",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-gribej-ceket-1900r--8b7b-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-gribej-ceket-1900r",
+      "caption": "",
+      "at": "2026-12-12T10:01:07+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18364775545168341"
     }
   ],
   "preview": [
@@ -2960,14 +2973,10 @@
     "p-554",
     "p-602",
     "p-600",
-    "p-615"
+    "p-615",
+    "p-420"
   ],
   "story_skipped": {
-    "p-229": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Gömlek Gecelik",
-      "at": "2026-12-09T10:00:55+00:00"
-    },
     "p-192": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Havlu Elbise",
@@ -3083,7 +3092,7 @@
     "p-180"
   ],
   "last_reels_day": "2026-12-10",
-  "last_story_slot": "2026-12-12T09",
+  "last_story_slot": "2026-12-12T10",
   "last_post_day": "2026-12-11",
   "codes": [
     [
