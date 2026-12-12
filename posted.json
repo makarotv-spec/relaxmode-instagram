@@ -3790,5 +3790,10 @@
       "M2831R",
       "İnce Askılı Mayo Bej"
     ]
-  ]
+  ],
+  "last_error": {
+    "at": "2026-12-12T18:00:59+00:00",
+    "mode": "story",
+    "message": "STORY hatasi: Instagram API hatasi (400): The requested resource does not exist"
+  }
 }
