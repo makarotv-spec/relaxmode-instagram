@@ -2685,6 +2685,19 @@
       "at": "2026-12-12T18:15:44+00:00",
       "variant": "fiyatsiz",
       "media_id": "18004457339817523"
+    },
+    {
+      "type": "story",
+      "id": "2549",
+      "title": "Kadın Termal Gömlek Gecelik - 15160",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2549-1797102054.jpg",
+      "category": "Kadın > Gecelik",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-penye-gomlek-gecelik-15160-9f08e-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-penye-gomlek-gecelik-15160-180",
+      "caption": "",
+      "at": "2026-12-12T19:00:57+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18113050589576259"
     }
   ],
   "preview": [
@@ -3112,7 +3125,8 @@
     "p-421",
     "p-571",
     "p-403|Grimelanj",
-    "p-396|Lacivert"
+    "p-396|Lacivert",
+    "p-180"
   ],
   "story_skipped": {
     "p-226": {
@@ -3179,6 +3193,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın 2 İplik Eşofman Alt",
       "at": "2026-12-11T21:01:00+00:00"
+    },
+    "p-200": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Keten Pantolon",
+      "at": "2026-12-12T19:00:51+00:00"
     }
   },
   "last_opener": "Bu fiyata kaçmaz 🔥",
@@ -3219,7 +3238,7 @@
     "p-601"
   ],
   "last_reels_day": "2026-12-12",
-  "last_story_slot": "2026-12-12T18",
+  "last_story_slot": "2026-12-12T19",
   "last_post_day": "2026-12-12",
   "codes": [
     [
