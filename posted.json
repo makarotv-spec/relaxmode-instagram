@@ -2633,6 +2633,19 @@
       "at": "2026-12-12T15:01:07+00:00",
       "variant": "fiyatsiz",
       "media_id": "18119214338120432"
+    },
+    {
+      "type": "story",
+      "id": "4892",
+      "title": "Erkek Lacivert V Yaka Pijama Takımı - KG26603R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4892-1797091234.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-lacivert-v-yaka-pijama-takimi-kg-51-8a1.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-lacivert-v-yaka-pijama-takimi-kg26603r",
+      "caption": "",
+      "at": "2026-12-12T16:00:37+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18129430106292935"
     }
   ],
   "preview": [
@@ -3057,7 +3070,8 @@
     "p-591",
     "p-183",
     "p-390|Siyah",
-    "p-421"
+    "p-421",
+    "p-571"
   ],
   "story_skipped": {
     "p-239": {
@@ -3170,7 +3184,7 @@
     "p-180"
   ],
   "last_reels_day": "2026-12-10",
-  "last_story_slot": "2026-12-12T15",
+  "last_story_slot": "2026-12-12T16",
   "last_post_day": "2026-12-12",
   "codes": [
     [
