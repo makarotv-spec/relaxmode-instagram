@@ -2711,6 +2711,19 @@
       "at": "2026-12-12T20:01:07+00:00",
       "variant": "fiyatsiz",
       "media_id": "17983518378139385"
+    },
+    {
+      "type": "story",
+      "id": "4234",
+      "title": "Kız/Erkek Çocuk %100 Pamuk Kapşonlu Eşofman Takımı - 05274",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4234-1797109269.jpg",
+      "category": "Eşofman Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkizerkek-cocuk-100-pamuk-kapsonlu-esof-d90ac-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741",
+      "caption": "",
+      "at": "2026-12-12T21:01:11+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "17884762191547460"
     }
   ],
   "preview": [
@@ -2852,7 +2865,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-12T14:01:00+00:00"
+      "at": "2026-12-12T21:00:48+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -2928,7 +2941,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-12T14:01:00+00:00"
+      "at": "2026-12-12T21:00:48+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -2970,7 +2983,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-12T14:01:00+00:00"
+      "at": "2026-12-12T21:00:48+00:00"
     }
   },
   "categories": [
@@ -3140,7 +3153,8 @@
     "p-403|Grimelanj",
     "p-396|Lacivert",
     "p-180",
-    "p-244"
+    "p-244",
+    "p-440"
   ],
   "story_skipped": {
     "p-226": {
@@ -3252,7 +3266,7 @@
     "p-601"
   ],
   "last_reels_day": "2026-12-12",
-  "last_story_slot": "2026-12-12T20",
+  "last_story_slot": "2026-12-12T21",
   "last_post_day": "2026-12-12",
   "codes": [
     [
