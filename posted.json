@@ -11,7 +11,8 @@
     "p-440",
     "p-208",
     "p-170|Lacivert",
-    "p-583"
+    "p-583",
+    "p-182|Gri Melanj"
   ],
   "skipped": {
     "p-214": {
@@ -2555,6 +2556,31 @@
       "at": "2026-12-12T10:01:07+00:00",
       "variant": "fiyatsiz",
       "media_id": "18364775545168341"
+    },
+    {
+      "type": "story",
+      "id": "2551",
+      "title": "Kadın 3 İplik %100 Pamuk Eşofman Altı-40069",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2551-1797073255.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-822f-6.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40069",
+      "caption": "",
+      "at": "2026-12-12T11:00:58+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "17909468340352425"
+    },
+    {
+      "type": "post",
+      "id": "2577",
+      "title": "Kadın 3 İplik  Eşofman Altı - 40070",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-81d2d4.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-81d2d4.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40070",
+      "caption": "Bu fiyata kaçmaz 🔥\n\n✨ Kadın 3 İplik Eşofman Altı · Gri Melanj\n🔥 %69 indirim: 2.450 TL yerine 750 TL\n🧵 Ürün Kumaş Özelliği: %100 COTTON\n🏷️ Ürün kodu: 40070\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #eşofmanaltı #kadıneşofmanaltı #kadınmodası",
+      "at": "2026-12-12T11:01:11+00:00",
+      "media_id": "17960234655315745"
     }
   ],
   "preview": [
@@ -2974,7 +3000,8 @@
     "p-602",
     "p-600",
     "p-615",
-    "p-420"
+    "p-420",
+    "p-181|Siyah"
   ],
   "story_skipped": {
     "p-192": {
@@ -3058,7 +3085,7 @@
       "at": "2026-12-11T21:01:00+00:00"
     }
   },
-  "last_opener": "Evde de şık olmak mümkün 🏡",
+  "last_opener": "Bu fiyata kaçmaz 🔥",
   "last_reels_style": "ritim",
   "last_reels_title": "SEZONUN SEÇKİSİ",
   "last_reels_words": "YUMUŞAK.|ZAMANSIZ.|RAHAT.",
@@ -3092,8 +3119,8 @@
     "p-180"
   ],
   "last_reels_day": "2026-12-10",
-  "last_story_slot": "2026-12-12T10",
-  "last_post_day": "2026-12-11",
+  "last_story_slot": "2026-12-12T11",
+  "last_post_day": "2026-12-12",
   "codes": [
     [
       "27011R",
