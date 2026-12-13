@@ -2875,6 +2875,19 @@
       "at": "2026-12-13T16:01:01+00:00",
       "variant": "fiyatli",
       "media_id": "17969540514212780"
+    },
+    {
+      "type": "story",
+      "id": "3710",
+      "title": "Kadın Kadife Elbise - 45209",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3710-1797181260.jpg",
+      "category": "Kadın > Elbise",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kadife-elbise-45209-8e164f.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-kadife-elbise-45209-170",
+      "caption": "",
+      "at": "2026-12-13T17:01:02+00:00",
+      "variant": "fiyatli",
+      "media_id": "18000005288843858"
     }
   ],
   "preview": [
@@ -3316,14 +3329,10 @@
     "p-578",
     "p-590",
     "p-193",
-    "p-598"
+    "p-598",
+    "p-170|Mor"
   ],
   "story_skipped": {
-    "p-236": {
-      "reason": "uygun gorsel yok",
-      "title": "Erkek Gömlek Pijama",
-      "at": "2026-12-10T16:00:59+00:00"
-    },
     "p-223": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Patlı Pijama Takım",
@@ -3383,6 +3392,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Gömlek Pijama Takım",
       "at": "2026-12-13T11:00:53+00:00"
+    },
+    "p-290": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Havlu Elbise",
+      "at": "2026-12-13T17:00:54+00:00"
     }
   },
   "last_opener": "Evde de şık olmak mümkün 🏡",
@@ -3423,7 +3437,7 @@
     "p-601"
   ],
   "last_reels_day": "2026-12-12",
-  "last_story_slot": "2026-12-13T16",
+  "last_story_slot": "2026-12-13T17",
   "last_post_day": "2026-12-13",
   "codes": [
     [
