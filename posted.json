@@ -2776,6 +2776,19 @@
       "at": "2026-12-13T09:01:02+00:00",
       "variant": "fiyatli",
       "media_id": "18005384141814021"
+    },
+    {
+      "type": "story",
+      "id": "2559",
+      "title": "Kadın 3 İplik %100 Pamuk Eşofman Altı-40069",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2559-1797156051.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-ec-926.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40069",
+      "caption": "",
+      "at": "2026-12-13T10:00:54+00:00",
+      "variant": "fiyatli",
+      "media_id": "18131671222809800"
     }
   ],
   "preview": [
@@ -3210,7 +3223,8 @@
     "p-388|Kırmızı",
     "p-403|Lacivert",
     "p-612",
-    "p-204|Lacivert"
+    "p-204|Lacivert",
+    "p-181|Yeşil"
   ],
   "story_skipped": {
     "p-240": {
@@ -3317,7 +3331,7 @@
     "p-601"
   ],
   "last_reels_day": "2026-12-12",
-  "last_story_slot": "2026-12-13T09",
+  "last_story_slot": "2026-12-13T10",
   "last_post_day": "2026-12-12",
   "codes": [
     [
