@@ -2927,6 +2927,19 @@
       "at": "2026-12-13T20:00:54+00:00",
       "variant": "fiyatli",
       "media_id": "18446305438199706"
+    },
+    {
+      "type": "story",
+      "id": "3954",
+      "title": "Kadın Siyah/Leopar Pijama Takım - 28039R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3954-1797195650.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-siyahleopar-pijama-takim-28039r-d276d6.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-siyahleopar-pijama-takim-28039r",
+      "caption": "",
+      "at": "2026-12-13T21:00:53+00:00",
+      "variant": "fiyatli",
+      "media_id": "17956800990083711"
     }
   ],
   "preview": [
@@ -3372,7 +3385,8 @@
     "p-170|Mor",
     "p-208",
     "p-611",
-    "p-243"
+    "p-243",
+    "p-397"
   ],
   "story_skipped": {
     "p-294": {
@@ -3474,7 +3488,7 @@
     "p-601"
   ],
   "last_reels_day": "2026-12-12",
-  "last_story_slot": "2026-12-13T20",
+  "last_story_slot": "2026-12-13T21",
   "last_post_day": "2026-12-13",
   "codes": [
     [
