@@ -2901,6 +2901,19 @@
       "at": "2026-12-13T18:00:59+00:00",
       "variant": "fiyatli",
       "media_id": "18095579885514735"
+    },
+    {
+      "type": "story",
+      "id": "5061",
+      "title": "Kadın Bej Bisiklet Yaka Penye Pijama Takımı - 90792-1R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5061-1797188470.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-bej-bisiklet-yaka-penye-pijama-t-be843d.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-bej-bisiklet-yaka-penye-pijama-takimi-90792-1r",
+      "caption": "",
+      "at": "2026-12-13T19:01:12+00:00",
+      "variant": "fiyatli",
+      "media_id": "18234323365332035"
     }
   ],
   "preview": [
@@ -3042,7 +3055,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-13T13:00:50+00:00"
+      "at": "2026-12-13T19:00:54+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -3118,7 +3131,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-13T13:00:50+00:00"
+      "at": "2026-12-13T19:00:54+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -3160,7 +3173,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-13T13:00:50+00:00"
+      "at": "2026-12-13T19:00:54+00:00"
     }
   },
   "categories": [
@@ -3344,14 +3357,10 @@
     "p-193",
     "p-598",
     "p-170|Mor",
-    "p-208"
+    "p-208",
+    "p-611"
   ],
   "story_skipped": {
-    "p-223": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Patlı Pijama Takım",
-      "at": "2026-12-10T18:00:55+00:00"
-    },
     "p-294": {
       "reason": "uygun gorsel yok",
       "title": "Kadın 3 İplik Eşofman Alt",
@@ -3451,7 +3460,7 @@
     "p-601"
   ],
   "last_reels_day": "2026-12-12",
-  "last_story_slot": "2026-12-13T18",
+  "last_story_slot": "2026-12-13T19",
   "last_post_day": "2026-12-13",
   "codes": [
     [
