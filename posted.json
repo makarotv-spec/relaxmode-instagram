@@ -2737,6 +2737,19 @@
       "at": "2026-12-12T22:13:16+00:00",
       "variant": "fiyatsiz",
       "media_id": "18179146489459376"
+    },
+    {
+      "type": "story",
+      "id": "4001",
+      "title": "Kadın Klasik Eşofman Alt - 40172",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4001-1797145269.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-klasik-esofman-alt-40172-3fff24.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-klasik-esofman-alt-40172",
+      "caption": "",
+      "at": "2026-12-13T07:01:12+00:00",
+      "variant": "fiyatli",
+      "media_id": "18137507431908398"
     }
   ],
   "preview": [
@@ -2878,7 +2891,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-12T21:00:48+00:00"
+      "at": "2026-12-13T07:00:50+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -2954,7 +2967,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-12T21:00:48+00:00"
+      "at": "2026-12-13T07:00:50+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -2996,7 +3009,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-12T21:00:48+00:00"
+      "at": "2026-12-13T07:00:50+00:00"
     }
   },
   "categories": [
@@ -3168,7 +3181,8 @@
     "p-180",
     "p-244",
     "p-440",
-    "p-388|Kırmızı"
+    "p-388|Kırmızı",
+    "p-403|Lacivert"
   ],
   "story_skipped": {
     "p-226": {
@@ -3280,7 +3294,7 @@
     "p-601"
   ],
   "last_reels_day": "2026-12-12",
-  "last_story_slot": "2026-12-12T22",
+  "last_story_slot": "2026-12-13T07",
   "last_post_day": "2026-12-12",
   "codes": [
     [
