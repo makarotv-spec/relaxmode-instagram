@@ -2888,6 +2888,19 @@
       "at": "2026-12-13T17:01:02+00:00",
       "variant": "fiyatli",
       "media_id": "18000005288843858"
+    },
+    {
+      "type": "story",
+      "id": "2849",
+      "title": "Kadın 3 İplik Eşofman Altı - 40119",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2849-1797184856.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40119-4ef7-a.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40119-208",
+      "caption": "",
+      "at": "2026-12-13T18:00:59+00:00",
+      "variant": "fiyatli",
+      "media_id": "18095579885514735"
     }
   ],
   "preview": [
@@ -3330,7 +3343,8 @@
     "p-590",
     "p-193",
     "p-598",
-    "p-170|Mor"
+    "p-170|Mor",
+    "p-208"
   ],
   "story_skipped": {
     "p-223": {
@@ -3437,7 +3451,7 @@
     "p-601"
   ],
   "last_reels_day": "2026-12-12",
-  "last_story_slot": "2026-12-13T17",
+  "last_story_slot": "2026-12-13T18",
   "last_post_day": "2026-12-13",
   "codes": [
     [
