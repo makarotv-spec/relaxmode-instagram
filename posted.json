@@ -2966,6 +2966,19 @@
       "at": "2026-12-14T07:01:13+00:00",
       "variant": "fiyatsiz",
       "media_id": "18029227757929962"
+    },
+    {
+      "type": "story",
+      "id": "2441",
+      "title": "Kadın Tek Eşofman Altı - 40058",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2441-1797235254.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-tek-esofman-alti-40058--2d0cf.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-tek-esofman-alti-40058-169",
+      "caption": "",
+      "at": "2026-12-14T08:00:57+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18150369340592598"
     }
   ],
   "preview": [
@@ -3414,7 +3427,8 @@
     "p-243",
     "p-397",
     "p-182|Vizon",
-    "p-182|Gri Melanj"
+    "p-182|Gri Melanj",
+    "p-169"
   ],
   "story_skipped": {
     "p-294": {
@@ -3476,6 +3490,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Havlu Elbise",
       "at": "2026-12-13T17:00:54+00:00"
+    },
+    "p-293": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın 3 İplik Lastik Paça Eşofman Alt",
+      "at": "2026-12-14T08:00:51+00:00"
     }
   },
   "last_opener": "Evde de şık olmak mümkün 🏡",
@@ -3516,7 +3535,7 @@
     "p-601"
   ],
   "last_reels_day": "2026-12-12",
-  "last_story_slot": "2026-12-14T07",
+  "last_story_slot": "2026-12-14T08",
   "last_post_day": "2026-12-13",
   "codes": [
     [
