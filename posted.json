@@ -3148,6 +3148,19 @@
       "at": "2026-12-14T19:01:01+00:00",
       "variant": "fiyatsiz",
       "media_id": "17868029550695004"
+    },
+    {
+      "type": "story",
+      "id": "4864",
+      "title": "Erkek Antrasit V Yaka Boydan Düğmeli Pijama Takımı - DM26109R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4864-1797278460.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-antrasit-v-yaka-boydan-dugmeli-p-715fec.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-antrasit-v-yaka-boydan-dugmeli-pijama-takimi-dm26109r",
+      "caption": "",
+      "at": "2026-12-14T20:01:04+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18083486756415769"
     }
   ],
   "preview": [
@@ -3608,14 +3621,10 @@
     "p-583",
     "p-182|Lacivert",
     "p-182|Bej",
-    "p-582"
+    "p-582",
+    "p-566"
   ],
   "story_skipped": {
-    "p-238": {
-      "reason": "uygun gorsel yok",
-      "title": "Erkek Patlı Pijama Takım",
-      "at": "2026-12-11T19:01:14+00:00"
-    },
     "p-214": {
       "reason": "uygun gorsel yok",
       "title": "Kadın 2 İplik Eşofman Alt",
@@ -3699,7 +3708,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-14",
-  "last_story_slot": "2026-12-14T19",
+  "last_story_slot": "2026-12-14T20",
   "last_post_day": "2026-12-14",
   "codes": [
     [
