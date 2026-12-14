@@ -3083,6 +3083,32 @@
       "at": "2026-12-14T15:01:01+00:00",
       "variant": "fiyatsiz",
       "media_id": "18461822221193845"
+    },
+    {
+      "type": "story",
+      "id": "4945",
+      "title": "Kadın Lila Fransız Kadife Baskılı 3'Lü Pijama Takımı - 5547-4R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4945-1797264060.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-lila-fransiz-kadife-baskili-3lu--48-6c8.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-lila-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
+      "caption": "",
+      "at": "2026-12-14T16:01:03+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18130761973855063"
+    },
+    {
+      "type": "reels",
+      "id": "3860,3848,4112,4108",
+      "title": "Kadın İçi Polarlı Yağmurluk · Siyah · Kadın İçi Polarlı Yağmurluk · Kırmızı · Kadın Retro Süet Kahverengi Oversize Ceket · Kadın Gri/Bej Ceket",
+      "caption": "Bu haftanın en sevilenleri 🤍\n\n1️⃣ Kadın İçi Polarlı Yağmurluk · Siyah – 4.600 TL yerine sepette 2.430 TL (Kod: R1019R)\n2️⃣ Kadın İçi Polarlı Yağmurluk · Kırmızı – 4.600 TL yerine sepette 2.430 TL (Kod: R1019R)\n3️⃣ Kadın Retro Süet Kahverengi Oversize Ceket – 5.500 TL yerine sepette 1.349,10 TL (Kod: D99786R)\n4️⃣ Kadın Gri/Bej Ceket – 5.015 TL yerine sepette 1.349,10 TL (Kod: 1900R)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nHangisini dolabınıza eklerdiniz? Yorumlara yazın 💬\n\n#relaxmode #reels #mont #kadınmont #kadınmodası #ceket #kadınceket",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1797264127.jpg",
+      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1797264127.mp4",
+      "category": "Kadın > Mont",
+      "link": "https://www.relaxmode.com.tr/kadin-ici-polarli-yagmurluk-r1019r",
+      "style": "sinematik",
+      "at": "2026-12-14T16:02:11+00:00",
+      "media_id": "17988004517901384"
     }
   ],
   "preview": [
@@ -3539,7 +3565,8 @@
     "p-601",
     "p-185|Siyah",
     "p-613",
-    "p-184"
+    "p-184",
+    "p-583"
   ],
   "story_skipped": {
     "p-232": {
@@ -3599,11 +3626,11 @@
     }
   },
   "last_opener": "Bu fiyata kaçmaz 🔥",
-  "last_reels_style": "kolaj",
-  "last_reels_title": "YENİ FAVORİLERİN",
-  "last_reels_words": "KONFOR.|STİL.|SEN.",
-  "last_reels_opener": "Günün favorileri sizlerle ✨",
-  "last_reels_question": "Favorinizin numarasını yorumlara bırakın 👇",
+  "last_reels_style": "sinematik",
+  "last_reels_title": "STİL NOTLARI",
+  "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
+  "last_reels_opener": "Bu haftanın en sevilenleri 🤍",
+  "last_reels_question": "Hangisini dolabınıza eklerdiniz? Yorumlara yazın 💬",
   "reels_skipped": {
     "p-574": {
       "reason": "net gorsel yok",
@@ -3633,10 +3660,14 @@
     "p-181|Yeşil",
     "p-439",
     "p-396|Antrasit",
-    "p-601"
+    "p-601",
+    "p-388|Siyah",
+    "p-388|Kırmızı",
+    "p-421",
+    "p-420"
   ],
-  "last_reels_day": "2026-12-12",
-  "last_story_slot": "2026-12-14T15",
+  "last_reels_day": "2026-12-14",
+  "last_story_slot": "2026-12-14T16",
   "last_post_day": "2026-12-14",
   "codes": [
     [
