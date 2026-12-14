@@ -3057,6 +3057,19 @@
       "at": "2026-12-14T13:00:59+00:00",
       "variant": "fiyatsiz",
       "media_id": "18141789676630656"
+    },
+    {
+      "type": "story",
+      "id": "5072",
+      "title": "Kadın Yeni Yıl Temalı Siyah Yumoş Viskon Pijama Takım - 30211R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5072-1797256874.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-yeni-yil-temali-siyah-yumos-visk--435b5.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-yeni-yil-temali-siyah-yumos-viskon-pijama-takim-30211r",
+      "caption": "",
+      "at": "2026-12-14T14:01:16+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "17868319413695370"
     }
   ],
   "preview": [
@@ -3198,7 +3211,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-14T07:00:53+00:00"
+      "at": "2026-12-14T14:00:59+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -3274,7 +3287,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-14T07:00:53+00:00"
+      "at": "2026-12-14T14:00:59+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -3316,7 +3329,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-14T07:00:53+00:00"
+      "at": "2026-12-14T14:00:59+00:00"
     }
   },
   "categories": [
@@ -3511,14 +3524,10 @@
     "p-229",
     "p-597",
     "p-601",
-    "p-185|Siyah"
+    "p-185|Siyah",
+    "p-613"
   ],
   "story_skipped": {
-    "p-230": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın V Yaka Pijama Takımı",
-      "at": "2026-12-11T13:01:09+00:00"
-    },
     "p-232": {
       "reason": "uygun gorsel yok",
       "title": "Kadın V Yaka Pijama Takım",
@@ -3613,7 +3622,7 @@
     "p-601"
   ],
   "last_reels_day": "2026-12-12",
-  "last_story_slot": "2026-12-14T13",
+  "last_story_slot": "2026-12-14T14",
   "last_post_day": "2026-12-14",
   "codes": [
     [
