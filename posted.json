@@ -2979,6 +2979,19 @@
       "at": "2026-12-14T08:00:57+00:00",
       "variant": "fiyatsiz",
       "media_id": "18150369340592598"
+    },
+    {
+      "type": "story",
+      "id": "3890",
+      "title": "Erkek İçi Polarlı Yağmurluk - R871R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3890-1797238867.jpg",
+      "category": "Erkek > Ceket",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-ici-polarli-yagmurluk-r871r-9-4136.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-ici-polarli-yagmurluk-r871r",
+      "caption": "",
+      "at": "2026-12-14T09:01:10+00:00",
+      "variant": "fiyatsiz",
+      "media_id": "18027034523933228"
     }
   ],
   "preview": [
@@ -3428,19 +3441,10 @@
     "p-397",
     "p-182|Vizon",
     "p-182|Gri Melanj",
-    "p-169"
+    "p-169",
+    "p-390|Haki"
   ],
   "story_skipped": {
-    "p-294": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın 3 İplik Eşofman Alt",
-      "at": "2026-12-11T08:00:57+00:00"
-    },
-    "p-574": {
-      "reason": "uygun gorsel yok",
-      "title": "Erkek Siyah Dokuma Pazen Apaj Yaka Pijama Takımı",
-      "at": "2026-12-11T09:00:54+00:00"
-    },
     "p-230": {
       "reason": "uygun gorsel yok",
       "title": "Kadın V Yaka Pijama Takımı",
@@ -3535,7 +3539,7 @@
     "p-601"
   ],
   "last_reels_day": "2026-12-12",
-  "last_story_slot": "2026-12-14T08",
+  "last_story_slot": "2026-12-14T09",
   "last_post_day": "2026-12-13",
   "codes": [
     [
