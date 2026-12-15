@@ -3210,6 +3210,18 @@
       "caption": "",
       "at": "2026-12-15T09:00:59+00:00",
       "media_id": "17895841029453719"
+    },
+    {
+      "type": "story",
+      "id": "4007",
+      "title": "Kadın Tayt - 27003",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4007-1797328863.jpg",
+      "category": "Kadın > Tayt",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-tayt-27003-7aee36.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-tayt-27003",
+      "caption": "",
+      "at": "2026-12-15T10:01:06+00:00",
+      "media_id": "18228734677354580"
     }
   ],
   "preview": [
@@ -3475,17 +3487,17 @@
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      86,
+      85,
       "site"
     ],
     [
       "%70'E VARAN İNDİRİMLİ ÜRÜNLER",
-      137,
+      136,
       "site"
     ],
     [
       "SEÇİLİ ÜRÜNLER 550TL 650TL 750TL",
-      50,
+      49,
       "site"
     ],
     [
@@ -3535,7 +3547,7 @@
     ],
     [
       "Kadın",
-      129,
+      128,
       "xml"
     ],
     [
@@ -3550,7 +3562,7 @@
     ],
     [
       "Kadın > Eşofman Altı",
-      24,
+      23,
       "xml"
     ],
     [
@@ -3675,7 +3687,8 @@
     "p-427",
     "p-369",
     "p-584",
-    "p-569"
+    "p-569",
+    "p-404"
   ],
   "story_skipped": {
     "p-200": {
@@ -3756,7 +3769,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-14",
-  "last_story_slot": "2026-12-15T09",
+  "last_story_slot": "2026-12-15T10",
   "last_post_day": "2026-12-14",
   "codes": [
     [
@@ -4226,10 +4239,6 @@
     [
       "27003",
       "Kadın Tayt"
-    ],
-    [
-      "40058",
-      "Kadın Tek Eşofman Altı"
     ],
     [
       "15160",
