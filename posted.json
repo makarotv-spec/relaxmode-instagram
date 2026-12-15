@@ -3253,6 +3253,18 @@
       "caption": "",
       "at": "2026-12-15T12:00:59+00:00",
       "media_id": "18096060974223055"
+    },
+    {
+      "type": "story",
+      "id": "3860",
+      "title": "Kadın İçi Polarlı Yağmurluk - R1019R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3860-1797339681.jpg",
+      "category": "Kadın > Mont",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-ici-polarli-yagmurluk-r1019r-2c-b52.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-ici-polarli-yagmurluk-r1019r",
+      "caption": "",
+      "at": "2026-12-15T13:01:24+00:00",
+      "media_id": "17983377674924350"
     }
   ],
   "preview": [
@@ -3368,7 +3380,6 @@
         "/kadin-sort-23113-281",
         "/kadin-sort-23127",
         "/kadin-tayt-27003",
-        "/kadin-tek-esofman-alti-40058-169",
         "/kadin-v-yaka-pijama-takim-10775-232",
         "/kadin-v-yaka-pijama-takim-10779-233",
         "/kadin-v-yaka-pijama-takimi-10773-230",
@@ -3394,7 +3405,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-15T07:00:58+00:00"
+      "at": "2026-12-15T13:01:02+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -3463,14 +3474,13 @@
         "/kadin-siyah-ince-bisiklet-yaka-pijama-takimi-11121989",
         "/kadin-siyah-spor-esofman-takim-26053r",
         "/kadin-siyahleopar-pijama-takim-28039r",
-        "/kadin-tek-esofman-alti-40058-169",
         "/kadin-yeni-yil-temali-antrasit-yumos-viskon-pijama-takim-30211r",
         "/kadin-yeni-yil-temali-pembe-yumos-viskon-pijama-takim-30211r",
         "/kadin-yeni-yil-temali-siyah-yumos-viskon-pijama-takim-30211r",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-15T07:00:58+00:00"
+      "at": "2026-12-15T13:01:02+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -3506,13 +3516,12 @@
         "/kadin-penye-gomlek-gecelik-15160-180",
         "/kadin-siyah-patli-dantelli-gecelik-15235",
         "/kadin-tayt-27003",
-        "/kadin-tek-esofman-alti-40058-169",
         "/kadin-v-yaka-pijama-takim-10775-232",
         "/kadin-v-yaka-pijama-takimi-10773-230",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-15T07:00:58+00:00"
+      "at": "2026-12-15T13:01:02+00:00"
     }
   },
   "categories": [
@@ -3721,7 +3730,8 @@
     "p-569",
     "p-404",
     "p-181|Lacivert",
-    "p-403|Siyah"
+    "p-403|Siyah",
+    "p-388|Siyah"
   ],
   "story_skipped": {
     "p-200": {
@@ -3807,7 +3817,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-14",
-  "last_story_slot": "2026-12-15T12",
+  "last_story_slot": "2026-12-15T13",
   "last_post_day": "2026-12-15",
   "codes": [
     [
