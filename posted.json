@@ -3198,6 +3198,18 @@
       "caption": "",
       "at": "2026-12-15T08:00:57+00:00",
       "media_id": "18132057232989533"
+    },
+    {
+      "type": "story",
+      "id": "4883",
+      "title": "Erkek Füme Yuvarlak Yaka Pijama Takımı - 9222R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4883-1797325256.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-fume-yuvarlak-yaka-pijama-takimi-3f-107.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-fume-yuvarlak-yaka-pijama-takimi-9222r",
+      "caption": "",
+      "at": "2026-12-15T09:00:59+00:00",
+      "media_id": "17895841029453719"
     }
   ],
   "preview": [
@@ -3662,7 +3674,8 @@
     "p-566",
     "p-427",
     "p-369",
-    "p-584"
+    "p-584",
+    "p-569"
   ],
   "story_skipped": {
     "p-200": {
@@ -3743,7 +3756,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-14",
-  "last_story_slot": "2026-12-15T08",
+  "last_story_slot": "2026-12-15T09",
   "last_post_day": "2026-12-14",
   "codes": [
     [
