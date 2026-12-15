@@ -14,15 +14,10 @@
     "p-583",
     "p-182|Gri Melanj",
     "p-592",
-    "p-396|Antrasit"
+    "p-396|Antrasit",
+    "p-184"
   ],
-  "skipped": {
-    "p-239": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Gömlek Gecelik",
-      "at": "2026-12-11T11:01:11+00:00"
-    }
-  },
+  "skipped": {},
   "history": [
     {
       "type": "story",
@@ -3222,6 +3217,30 @@
       "caption": "",
       "at": "2026-12-15T10:01:06+00:00",
       "media_id": "18228734677354580"
+    },
+    {
+      "type": "story",
+      "id": "2555",
+      "title": "Kadın 3 İplik %100 Pamuk Eşofman Altı-40069",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2555-1797332467.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-560514.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40069",
+      "caption": "",
+      "at": "2026-12-15T11:01:09+00:00",
+      "media_id": "18142976608731706"
+    },
+    {
+      "type": "post",
+      "id": "2621",
+      "title": "Erkek 3 İplik Tek  Eşofman Altı - 40073",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-3-iplik-tek-esofman-alti-40073-b68c9c.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Erkek > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-3-iplik-tek-esofman-alti-40073-b68c9c.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/erkek-3-iplik-tek-esofman-alti-40073-184",
+      "caption": "Gün boyu yanınızda olacak bir parça ✨\n\n✨ Erkek 3 İplik Tek Eşofman Altı\n🔥 %64 indirim: 2.100 TL yerine 750 TL\n🧵 Ürün Kumaş Özelliği: %100 COTTON\n🏷️ Ürün kodu: 40073\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #eşofmanaltı #erkekeşofmanaltı #erkekmodası",
+      "at": "2026-12-15T11:01:21+00:00",
+      "media_id": "17942460270125787"
     }
   ],
   "preview": [
@@ -3688,7 +3707,8 @@
     "p-369",
     "p-584",
     "p-569",
-    "p-404"
+    "p-404",
+    "p-181|Lacivert"
   ],
   "story_skipped": {
     "p-200": {
@@ -3727,7 +3747,7 @@
       "at": "2026-12-14T11:00:55+00:00"
     }
   },
-  "last_opener": "Bu fiyata kaçmaz 🔥",
+  "last_opener": "Gün boyu yanınızda olacak bir parça ✨",
   "last_reels_style": "sinematik",
   "last_reels_title": "STİL NOTLARI",
   "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
@@ -3769,8 +3789,8 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-14",
-  "last_story_slot": "2026-12-15T10",
-  "last_post_day": "2026-12-14",
+  "last_story_slot": "2026-12-15T11",
+  "last_post_day": "2026-12-15",
   "codes": [
     [
       "27011R",
