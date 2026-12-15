@@ -3289,6 +3289,18 @@
       "caption": "",
       "at": "2026-12-15T15:01:11+00:00",
       "media_id": "18120842507031878"
+    },
+    {
+      "type": "story",
+      "id": "4871",
+      "title": "Erkek Lacivert V Yaka Boydan Düğmeli Pijama Takımı - DM26109R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4871-1797350456.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-lacivert-v-yaka-boydan-dugmeli-p-a89-8c.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-lacivert-v-yaka-boydan-dugmeli-pijama-takimi-dm26109r",
+      "caption": "",
+      "at": "2026-12-15T16:00:59+00:00",
+      "media_id": "18108524177528455"
     }
   ],
   "preview": [
@@ -3757,7 +3769,8 @@
     "p-403|Siyah",
     "p-388|Siyah",
     "p-593",
-    "p-580"
+    "p-580",
+    "p-567"
   ],
   "story_skipped": {
     "p-200": {
@@ -3843,7 +3856,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-14",
-  "last_story_slot": "2026-12-15T15",
+  "last_story_slot": "2026-12-15T16",
   "last_post_day": "2026-12-15",
   "codes": [
     [
