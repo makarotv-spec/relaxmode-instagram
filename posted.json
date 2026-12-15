@@ -3301,6 +3301,18 @@
       "caption": "",
       "at": "2026-12-15T16:00:59+00:00",
       "media_id": "18108524177528455"
+    },
+    {
+      "type": "story",
+      "id": "2447",
+      "title": "Kadın Kadife Elbise - 45209",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2447-1797354077.jpg",
+      "category": "Kadın > Elbise",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kadife-elbise-45209-901899.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-kadife-elbise-45209-170",
+      "caption": "",
+      "at": "2026-12-15T17:01:20+00:00",
+      "media_id": "18104373935410763"
     }
   ],
   "preview": [
@@ -3770,7 +3782,8 @@
     "p-388|Siyah",
     "p-593",
     "p-580",
-    "p-567"
+    "p-567",
+    "p-170|Lacivert"
   ],
   "story_skipped": {
     "p-200": {
@@ -3856,7 +3869,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-14",
-  "last_story_slot": "2026-12-15T16",
+  "last_story_slot": "2026-12-15T17",
   "last_post_day": "2026-12-15",
   "codes": [
     [
