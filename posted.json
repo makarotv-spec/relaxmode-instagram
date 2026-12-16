@@ -3397,6 +3397,18 @@
       "caption": "",
       "at": "2026-12-16T08:00:59+00:00",
       "media_id": "18174516142470148"
+    },
+    {
+      "type": "story",
+      "id": "4888",
+      "title": "Erkek Siyah Yuvarlak Yaka Pijama Takımı - 9222R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4888-1797411659.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-siyah-yuvarlak-yaka-pijama-takim-6b9-9a.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-siyah-yuvarlak-yaka-pijama-takimi-9222r",
+      "caption": "",
+      "at": "2026-12-16T09:01:02+00:00",
+      "media_id": "17909033124604012"
     }
   ],
   "preview": [
@@ -3659,7 +3671,7 @@
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      85,
+      84,
       "site"
     ],
     [
@@ -3719,7 +3731,7 @@
     ],
     [
       "Kadın",
-      128,
+      127,
       "xml"
     ],
     [
@@ -3739,7 +3751,7 @@
     ],
     [
       "Kadın > Eşofman Takımı",
-      3,
+      2,
       "xml"
     ],
     [
@@ -3874,7 +3886,8 @@
     "p-396|Antrasit",
     "p-185|Lacivert",
     "p-581",
-    "p-614"
+    "p-614",
+    "p-570"
   ],
   "story_skipped": {
     "p-192": {
@@ -3965,7 +3978,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-14",
-  "last_story_slot": "2026-12-16T08",
+  "last_story_slot": "2026-12-16T09",
   "last_post_day": "2026-12-15",
   "codes": [
     [
@@ -4071,10 +4084,6 @@
     [
       "40140",
       "Kadın 2 İplik Eşofman Alt"
-    ],
-    [
-      "26051R",
-      "Kadın 2 İplik Spor Eşofman Takım"
     ],
     [
       "40069",
