@@ -15,7 +15,8 @@
     "p-182|Gri Melanj",
     "p-592",
     "p-396|Antrasit",
-    "p-184"
+    "p-184",
+    "p-180"
   ],
   "skipped": {},
   "history": [
@@ -3421,6 +3422,30 @@
       "caption": "",
       "at": "2026-12-16T10:00:59+00:00",
       "media_id": "18136288564753597"
+    },
+    {
+      "type": "story",
+      "id": "4875",
+      "title": "Erkek Lacivert Polo Yaka Pijama Takımı - DM26112R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4875-1797418863.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-lacivert-polo-yaka-pijama-takimi-7c225-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-lacivert-polo-yaka-pijama-takimi-dm26112r",
+      "caption": "",
+      "at": "2026-12-16T11:01:07+00:00",
+      "media_id": "18068359871552776"
+    },
+    {
+      "type": "post",
+      "id": "2549",
+      "title": "Kadın Termal Gömlek Gecelik - 15160",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-penye-gomlek-gecelik-15160-9f08e-.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Kadın > Gecelik",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-penye-gomlek-gecelik-15160-9f08e-.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/kadin-penye-gomlek-gecelik-15160-180",
+      "caption": "Evde de şık olmak mümkün 🏡\n\n✨ Kadın Termal Gömlek Gecelik\n🔥 %74 indirim: 2.900 TL yerine 750 TL\n🧵 Ürün Kumaş Özelliği: %60 COTTON %32 VISCON %8 EA\n🏷️ Ürün kodu: 15160\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #gecelik #kadıngecelik #kadınmodası",
+      "at": "2026-12-16T11:01:21+00:00",
+      "media_id": "18122733019807299"
     }
   ],
   "preview": [
@@ -3683,7 +3708,7 @@
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      84,
+      83,
       "site"
     ],
     [
@@ -3743,7 +3768,7 @@
     ],
     [
       "Kadın",
-      127,
+      126,
       "xml"
     ],
     [
@@ -3783,7 +3808,7 @@
     ],
     [
       "Kadın > Pijama Takım",
-      36,
+      35,
       "xml"
     ],
     [
@@ -3900,19 +3925,10 @@
     "p-581",
     "p-614",
     "p-570",
-    "p-617"
+    "p-617",
+    "p-568"
   ],
   "story_skipped": {
-    "p-192": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Havlu Elbise",
-      "at": "2026-12-13T11:00:52+00:00"
-    },
-    "p-226": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Gömlek Pijama Takım",
-      "at": "2026-12-13T11:00:53+00:00"
-    },
     "p-290": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Havlu Elbise",
@@ -3949,7 +3965,7 @@
       "at": "2026-12-16T07:01:08+00:00"
     }
   },
-  "last_opener": "Gün boyu yanınızda olacak bir parça ✨",
+  "last_opener": "Evde de şık olmak mümkün 🏡",
   "last_reels_style": "sinematik",
   "last_reels_title": "STİL NOTLARI",
   "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
@@ -3991,8 +4007,8 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-14",
-  "last_story_slot": "2026-12-16T10",
-  "last_post_day": "2026-12-15",
+  "last_story_slot": "2026-12-16T11",
+  "last_post_day": "2026-12-16",
   "codes": [
     [
       "27011R",
@@ -4273,10 +4289,6 @@
     [
       "5102RLX",
       "Kadın Gri Havuç Paça Keten Pantolon"
-    ],
-    [
-      "30223R",
-      "Kadın Gri Yumoş Viskon Pijama Takım"
     ],
     [
       "1900R",
