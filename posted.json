@@ -3482,6 +3482,18 @@
       "caption": "",
       "at": "2026-12-16T14:01:03+00:00",
       "media_id": "18119507987331843"
+    },
+    {
+      "type": "story",
+      "id": "5084",
+      "title": "Erkek Gri İnterlok %100 Pamuk Patlı Pijama Takımı - 30313R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5084-1797433262.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-gri-interlok-100-pamuk-patli-pij-9d74-8.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-gri-interlok-100-pamuk-patli-pijama-takimi-30313r",
+      "caption": "",
+      "at": "2026-12-16T15:01:06+00:00",
+      "media_id": "18656724088053883"
     }
   ],
   "preview": [
@@ -3963,7 +3975,8 @@
     "p-568",
     "p-242",
     "p-595",
-    "p-573"
+    "p-573",
+    "p-616"
   ],
   "story_skipped": {
     "p-290": {
@@ -4044,7 +4057,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-14",
-  "last_story_slot": "2026-12-16T14",
+  "last_story_slot": "2026-12-16T15",
   "last_post_day": "2026-12-16",
   "codes": [
     [
