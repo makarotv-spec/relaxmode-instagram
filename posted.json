@@ -3373,6 +3373,18 @@
       "caption": "",
       "at": "2026-12-15T22:11:14+00:00",
       "media_id": "18014607890990160"
+    },
+    {
+      "type": "story",
+      "id": "4937",
+      "title": "Kadın Lacivert Waffle Göğüs Cepli Uzunkol Pijama Takımı - 8980-2R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4937-1797404472.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-lacivert-waffle-gogus-cepli-uzun-c1-898.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-lacivert-waffle-gogus-cepli-uzunkol-pijama-takimi-8980-2r",
+      "caption": "",
+      "at": "2026-12-16T07:01:15+00:00",
+      "media_id": "18657025993033852"
     }
   ],
   "preview": [
@@ -3513,7 +3525,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-15T20:00:57+00:00"
+      "at": "2026-12-16T07:00:54+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -3588,7 +3600,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-15T20:00:57+00:00"
+      "at": "2026-12-16T07:00:54+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -3629,7 +3641,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-15T20:00:57+00:00"
+      "at": "2026-12-16T07:00:54+00:00"
     }
   },
   "categories": [
@@ -3848,7 +3860,8 @@
     "p-588",
     "p-605",
     "p-396|Antrasit",
-    "p-185|Lacivert"
+    "p-185|Lacivert",
+    "p-581"
   ],
   "story_skipped": {
     "p-239": {
@@ -3895,6 +3908,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Patlı Pijama Takım",
       "at": "2026-12-15T19:00:58+00:00"
+    },
+    "p-574": {
+      "reason": "uygun gorsel yok",
+      "title": "Erkek Siyah Dokuma Pazen Apaj Yaka Pijama Takımı",
+      "at": "2026-12-16T07:01:08+00:00"
     }
   },
   "last_opener": "Gün boyu yanınızda olacak bir parça ✨",
@@ -3939,7 +3957,7 @@
     "p-420"
   ],
   "last_reels_day": "2026-12-14",
-  "last_story_slot": "2026-12-15T22",
+  "last_story_slot": "2026-12-16T07",
   "last_post_day": "2026-12-15",
   "codes": [
     [
