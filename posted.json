@@ -3494,6 +3494,31 @@
       "caption": "",
       "at": "2026-12-16T15:01:06+00:00",
       "media_id": "18656724088053883"
+    },
+    {
+      "type": "story",
+      "id": "4913",
+      "title": "Kadın Ekru İnce Patlı Pijama Takımı - 8816-11R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4913-1797436867.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-ekru-ince-patli-pijama-takimi-88-f460b-.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-ekru-ince-patli-pijama-takimi-8816-11r",
+      "caption": "",
+      "at": "2026-12-16T16:01:10+00:00",
+      "media_id": "17880219207638271"
+    },
+    {
+      "type": "reels",
+      "id": "4999,4883,4967,4933",
+      "title": "Erkek Antrasit %100 Pamuk Patlı Penye Pijama Takımı · Erkek Füme Yuvarlak Yaka Pijama Takımı · Erkek Bordo Penye %100 Pamuk Patlı Pijama Takımı · Erkek Yeşil %100 Pamuk Patlı Pijama Takımı",
+      "caption": "Rahatlık ve şıklık bir arada 🌿\n\n1️⃣ Erkek Antrasit %100 Pamuk Patlı Penye Pijama Takımı – 3.750 TL yerine sepette 2.025 TL (Kod: 30304R)\n2️⃣ Erkek Füme Yuvarlak Yaka Pijama Takımı – 4.900 TL yerine sepette 2.205 TL (Kod: 9222R)\n3️⃣ Erkek Bordo Penye %100 Pamuk Patlı Pijama Takımı – 3.750 TL yerine sepette 2.025 TL (Kod: 2283R)\n4️⃣ Erkek Yeşil %100 Pamuk Patlı Pijama Takımı – 3.250 TL yerine sepette 2.047,50 TL (Kod: 6510-3ER)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nFavorinizin numarasını yorumlara bırakın 👇\n\n#relaxmode #reels #pijamatakımı #erkekpijamatakımı #erkekmodası",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1797436916.jpg",
+      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1797436916.mp4",
+      "category": "Erkek > Pijama Takımı",
+      "link": "https://www.relaxmode.com.tr/erkek-antrasit-100-pamuk-patli-penye-pijama-takimi-30304r",
+      "style": "kolaj",
+      "at": "2026-12-16T16:01:58+00:00",
+      "media_id": "17890981923625964"
     }
   ],
   "preview": [
@@ -3976,7 +4001,8 @@
     "p-242",
     "p-595",
     "p-573",
-    "p-616"
+    "p-616",
+    "p-575"
   ],
   "story_skipped": {
     "p-290": {
@@ -4016,16 +4042,16 @@
     }
   },
   "last_opener": "Evde de şık olmak mümkün 🏡",
-  "last_reels_style": "sinematik",
-  "last_reels_title": "STİL NOTLARI",
-  "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
-  "last_reels_opener": "Bu haftanın en sevilenleri 🤍",
-  "last_reels_question": "Hangisini dolabınıza eklerdiniz? Yorumlara yazın 💬",
+  "last_reels_style": "kolaj",
+  "last_reels_title": "SEZONUN SEÇKİSİ",
+  "last_reels_words": "RAHAT.|ŞIK.|SENİN.",
+  "last_reels_opener": "Rahatlık ve şıklık bir arada 🌿",
+  "last_reels_question": "Favorinizin numarasını yorumlara bırakın 👇",
   "reels_skipped": {
-    "p-574": {
+    "p-238": {
       "reason": "net gorsel yok",
-      "title": "Erkek Siyah Dokuma Pazen Apaj Yaka Pijama Takımı",
-      "at": "2026-12-12T16:15:35+00:00"
+      "title": "Erkek Patlı Pijama Takım",
+      "at": "2026-12-16T16:01:25+00:00"
     }
   },
   "reels_posted": [
@@ -4054,10 +4080,14 @@
     "p-388|Siyah",
     "p-388|Kırmızı",
     "p-421",
-    "p-420"
+    "p-420",
+    "p-596",
+    "p-569",
+    "p-588",
+    "p-580"
   ],
-  "last_reels_day": "2026-12-14",
-  "last_story_slot": "2026-12-16T15",
+  "last_reels_day": "2026-12-16",
+  "last_story_slot": "2026-12-16T16",
   "last_post_day": "2026-12-16",
   "codes": [
     [
