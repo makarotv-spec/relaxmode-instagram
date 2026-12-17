@@ -3736,6 +3736,18 @@
       "caption": "",
       "at": "2026-12-17T18:00:59+00:00",
       "media_id": "17950037457376290"
+    },
+    {
+      "type": "story",
+      "id": "3071",
+      "title": "Kadın Kapşonlu Tunik - 41515",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3071-1797534085.jpg",
+      "category": "Kadın > Sweatshirt",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kapsonlu-tunik-41515-f274e9.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-kapsonlu-tunik-41515-245",
+      "caption": "",
+      "at": "2026-12-17T19:01:28+00:00",
+      "media_id": "18135669028876499"
     }
   ],
   "preview": [
@@ -3875,7 +3887,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-17T13:00:59+00:00"
+      "at": "2026-12-17T19:01:12+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -3914,7 +3926,6 @@
         "/kadin-3-iplik-esofman-alti-40118-204",
         "/kadin-3-iplik-esofman-alti-40119-208",
         "/kadin-3-iplik-lastik-paca-esofman-alt-40160-293",
-        "/kadin-bej-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90796r",
         "/kadin-bej-bisiklet-yaka-penye-pijama-takimi-90792-1r",
         "/kadin-bej-spor-esofman-takimi-28095r",
         "/kadin-cimali-esofman-alt-40148-243",
@@ -3949,7 +3960,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-17T13:00:59+00:00"
+      "at": "2026-12-17T19:01:12+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -3989,7 +4000,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-17T13:00:59+00:00"
+      "at": "2026-12-17T19:01:12+00:00"
     }
   },
   "categories": [
@@ -4141,7 +4152,8 @@
   ],
   "story_posted": [
     "p-567",
-    "p-403|Lacivert"
+    "p-403|Lacivert",
+    "p-245|Pembe"
   ],
   "story_skipped": {
     "p-238": {
@@ -4271,7 +4283,7 @@
     "p-580"
   ],
   "last_reels_day": "2026-12-16",
-  "last_story_slot": "2026-12-17T18",
+  "last_story_slot": "2026-12-17T19",
   "last_post_day": "2026-12-17",
   "codes": [
     [
