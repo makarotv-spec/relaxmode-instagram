@@ -3664,6 +3664,18 @@
       "caption": "",
       "at": "2026-12-17T12:00:58+00:00",
       "media_id": "17899357794617450"
+    },
+    {
+      "type": "story",
+      "id": "5033",
+      "title": "Kadın Koyu Lacivert %100 Pamuk Bisiklet Yaka Penye Pijama Takımı - 90799R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5033-1797512482.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-koyu-lacivert-100-pamuk-bisiklet-34232b.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-koyu-lacivert-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90799r",
+      "caption": "",
+      "at": "2026-12-17T13:01:26+00:00",
+      "media_id": "18140309254840834"
     }
   ],
   "preview": [
@@ -3770,7 +3782,6 @@
         "/kadin-orme-viskon-elbise-45272-272",
         "/kadin-orme-viskon-elbise-45273-257",
         "/kadin-orme-viskon-elbise-45274-250",
-        "/kadin-patli-pijama-takim-10763-223",
         "/kadin-pembe-kaskorse-onu-fiyonk-sortlu-takim-708371r",
         "/kadin-penye-gomlek-gecelik-15160-180",
         "/kadin-retro-suet-kahverengi-oversize-ceket-d99786r",
@@ -3804,7 +3815,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-17T07:00:54+00:00"
+      "at": "2026-12-17T13:00:59+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -3853,6 +3864,7 @@
         "/kadin-ekru-ince-patli-pijama-takimi-8816-11r",
         "/kadin-ekru-termal-bisiklet-yaka-pijama-takimi-7900-15r",
         "/kadin-gomlek-gecelik-15224-239",
+        "/kadin-gri-termal-bisiklet-yaka-pijama-takimi-7900-7r",
         "/kadin-gribej-ceket-1900r",
         "/kadin-ici-polarli-yagmurluk-r1019r",
         "/kadin-kadife-elbise-45209-170",
@@ -3863,6 +3875,7 @@
         "/kadin-koyu-lacivert-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90799r",
         "/kadin-lacivert-waffle-gogus-cepli-uzunkol-pijama-takimi-8980-2r",
         "/kadin-lila-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
+        "/kadin-mavi-termal-bisiklet-yaka-pijama-takimi-7900-13r",
         "/kadin-mor-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
         "/kadin-pembe-waffle-uzunkol-cepli-bisiklet-yaka-pijama-takimi-8940-6r",
         "/kadin-penye-gomlek-gecelik-15160-180",
@@ -3876,7 +3889,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-17T07:00:54+00:00"
+      "at": "2026-12-17T13:00:59+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -3908,7 +3921,6 @@
         "/kadin-kargo-cep-esofman-alt-40147-242",
         "/kadin-keten-pantolon-26018-200",
         "/kadin-klasik-esofman-alt-40172",
-        "/kadin-patli-pijama-takim-10763-223",
         "/kadin-penye-gomlek-gecelik-15160-180",
         "/kadin-siyah-patli-dantelli-gecelik-15235",
         "/kadin-tayt-27003",
@@ -3917,13 +3929,13 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-17T07:00:54+00:00"
+      "at": "2026-12-17T13:00:59+00:00"
     }
   },
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      82,
+      84,
       "site"
     ],
     [
@@ -4157,7 +4169,8 @@
     "p-204|Siyah",
     "p-577",
     "p-589",
-    "p-572"
+    "p-572",
+    "p-604"
   ],
   "story_skipped": {
     "p-238": {
@@ -4272,7 +4285,7 @@
     "p-580"
   ],
   "last_reels_day": "2026-12-16",
-  "last_story_slot": "2026-12-17T12",
+  "last_story_slot": "2026-12-17T13",
   "last_post_day": "2026-12-17",
   "codes": [
     [
