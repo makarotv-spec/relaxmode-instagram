@@ -16,7 +16,8 @@
     "p-592",
     "p-396|Antrasit",
     "p-184",
-    "p-180"
+    "p-180",
+    "p-204|Siyah"
   ],
   "skipped": {},
   "history": [
@@ -3627,6 +3628,30 @@
       "caption": "",
       "at": "2026-12-17T10:01:06+00:00",
       "media_id": "18147277747717429"
+    },
+    {
+      "type": "story",
+      "id": "4971",
+      "title": "Erkek Yeşil Penye %100 Pamuk Patlı Pijama Takımı - 2283R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4971-1797505255.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-yesil-penye-100-pamuk-patli-pija-9a-96e.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-yesil-penye-100-pamuk-patli-pijama-takimi-2283r",
+      "caption": "",
+      "at": "2026-12-17T11:00:57+00:00",
+      "media_id": "17996333517076281"
+    },
+    {
+      "type": "post",
+      "id": "2815",
+      "title": "Kadın 3 İplik Eşofman Altı - 40118",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40118-38-954.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40118-38-954.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40118-204",
+      "caption": "Hareket özgürlüğü sizde 💪\n\n✨ Kadın 3 İplik Eşofman Altı · Siyah\n🔥 %67 indirim: 2.300 TL yerine 750 TL\n🧵 Ürün Kumaş Özelliği: %100 COTTON\n🏷️ Ürün kodu: 40118\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #eşofmanaltı #kadıneşofmanaltı #kadınmodası",
+      "at": "2026-12-17T11:01:10+00:00",
+      "media_id": "18458336365123248"
     }
   ],
   "preview": [
@@ -4118,7 +4143,8 @@
     "p-413",
     "p-182|Siyah",
     "p-204|Siyah",
-    "p-577"
+    "p-577",
+    "p-589"
   ],
   "story_skipped": {
     "p-240": {
@@ -4185,9 +4211,14 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın 3 İplik Eşofman Alt",
       "at": "2026-12-17T10:00:59+00:00"
+    },
+    "p-236": {
+      "reason": "uygun gorsel yok",
+      "title": "Erkek Gömlek Pijama",
+      "at": "2026-12-17T11:00:51+00:00"
     }
   },
-  "last_opener": "Evde de şık olmak mümkün 🏡",
+  "last_opener": "Hareket özgürlüğü sizde 💪",
   "last_reels_style": "kolaj",
   "last_reels_title": "SEZONUN SEÇKİSİ",
   "last_reels_words": "RAHAT.|ŞIK.|SENİN.",
@@ -4233,8 +4264,8 @@
     "p-580"
   ],
   "last_reels_day": "2026-12-16",
-  "last_story_slot": "2026-12-17T10",
-  "last_post_day": "2026-12-16",
+  "last_story_slot": "2026-12-17T11",
+  "last_post_day": "2026-12-17",
   "codes": [
     [
       "27011R",
