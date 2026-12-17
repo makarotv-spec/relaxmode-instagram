@@ -3760,6 +3760,18 @@
       "caption": "",
       "at": "2026-12-17T20:00:58+00:00",
       "media_id": "17926108254526960"
+    },
+    {
+      "type": "story",
+      "id": "4984",
+      "title": "Erkek Lacivert %100 Pamuk Patlı Penye Pijama Takımı - 2275R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4984-1797541268.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Ferkek-lacivert-100-pamuk-patli-penye-p-5e148b.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-lacivert-100-pamuk-patli-penye-pijama-takimi-2275r",
+      "caption": "",
+      "at": "2026-12-17T21:01:11+00:00",
+      "media_id": "18028538210717981"
     }
   ],
   "preview": [
@@ -4166,7 +4178,8 @@
     "p-567",
     "p-403|Lacivert",
     "p-245|Pembe",
-    "p-573"
+    "p-573",
+    "p-592"
   ],
   "story_skipped": {
     "p-238": {
@@ -4296,7 +4309,7 @@
     "p-580"
   ],
   "last_reels_day": "2026-12-16",
-  "last_story_slot": "2026-12-17T20",
+  "last_story_slot": "2026-12-17T21",
   "last_post_day": "2026-12-17",
   "codes": [
     [
