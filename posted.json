@@ -3688,6 +3688,18 @@
       "caption": "",
       "at": "2026-12-17T14:00:58+00:00",
       "media_id": "17981303147942676"
+    },
+    {
+      "type": "story",
+      "id": "5028",
+      "title": "Kadın Gri Termal Bisiklet Yaka Pijama Takımı - 7900-7R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5028-1797519660.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-gri-termal-bisiklet-yaka-pijama---ae80-.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-gri-termal-bisiklet-yaka-pijama-takimi-7900-7r",
+      "caption": "",
+      "at": "2026-12-17T15:01:03+00:00",
+      "media_id": "17903586948397733"
     }
   ],
   "preview": [
@@ -4183,7 +4195,8 @@
     "p-589",
     "p-572",
     "p-604",
-    "p-596"
+    "p-596",
+    "p-603"
   ],
   "story_skipped": {
     "p-238": {
@@ -4250,6 +4263,11 @@
       "reason": "uygun gorsel yok",
       "title": "Erkek Gömlek Pijama",
       "at": "2026-12-17T11:00:51+00:00"
+    },
+    "p-290": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Havlu Elbise",
+      "at": "2026-12-17T15:00:55+00:00"
     }
   },
   "last_opener": "Hareket özgürlüğü sizde 💪",
@@ -4298,7 +4316,7 @@
     "p-580"
   ],
   "last_reels_day": "2026-12-16",
-  "last_story_slot": "2026-12-17T14",
+  "last_story_slot": "2026-12-17T15",
   "last_post_day": "2026-12-17",
   "codes": [
     [
