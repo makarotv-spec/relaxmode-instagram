@@ -3748,6 +3748,18 @@
       "caption": "",
       "at": "2026-12-17T19:01:28+00:00",
       "media_id": "18135669028876499"
+    },
+    {
+      "type": "story",
+      "id": "4904",
+      "title": "Erkek Lacivert Midi Yaka Ara Biyeli Pijama Takımı - KG26611R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4904-1797537655.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-lacivert-midi-yaka-ara-biyeli-pi-3cd943.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-lacivert-midi-yaka-ara-biyeli-pijama-takimi-kg26611r",
+      "caption": "",
+      "at": "2026-12-17T20:00:58+00:00",
+      "media_id": "17926108254526960"
     }
   ],
   "preview": [
@@ -4153,7 +4165,8 @@
   "story_posted": [
     "p-567",
     "p-403|Lacivert",
-    "p-245|Pembe"
+    "p-245|Pembe",
+    "p-573"
   ],
   "story_skipped": {
     "p-238": {
@@ -4283,7 +4296,7 @@
     "p-580"
   ],
   "last_reels_day": "2026-12-16",
-  "last_story_slot": "2026-12-17T19",
+  "last_story_slot": "2026-12-17T20",
   "last_post_day": "2026-12-17",
   "codes": [
     [
