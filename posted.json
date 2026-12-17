@@ -3700,6 +3700,18 @@
       "caption": "",
       "at": "2026-12-17T15:01:03+00:00",
       "media_id": "17903586948397733"
+    },
+    {
+      "type": "story",
+      "id": "4226",
+      "title": "Kız/Erkek Çocuk %100 Pamuk Kapşonlu Eşofman Takımı - 05274",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4226-1797523259.jpg",
+      "category": "Eşofman Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkizerkek-cocuk-100-pamuk-kapsonlu-esof-c17-44.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
+      "caption": "",
+      "at": "2026-12-17T16:01:02+00:00",
+      "media_id": "17960816784332589"
     }
   ],
   "preview": [
@@ -4196,7 +4208,8 @@
     "p-572",
     "p-604",
     "p-596",
-    "p-603"
+    "p-603",
+    "p-439"
   ],
   "story_skipped": {
     "p-238": {
@@ -4268,6 +4281,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Havlu Elbise",
       "at": "2026-12-17T15:00:55+00:00"
+    },
+    "p-192": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Havlu Elbise",
+      "at": "2026-12-17T16:00:54+00:00"
     }
   },
   "last_opener": "Hareket özgürlüğü sizde 💪",
@@ -4316,7 +4334,7 @@
     "p-580"
   ],
   "last_reels_day": "2026-12-16",
-  "last_story_slot": "2026-12-17T15",
+  "last_story_slot": "2026-12-17T16",
   "last_post_day": "2026-12-17",
   "codes": [
     [
