@@ -3869,6 +3869,18 @@
       "caption": "",
       "at": "2026-12-18T13:01:04+00:00",
       "media_id": "18100160057673836"
+    },
+    {
+      "type": "story",
+      "id": "2631",
+      "title": "Kadın 3 İplik  Eşofman Altı - 40074",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2631-1797602474.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40074-405afc.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40074-185",
+      "caption": "",
+      "at": "2026-12-18T14:01:17+00:00",
+      "media_id": "17951382507382360"
     }
   ],
   "preview": [
@@ -4008,7 +4020,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-18T07:00:56+00:00"
+      "at": "2026-12-18T14:00:55+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -4021,9 +4033,9 @@
         "/erkek-bordo-penye-100-pamuk-patli-pijama-takimi-2283r",
         "/erkek-fume-yuvarlak-yaka-pijama-takimi-9222r",
         "/erkek-gri-100-pamuk-patli-penye-pijama-takimi-30304r",
-        "/erkek-gri-interlok-100-pamuk-patli-pijama-takimi-30313r",
         "/erkek-haki-midi-yaka-ara-biyeli-pijama-takimi-kg26611r",
         "/erkek-ici-polarli-yagmurluk-r871r",
+        "/erkek-k.-yesil-interlok-100-pamuk-patli-pijama-takimi-30313r",
         "/erkek-kahve-interlok-100-pamuk-patli-pijama-takimi-30314r",
         "/erkek-kahve100-pamuk-patli-penye-pijama-takimi-65146r1",
         "/erkek-kirmizi-100-pamuk-patli-pijama-takimi-6510-4er",
@@ -4081,7 +4093,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-18T07:00:56+00:00"
+      "at": "2026-12-18T14:00:55+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -4121,13 +4133,13 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-18T07:00:56+00:00"
+      "at": "2026-12-18T14:00:55+00:00"
     }
   },
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      82,
+      83,
       "site"
     ],
     [
@@ -4283,7 +4295,8 @@
     "p-569",
     "p-571",
     "p-404",
-    "p-182|Gri Melanj"
+    "p-182|Gri Melanj",
+    "p-185|Siyah"
   ],
   "story_skipped": {
     "p-232": {
@@ -4360,6 +4373,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Gömlek Gecelik",
       "at": "2026-12-17T17:00:34+00:00"
+    },
+    "p-238": {
+      "reason": "uygun gorsel yok",
+      "title": "Erkek Patlı Pijama Takım",
+      "at": "2026-12-18T14:01:10+00:00"
     }
   },
   "last_opener": "Spordan sokağa, gün boyu konfor 👟",
@@ -4408,7 +4426,7 @@
     "p-580"
   ],
   "last_reels_day": "2026-12-16",
-  "last_story_slot": "2026-12-18T13",
+  "last_story_slot": "2026-12-18T14",
   "last_post_day": "2026-12-18",
   "codes": [
     [
