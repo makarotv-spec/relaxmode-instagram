@@ -3893,6 +3893,31 @@
       "caption": "",
       "at": "2026-12-18T15:01:02+00:00",
       "media_id": "17926678692453383"
+    },
+    {
+      "type": "story",
+      "id": "4979",
+      "title": "Erkek Lacivert %100 Pamuk Patlı Penye Pijama Takımı - 2276R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4979-1797609660.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-lacivert-100-pamuk-patli-penye-p-fe2866.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-lacivert-100-pamuk-patli-penye-pijama-takimi-2276r",
+      "caption": "",
+      "at": "2026-12-18T16:01:03+00:00",
+      "media_id": "18126803191945212"
+    },
+    {
+      "type": "reels",
+      "id": "4108,4112",
+      "title": "Kadın Gri/Bej Ceket · Kadın Retro Süet Kahverengi Oversize Ceket",
+      "caption": "Yeni favorinizi seçin 💫\n\n1️⃣ Kadın Gri/Bej Ceket – 5.015 TL yerine sepette 1.349,10 TL (Kod: 1900R)\n2️⃣ Kadın Retro Süet Kahverengi Oversize Ceket – 5.500 TL yerine sepette 1.349,10 TL (Kod: D99786R)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nSizce en şık hangisi? Yorumlarda buluşalım 💬\n\n#relaxmode #reels #ceket #kadınceket #kadınmodası",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1797609711.jpg",
+      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1797609711.mp4",
+      "category": "Kadın > Ceket",
+      "link": "https://www.relaxmode.com.tr/kadin-gribej-ceket-1900r",
+      "style": "sinematik",
+      "at": "2026-12-18T16:01:54+00:00",
+      "media_id": "18183490273443151"
     }
   ],
   "preview": [
@@ -4176,7 +4201,7 @@
     ],
     [
       "Erkek",
-      32,
+      33,
       "xml"
     ],
     [
@@ -4196,7 +4221,7 @@
     ],
     [
       "Erkek > Pijama Takımı",
-      25,
+      26,
       "xml"
     ],
     [
@@ -4211,7 +4236,7 @@
     ],
     [
       "Kadın",
-      125,
+      126,
       "xml"
     ],
     [
@@ -4251,7 +4276,7 @@
     ],
     [
       "Kadın > Pijama Takım",
-      34,
+      35,
       "xml"
     ],
     [
@@ -4309,7 +4334,8 @@
     "p-404",
     "p-182|Gri Melanj",
     "p-185|Siyah",
-    "p-397"
+    "p-397",
+    "p-591"
   ],
   "story_skipped": {
     "p-232": {
@@ -4394,11 +4420,11 @@
     }
   },
   "last_opener": "Spordan sokağa, gün boyu konfor 👟",
-  "last_reels_style": "kolaj",
-  "last_reels_title": "SEZONUN SEÇKİSİ",
-  "last_reels_words": "RAHAT.|ŞIK.|SENİN.",
-  "last_reels_opener": "Rahatlık ve şıklık bir arada 🌿",
-  "last_reels_question": "Favorinizin numarasını yorumlara bırakın 👇",
+  "last_reels_style": "sinematik",
+  "last_reels_title": "YENİ FAVORİLERİN",
+  "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
+  "last_reels_opener": "Yeni favorinizi seçin 💫",
+  "last_reels_question": "Sizce en şık hangisi? Yorumlarda buluşalım 💬",
   "reels_skipped": {
     "p-238": {
       "reason": "net gorsel yok",
@@ -4412,8 +4438,6 @@
     "p-607",
     "p-591",
     "p-567",
-    "p-421",
-    "p-420",
     "p-243",
     "p-236",
     "p-182|Siyah",
@@ -4431,15 +4455,15 @@
     "p-601",
     "p-388|Siyah",
     "p-388|Kırmızı",
-    "p-421",
-    "p-420",
     "p-596",
     "p-569",
     "p-588",
-    "p-580"
+    "p-580",
+    "p-420",
+    "p-421"
   ],
-  "last_reels_day": "2026-12-16",
-  "last_story_slot": "2026-12-18T15",
+  "last_reels_day": "2026-12-18",
+  "last_story_slot": "2026-12-18T16",
   "last_post_day": "2026-12-18",
   "codes": [
     [
@@ -4529,6 +4553,10 @@
     [
       "41622R",
       "Erkek Tek Tişört"
+    ],
+    [
+      "30303R",
+      "Erkek Turuncu %100 Pamuk Patlı Penye Pijama Takımı"
     ],
     [
       "65146-2R",
