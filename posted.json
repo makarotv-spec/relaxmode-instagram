@@ -3796,6 +3796,18 @@
       "caption": "",
       "at": "2026-12-18T08:00:59+00:00",
       "media_id": "18111450263328833"
+    },
+    {
+      "type": "story",
+      "id": "3750",
+      "title": "Kadın Siyah Patlı Dantelli Gecelik - 15235",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3750-1797584455.jpg",
+      "category": "Kadın > Gecelik",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-siyah-patli-dantelli-gecelik-152-d14a-a.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-siyah-patli-dantelli-gecelik-15235",
+      "caption": "",
+      "at": "2026-12-18T09:00:58+00:00",
+      "media_id": "18113786353913057"
     }
   ],
   "preview": [
@@ -4205,7 +4217,8 @@
     "p-573",
     "p-592",
     "p-388|Kırmızı",
-    "p-184"
+    "p-184",
+    "p-369"
   ],
   "story_skipped": {
     "p-238": {
@@ -4335,7 +4348,7 @@
     "p-580"
   ],
   "last_reels_day": "2026-12-16",
-  "last_story_slot": "2026-12-18T08",
+  "last_story_slot": "2026-12-18T09",
   "last_post_day": "2026-12-17",
   "codes": [
     [
