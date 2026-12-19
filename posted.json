@@ -3990,6 +3990,18 @@
       "caption": "",
       "at": "2026-12-19T07:01:12+00:00",
       "media_id": "18093077135518019"
+    },
+    {
+      "type": "story",
+      "id": "4913",
+      "title": "Kadın Ekru İnce Patlı Pijama Takımı - 8816-11R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4913-1797667265.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-ekru-ince-patli-pijama-takimi-88-f460b-.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-ekru-ince-patli-pijama-takimi-8816-11r",
+      "caption": "",
+      "at": "2026-12-19T08:01:08+00:00",
+      "media_id": "17996579936881484"
     }
   ],
   "preview": [
@@ -4415,14 +4427,10 @@
     "p-242",
     "p-182|Vizon",
     "p-390|Haki",
-    "p-580"
+    "p-580",
+    "p-575"
   ],
   "story_skipped": {
-    "p-574": {
-      "reason": "uygun gorsel yok",
-      "title": "Erkek Siyah Dokuma Pazen Apaj Yaka Pijama Takımı",
-      "at": "2026-12-16T07:01:08+00:00"
-    },
     "p-200": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Keten Pantolon",
@@ -4533,7 +4541,7 @@
     "p-421"
   ],
   "last_reels_day": "2026-12-18",
-  "last_story_slot": "2026-12-19T07",
+  "last_story_slot": "2026-12-19T08",
   "last_post_day": "2026-12-18",
   "codes": [
     [
