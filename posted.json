@@ -18,7 +18,8 @@
     "p-184",
     "p-180",
     "p-204|Siyah",
-    "p-182|Vizon"
+    "p-182|Vizon",
+    "p-387"
   ],
   "skipped": {},
   "history": [
@@ -4026,6 +4027,30 @@
       "caption": "",
       "at": "2026-12-19T10:00:59+00:00",
       "media_id": "18141901528648049"
+    },
+    {
+      "type": "story",
+      "id": "4966",
+      "title": "Kadın Siyah Spor Eşofman Takım - 26053R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4966-1797678079.jpg",
+      "category": "Kadın > Eşofman Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-siyah-spor-esofman-takim-26053r-4f91-b.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-siyah-spor-esofman-takim-26053r",
+      "caption": "",
+      "at": "2026-12-19T11:01:22+00:00",
+      "media_id": "18148723750660984"
+    },
+    {
+      "type": "post",
+      "id": "3844",
+      "title": "Kadın Ekose Gömlek Gecelik - 15227",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-ekose-gomlek-gecelik-15227-ba05-c.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-ekose-gomlek-gecelik-15227-ba05-c.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/kadin-ekose-gomlek-gecelik-15227",
+      "caption": "Günün yorgunluğunu atmanın en rahat yolu 🤍\n\n✨ Kadın Ekose Gömlek Gecelik\n🔥 %77 indirim: 3.250 TL yerine 750 TL\n🧵 Ürün Kumaş Özelliği: %50 MODAL %50 COTON\n🏷️ Ürün kodu: 15227\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #pijamatakım #kadınpijamatakım #kadınmodası",
+      "at": "2026-12-19T11:01:33+00:00",
+      "media_id": "18103057280387526"
     }
   ],
   "preview": [
@@ -4454,7 +4479,8 @@
     "p-580",
     "p-575",
     "p-183",
-    "p-584"
+    "p-584",
+    "p-587"
   ],
   "story_skipped": {
     "p-200": {
@@ -4521,9 +4547,19 @@
       "reason": "uygun gorsel yok",
       "title": "Erkek Patlı Pijama Takım",
       "at": "2026-12-18T14:01:10+00:00"
+    },
+    "p-232": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın V Yaka Pijama Takım",
+      "at": "2026-12-19T11:01:11+00:00"
+    },
+    "p-574": {
+      "reason": "uygun gorsel yok",
+      "title": "Erkek Siyah Dokuma Pazen Apaj Yaka Pijama Takımı",
+      "at": "2026-12-19T11:01:14+00:00"
     }
   },
-  "last_opener": "Spordan sokağa, gün boyu konfor 👟",
+  "last_opener": "Günün yorgunluğunu atmanın en rahat yolu 🤍",
   "last_reels_style": "sinematik",
   "last_reels_title": "YENİ FAVORİLERİN",
   "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
@@ -4567,8 +4603,8 @@
     "p-421"
   ],
   "last_reels_day": "2026-12-18",
-  "last_story_slot": "2026-12-19T10",
-  "last_post_day": "2026-12-18",
+  "last_story_slot": "2026-12-19T11",
+  "last_post_day": "2026-12-19",
   "codes": [
     [
       "27011R",
