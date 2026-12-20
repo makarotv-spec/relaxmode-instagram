@@ -4268,6 +4268,18 @@
       "caption": "",
       "at": "2026-12-20T13:01:30+00:00",
       "media_id": "18391251490236274"
+    },
+    {
+      "type": "story",
+      "id": "5021",
+      "title": "Kadın Ekru Termal Bisiklet Yaka Pijama Takımı - 7900-15R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5021-1797775255.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-ekru-termal-bisiklet-yaka-pijama-4332-8.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-ekru-termal-bisiklet-yaka-pijama-takimi-7900-15r",
+      "caption": "",
+      "at": "2026-12-20T14:00:58+00:00",
+      "media_id": "18124908371279322"
     }
   ],
   "preview": [
@@ -4713,7 +4725,8 @@
     "p-181|Yeşil",
     "p-604",
     "p-582",
-    "p-180"
+    "p-180",
+    "p-601"
   ],
   "story_skipped": {
     "p-290": {
@@ -4806,7 +4819,7 @@
     "p-421"
   ],
   "last_reels_day": "2026-12-18",
-  "last_story_slot": "2026-12-20T13",
+  "last_story_slot": "2026-12-20T14",
   "last_post_day": "2026-12-20",
   "codes": [
     [
