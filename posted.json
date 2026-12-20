@@ -4292,6 +4292,31 @@
       "caption": "",
       "at": "2026-12-20T15:01:12+00:00",
       "media_id": "18011010131793753"
+    },
+    {
+      "type": "story",
+      "id": "4937",
+      "title": "Kadın Lacivert Waffle Göğüs Cepli Uzunkol Pijama Takımı - 8980-2R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4937-1797782465.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-lacivert-waffle-gogus-cepli-uzun-c1-898.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-lacivert-waffle-gogus-cepli-uzunkol-pijama-takimi-8980-2r",
+      "caption": "",
+      "at": "2026-12-20T16:01:07+00:00",
+      "media_id": "17968188186260744"
+    },
+    {
+      "type": "reels",
+      "id": "2551,2626,2815,2577",
+      "title": "Kadın 3 İplik %100 Pamuk Eşofman Altı · Siyah · Kadın 3 İplik Eşofman Altı · Lacivert · Kadın 3 İplik Eşofman Altı · Siyah · Kadın 3 İplik Eşofman Altı · Gri Melanj",
+      "caption": "Bu haftanın en sevilenleri 🤍\n\n1️⃣ Kadın 3 İplik %100 Pamuk Eşofman Altı · Siyah – 2.100 TL yerine 750 TL (Kod: 40069)\n2️⃣ Kadın 3 İplik Eşofman Altı · Lacivert – 2.200 TL yerine 750 TL (Kod: 40074)\n3️⃣ Kadın 3 İplik Eşofman Altı · Siyah – 2.300 TL yerine 750 TL (Kod: 40118)\n4️⃣ Kadın 3 İplik Eşofman Altı · Gri Melanj – 2.450 TL yerine 750 TL (Kod: 40070)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nFavorinizin numarasını yorumlara bırakın 👇\n\n#relaxmode #reels #eşofmanaltı #kadıneşofmanaltı #kadınmodası",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1797782516.jpg",
+      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1797782516.mp4",
+      "category": "Kadın > Eşofman Altı",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40069",
+      "style": "kolaj",
+      "at": "2026-12-20T16:01:58+00:00",
+      "media_id": "18136836055844176"
     }
   ],
   "preview": [
@@ -4739,14 +4764,10 @@
     "p-582",
     "p-180",
     "p-601",
-    "p-611"
+    "p-611",
+    "p-581"
   ],
   "story_skipped": {
-    "p-192": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Havlu Elbise",
-      "at": "2026-12-17T16:00:54+00:00"
-    },
     "p-240": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Gömlek Gecelik",
@@ -4784,16 +4805,31 @@
     }
   },
   "last_opener": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
-  "last_reels_style": "sinematik",
-  "last_reels_title": "YENİ FAVORİLERİN",
-  "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
-  "last_reels_opener": "Yeni favorinizi seçin 💫",
-  "last_reels_question": "Sizce en şık hangisi? Yorumlarda buluşalım 💬",
+  "last_reels_style": "kolaj",
+  "last_reels_title": "RAHATLIK ZAMANI",
+  "last_reels_words": "YUMUŞAK.|ZAMANSIZ.|RAHAT.",
+  "last_reels_opener": "Bu haftanın en sevilenleri 🤍",
+  "last_reels_question": "Favorinizin numarasını yorumlara bırakın 👇",
   "reels_skipped": {
-    "p-238": {
+    "p-294": {
       "reason": "net gorsel yok",
-      "title": "Erkek Patlı Pijama Takım",
-      "at": "2026-12-16T16:01:25+00:00"
+      "title": "Kadın 3 İplik Eşofman Alt",
+      "at": "2026-12-20T16:01:20+00:00"
+    },
+    "p-232": {
+      "reason": "net gorsel yok",
+      "title": "Kadın V Yaka Pijama Takım",
+      "at": "2026-12-20T16:01:23+00:00"
+    },
+    "p-214": {
+      "reason": "net gorsel yok",
+      "title": "Kadın 2 İplik Eşofman Alt",
+      "at": "2026-12-20T16:01:25+00:00"
+    },
+    "p-290": {
+      "reason": "net gorsel yok",
+      "title": "Kadın Havlu Elbise",
+      "at": "2026-12-20T16:01:28+00:00"
     }
   },
   "reels_posted": [
@@ -4824,10 +4860,14 @@
     "p-588",
     "p-580",
     "p-420",
-    "p-421"
+    "p-421",
+    "p-181|Siyah",
+    "p-185|Lacivert",
+    "p-204|Siyah",
+    "p-182|Gri Melanj"
   ],
-  "last_reels_day": "2026-12-18",
-  "last_story_slot": "2026-12-20T15",
+  "last_reels_day": "2026-12-20",
+  "last_story_slot": "2026-12-20T16",
   "last_post_day": "2026-12-20",
   "codes": [
     [
