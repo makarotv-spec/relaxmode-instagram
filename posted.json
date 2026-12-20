@@ -4207,6 +4207,18 @@
       "caption": "",
       "at": "2026-12-20T09:01:04+00:00",
       "media_id": "18006023223001219"
+    },
+    {
+      "type": "story",
+      "id": "2559",
+      "title": "Kadın 3 İplik %100 Pamuk Eşofman Altı-40069",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2559-1797760861.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-ec-926.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40069",
+      "caption": "",
+      "at": "2026-12-20T10:01:04+00:00",
+      "media_id": "18130637629899491"
     }
   ],
   "preview": [
@@ -4648,19 +4660,10 @@
     "p-388|Siyah",
     "p-182|Lacivert",
     "p-439",
-    "p-243"
+    "p-243",
+    "p-181|Yeşil"
   ],
   "story_skipped": {
-    "p-230": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın V Yaka Pijama Takımı",
-      "at": "2026-12-17T09:00:55+00:00"
-    },
-    "p-239": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Gömlek Gecelik",
-      "at": "2026-12-17T09:00:57+00:00"
-    },
     "p-222": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Dantelli Viskon Pijama Takım",
@@ -4710,6 +4713,16 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın 3 İplik Lastik Paça Eşofman Alt",
       "at": "2026-12-20T09:00:56+00:00"
+    },
+    "p-230": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın V Yaka Pijama Takımı",
+      "at": "2026-12-20T10:00:54+00:00"
+    },
+    "p-226": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Gömlek Pijama Takım",
+      "at": "2026-12-20T10:00:56+00:00"
     }
   },
   "last_opener": "Günün yorgunluğunu atmanın en rahat yolu 🤍",
@@ -4756,7 +4769,7 @@
     "p-421"
   ],
   "last_reels_day": "2026-12-18",
-  "last_story_slot": "2026-12-20T09",
+  "last_story_slot": "2026-12-20T10",
   "last_post_day": "2026-12-19",
   "codes": [
     [
