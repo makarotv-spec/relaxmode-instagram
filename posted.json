@@ -19,7 +19,8 @@
     "p-180",
     "p-204|Siyah",
     "p-182|Vizon",
-    "p-387"
+    "p-387",
+    "p-573"
   ],
   "skipped": {},
   "history": [
@@ -4219,6 +4220,30 @@
       "caption": "",
       "at": "2026-12-20T10:01:04+00:00",
       "media_id": "18130637629899491"
+    },
+    {
+      "type": "story",
+      "id": "5033",
+      "title": "Kadın Koyu Lacivert %100 Pamuk Bisiklet Yaka Penye Pijama Takımı - 90799R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5033-1797764461.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-koyu-lacivert-100-pamuk-bisiklet-34232b.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-koyu-lacivert-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90799r",
+      "caption": "",
+      "at": "2026-12-20T11:01:05+00:00",
+      "media_id": "18001768842111120"
+    },
+    {
+      "type": "post",
+      "id": "4904",
+      "title": "Erkek Lacivert Midi Yaka Ara Biyeli Pijama Takımı - KG26611R",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-lacivert-midi-yaka-ara-biyeli-pi-3cd943.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-lacivert-midi-yaka-ara-biyeli-pi-3cd943.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/erkek-lacivert-midi-yaka-ara-biyeli-pijama-takimi-kg26611r",
+      "caption": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥\n\n✨ Erkek Lacivert Midi Yaka Ara Biyeli Pijama Takımı\n🔥 %50 indirim: 6.000 TL yerine 3.000 TL\n🛒 Sepette ek %10 indirimle 2.700 TL\n🧵 Ürün Kumaş Özelliği: %65 PAMUK %35 POLYESTER\n🏷️ Ürün kodu: KG26611R\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #pijamatakımı #erkekpijamatakımı #erkekmodası",
+      "at": "2026-12-20T11:01:23+00:00",
+      "media_id": "18148809241625669"
     }
   ],
   "preview": [
@@ -4661,24 +4686,10 @@
     "p-182|Lacivert",
     "p-439",
     "p-243",
-    "p-181|Yeşil"
+    "p-181|Yeşil",
+    "p-604"
   ],
   "story_skipped": {
-    "p-222": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Dantelli Viskon Pijama Takım",
-      "at": "2026-12-17T10:00:56+00:00"
-    },
-    "p-294": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın 3 İplik Eşofman Alt",
-      "at": "2026-12-17T10:00:59+00:00"
-    },
-    "p-236": {
-      "reason": "uygun gorsel yok",
-      "title": "Erkek Gömlek Pijama",
-      "at": "2026-12-17T11:00:51+00:00"
-    },
     "p-290": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Havlu Elbise",
@@ -4725,7 +4736,7 @@
       "at": "2026-12-20T10:00:56+00:00"
     }
   },
-  "last_opener": "Günün yorgunluğunu atmanın en rahat yolu 🤍",
+  "last_opener": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
   "last_reels_style": "sinematik",
   "last_reels_title": "YENİ FAVORİLERİN",
   "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
@@ -4769,8 +4780,8 @@
     "p-421"
   ],
   "last_reels_day": "2026-12-18",
-  "last_story_slot": "2026-12-20T10",
-  "last_post_day": "2026-12-19",
+  "last_story_slot": "2026-12-20T11",
+  "last_post_day": "2026-12-20",
   "codes": [
     [
       "27011R",
