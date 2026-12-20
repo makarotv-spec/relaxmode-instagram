@@ -4280,6 +4280,18 @@
       "caption": "",
       "at": "2026-12-20T14:00:58+00:00",
       "media_id": "18124908371279322"
+    },
+    {
+      "type": "story",
+      "id": "5061",
+      "title": "Kadın Bej Bisiklet Yaka Penye Pijama Takımı - 90792-1R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5061-1797778869.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-bej-bisiklet-yaka-penye-pijama-t-be843d.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-bej-bisiklet-yaka-penye-pijama-takimi-90792-1r",
+      "caption": "",
+      "at": "2026-12-20T15:01:12+00:00",
+      "media_id": "18011010131793753"
     }
   ],
   "preview": [
@@ -4726,14 +4738,10 @@
     "p-604",
     "p-582",
     "p-180",
-    "p-601"
+    "p-601",
+    "p-611"
   ],
   "story_skipped": {
-    "p-290": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Havlu Elbise",
-      "at": "2026-12-17T15:00:55+00:00"
-    },
     "p-192": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Havlu Elbise",
@@ -4819,7 +4827,7 @@
     "p-421"
   ],
   "last_reels_day": "2026-12-18",
-  "last_story_slot": "2026-12-20T14",
+  "last_story_slot": "2026-12-20T15",
   "last_post_day": "2026-12-20",
   "codes": [
     [
