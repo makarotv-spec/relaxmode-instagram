@@ -4365,6 +4365,18 @@
       "caption": "",
       "at": "2026-12-20T20:01:19+00:00",
       "media_id": "18039540284666243"
+    },
+    {
+      "type": "story",
+      "id": "4921",
+      "title": "Kadın Kırmızı %100 Pamuk Patlı Pijama Takımı - 6510-4KR",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4921-1797800458.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kirmizi-100-pamuk-patli-pijama-t--edbc-.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-kirmizi-100-pamuk-patli-pijama-takimi-6510-4kr",
+      "caption": "",
+      "at": "2026-12-20T21:01:00+00:00",
+      "media_id": "18113804981210252"
     }
   ],
   "preview": [
@@ -4817,7 +4829,8 @@
     "p-572",
     "p-170|Lacivert",
     "p-597",
-    "p-245|Ekru"
+    "p-245|Ekru",
+    "p-577"
   ],
   "story_skipped": {
     "p-238": {
@@ -4919,7 +4932,7 @@
     "p-182|Gri Melanj"
   ],
   "last_reels_day": "2026-12-20",
-  "last_story_slot": "2026-12-20T20",
+  "last_story_slot": "2026-12-20T21",
   "last_post_day": "2026-12-20",
   "codes": [
     [
