@@ -4317,6 +4317,18 @@
       "style": "kolaj",
       "at": "2026-12-20T16:01:58+00:00",
       "media_id": "18136836055844176"
+    },
+    {
+      "type": "story",
+      "id": "4900",
+      "title": "Erkek Haki Midi Yaka Ara Biyeli Pijama Takımı - KG26611R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4900-1797786058.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-haki-midi-yaka-ara-biyeli-pijama-79f5d2.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-haki-midi-yaka-ara-biyeli-pijama-takimi-kg26611r",
+      "caption": "",
+      "at": "2026-12-20T17:01:01+00:00",
+      "media_id": "18673663663004602"
     }
   ],
   "preview": [
@@ -4765,14 +4777,10 @@
     "p-180",
     "p-601",
     "p-611",
-    "p-581"
+    "p-581",
+    "p-572"
   ],
   "story_skipped": {
-    "p-240": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Gömlek Gecelik",
-      "at": "2026-12-17T17:00:34+00:00"
-    },
     "p-238": {
       "reason": "uygun gorsel yok",
       "title": "Erkek Patlı Pijama Takım",
@@ -4802,6 +4810,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Gömlek Pijama Takım",
       "at": "2026-12-20T10:00:56+00:00"
+    },
+    "p-214": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın 2 İplik Eşofman Alt",
+      "at": "2026-12-20T17:00:54+00:00"
     }
   },
   "last_opener": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
@@ -4867,7 +4880,7 @@
     "p-182|Gri Melanj"
   ],
   "last_reels_day": "2026-12-20",
-  "last_story_slot": "2026-12-20T16",
+  "last_story_slot": "2026-12-20T17",
   "last_post_day": "2026-12-20",
   "codes": [
     [
