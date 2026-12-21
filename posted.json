@@ -4401,6 +4401,18 @@
       "caption": "",
       "at": "2026-12-21T08:01:00+00:00",
       "media_id": "18156267577556836"
+    },
+    {
+      "type": "story",
+      "id": "4234",
+      "title": "Kız/Erkek Çocuk %100 Pamuk Kapşonlu Eşofman Takımı - 05274",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4234-1797843660.jpg",
+      "category": "Eşofman Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkizerkek-cocuk-100-pamuk-kapsonlu-esof-d90ac-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741",
+      "caption": "",
+      "at": "2026-12-21T09:01:03+00:00",
+      "media_id": "18176870080461543"
     }
   ],
   "preview": [
@@ -4660,7 +4672,7 @@
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      84,
+      83,
       "site"
     ],
     [
@@ -4720,7 +4732,7 @@
     ],
     [
       "Kadın",
-      125,
+      124,
       "xml"
     ],
     [
@@ -4760,7 +4772,7 @@
     ],
     [
       "Kadın > Pijama Takım",
-      34,
+      33,
       "xml"
     ],
     [
@@ -4856,7 +4868,8 @@
     "p-245|Ekru",
     "p-577",
     "p-390|Siyah",
-    "p-403|Siyah"
+    "p-403|Siyah",
+    "p-440"
   ],
   "story_skipped": {
     "p-238": {
@@ -4963,7 +4976,7 @@
     "p-182|Gri Melanj"
   ],
   "last_reels_day": "2026-12-20",
-  "last_story_slot": "2026-12-21T08",
+  "last_story_slot": "2026-12-21T09",
   "last_post_day": "2026-12-20",
   "codes": [
     [
@@ -5353,10 +5366,6 @@
     [
       "23116",
       "Kadın Kısa Şort"
-    ],
-    [
-      "8980-2R",
-      "Kadın Lacivert Waffle Göğüs Cepli Uzunkol Pijama Takımı"
     ],
     [
       "5547-4R",
