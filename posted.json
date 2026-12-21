@@ -4486,6 +4486,18 @@
       "caption": "",
       "at": "2026-12-21T14:01:26+00:00",
       "media_id": "17878201368639124"
+    },
+    {
+      "type": "story",
+      "id": "3945",
+      "title": "Erkek Pantolon - 2799R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3945-1797865263.jpg",
+      "category": "Erkek > Pantolon",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-pantolon-2799r-ba-7a9.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-pantolon-2799r",
+      "caption": "",
+      "at": "2026-12-21T15:01:05+00:00",
+      "media_id": "18103594280674928"
     }
   ],
   "preview": [
@@ -4946,7 +4958,8 @@
     "p-590",
     "p-583",
     "p-613",
-    "p-593"
+    "p-593",
+    "p-396|Antrasit"
   ],
   "story_skipped": {
     "p-232": {
@@ -5058,7 +5071,7 @@
     "p-182|Gri Melanj"
   ],
   "last_reels_day": "2026-12-20",
-  "last_story_slot": "2026-12-21T14",
+  "last_story_slot": "2026-12-21T15",
   "last_post_day": "2026-12-21",
   "codes": [
     [
