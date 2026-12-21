@@ -4389,6 +4389,18 @@
       "caption": "",
       "at": "2026-12-21T07:01:17+00:00",
       "media_id": "18236643292328340"
+    },
+    {
+      "type": "story",
+      "id": "3992",
+      "title": "Kadın Klasik Eşofman Alt - 40172",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3992-1797840058.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-klasik-esofman-alt-40172-fbd7-4.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-klasik-esofman-alt-40172",
+      "caption": "",
+      "at": "2026-12-21T08:01:00+00:00",
+      "media_id": "18156267577556836"
     }
   ],
   "preview": [
@@ -4843,7 +4855,8 @@
     "p-597",
     "p-245|Ekru",
     "p-577",
-    "p-390|Siyah"
+    "p-390|Siyah",
+    "p-403|Siyah"
   ],
   "story_skipped": {
     "p-238": {
@@ -4950,7 +4963,7 @@
     "p-182|Gri Melanj"
   ],
   "last_reels_day": "2026-12-20",
-  "last_story_slot": "2026-12-21T07",
+  "last_story_slot": "2026-12-21T08",
   "last_post_day": "2026-12-20",
   "codes": [
     [
