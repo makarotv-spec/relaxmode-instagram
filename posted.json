@@ -4474,6 +4474,18 @@
       "caption": "",
       "at": "2026-12-21T13:01:04+00:00",
       "media_id": "18136702522866712"
+    },
+    {
+      "type": "story",
+      "id": "4987",
+      "title": "Erkek Antrasit %100 Pamuk Patlı Penye Pijama Takımı - 2275R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4987-1797861684.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-antrasit-100-pamuk-patli-penye-p-4515-b.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-antrasit-100-pamuk-patli-penye-pijama-takimi-2275r",
+      "caption": "",
+      "at": "2026-12-21T14:01:26+00:00",
+      "media_id": "17878201368639124"
     }
   ],
   "preview": [
@@ -4613,7 +4625,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-21T07:00:56+00:00"
+      "at": "2026-12-21T14:00:59+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -4671,7 +4683,6 @@
         "/kadin-kirmizi-100-pamuk-patli-pijama-takimi-6510-4kr",
         "/kadin-klasik-esofman-alt-40172",
         "/kadin-koyu-lacivert-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90799r",
-        "/kadin-lacivert-waffle-gogus-cepli-uzunkol-pijama-takimi-8980-2r",
         "/kadin-lila-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
         "/kadin-mor-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
         "/kadin-pembe-waffle-uzunkol-cepli-bisiklet-yaka-pijama-takimi-8940-6r",
@@ -4687,7 +4698,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-21T07:00:56+00:00"
+      "at": "2026-12-21T14:00:59+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -4727,7 +4738,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-21T07:00:56+00:00"
+      "at": "2026-12-21T14:00:59+00:00"
     }
   },
   "categories": [
@@ -4934,14 +4945,10 @@
     "p-616",
     "p-590",
     "p-583",
-    "p-613"
+    "p-613",
+    "p-593"
   ],
   "story_skipped": {
-    "p-238": {
-      "reason": "uygun gorsel yok",
-      "title": "Erkek Patlı Pijama Takım",
-      "at": "2026-12-18T14:01:10+00:00"
-    },
     "p-232": {
       "reason": "uygun gorsel yok",
       "title": "Kadın V Yaka Pijama Takım",
@@ -5051,7 +5058,7 @@
     "p-182|Gri Melanj"
   ],
   "last_reels_day": "2026-12-20",
-  "last_story_slot": "2026-12-21T13",
+  "last_story_slot": "2026-12-21T14",
   "last_post_day": "2026-12-21",
   "codes": [
     [
