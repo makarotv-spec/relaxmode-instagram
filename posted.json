@@ -4498,6 +4498,18 @@
       "caption": "",
       "at": "2026-12-21T15:01:05+00:00",
       "media_id": "18103594280674928"
+    },
+    {
+      "type": "story",
+      "id": "5080",
+      "title": "Erkek Kahve İnterlok %100 Pamuk Patlı Pijama Takımı - 30314R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5080-1797868863.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-kahve-interlok-100-pamuk-patli-p-c721ea.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-kahve-interlok-100-pamuk-patli-pijama-takimi-30314r",
+      "caption": "",
+      "at": "2026-12-21T16:01:06+00:00",
+      "media_id": "18151267948575432"
     }
   ],
   "preview": [
@@ -4959,7 +4971,8 @@
     "p-583",
     "p-613",
     "p-593",
-    "p-396|Antrasit"
+    "p-396|Antrasit",
+    "p-615"
   ],
   "story_skipped": {
     "p-232": {
@@ -5006,6 +5019,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Keten Pantolon",
       "at": "2026-12-21T11:00:58+00:00"
+    },
+    "p-236": {
+      "reason": "uygun gorsel yok",
+      "title": "Erkek Gömlek Pijama",
+      "at": "2026-12-21T16:00:59+00:00"
     }
   },
   "last_opener": "Tatlı rüyalar burada başlar 💤",
@@ -5071,7 +5089,7 @@
     "p-182|Gri Melanj"
   ],
   "last_reels_day": "2026-12-20",
-  "last_story_slot": "2026-12-21T15",
+  "last_story_slot": "2026-12-21T16",
   "last_post_day": "2026-12-21",
   "codes": [
     [
