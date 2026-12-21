@@ -4377,6 +4377,18 @@
       "caption": "",
       "at": "2026-12-20T21:01:00+00:00",
       "media_id": "18113804981210252"
+    },
+    {
+      "type": "story",
+      "id": "3885",
+      "title": "Erkek İçi Polarlı Yağmurluk - R871R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3885-1797836475.jpg",
+      "category": "Erkek > Ceket",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-ici-polarli-yagmurluk-r871r--c3c9-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-ici-polarli-yagmurluk-r871r",
+      "caption": "",
+      "at": "2026-12-21T07:01:17+00:00",
+      "media_id": "18236643292328340"
     }
   ],
   "preview": [
@@ -4516,7 +4528,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-20T20:00:57+00:00"
+      "at": "2026-12-21T07:00:56+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -4590,7 +4602,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-20T20:00:57+00:00"
+      "at": "2026-12-21T07:00:56+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -4630,7 +4642,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-20T20:00:57+00:00"
+      "at": "2026-12-21T07:00:56+00:00"
     }
   },
   "categories": [
@@ -4830,7 +4842,8 @@
     "p-170|Lacivert",
     "p-597",
     "p-245|Ekru",
-    "p-577"
+    "p-577",
+    "p-390|Siyah"
   ],
   "story_skipped": {
     "p-238": {
@@ -4867,6 +4880,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın 2 İplik Eşofman Alt",
       "at": "2026-12-20T17:00:54+00:00"
+    },
+    "p-240": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Gömlek Gecelik",
+      "at": "2026-12-21T07:01:11+00:00"
     }
   },
   "last_opener": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
@@ -4932,7 +4950,7 @@
     "p-182|Gri Melanj"
   ],
   "last_reels_day": "2026-12-20",
-  "last_story_slot": "2026-12-20T21",
+  "last_story_slot": "2026-12-21T07",
   "last_post_day": "2026-12-20",
   "codes": [
     [
