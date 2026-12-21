@@ -4510,6 +4510,18 @@
       "caption": "",
       "at": "2026-12-21T16:01:06+00:00",
       "media_id": "18151267948575432"
+    },
+    {
+      "type": "story",
+      "id": "4875",
+      "title": "Erkek Lacivert Polo Yaka Pijama Takımı - DM26112R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4875-1797872467.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-lacivert-polo-yaka-pijama-takimi-7c225-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-lacivert-polo-yaka-pijama-takimi-dm26112r",
+      "caption": "",
+      "at": "2026-12-21T17:01:09+00:00",
+      "media_id": "18669029188024296"
     }
   ],
   "preview": [
@@ -4972,7 +4984,8 @@
     "p-613",
     "p-593",
     "p-396|Antrasit",
-    "p-615"
+    "p-615",
+    "p-568"
   ],
   "story_skipped": {
     "p-232": {
@@ -5089,7 +5102,7 @@
     "p-182|Gri Melanj"
   ],
   "last_reels_day": "2026-12-20",
-  "last_story_slot": "2026-12-21T16",
+  "last_story_slot": "2026-12-21T17",
   "last_post_day": "2026-12-21",
   "codes": [
     [
