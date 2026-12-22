@@ -4570,6 +4570,18 @@
       "caption": "",
       "at": "2026-12-21T21:01:20+00:00",
       "media_id": "18118775270337356"
+    },
+    {
+      "type": "story",
+      "id": "3844",
+      "title": "Kadın Ekose Gömlek Gecelik - 15227",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3844-1797922877.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-ekose-gomlek-gecelik-15227-ba05-c.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-ekose-gomlek-gecelik-15227",
+      "caption": "",
+      "at": "2026-12-22T07:01:19+00:00",
+      "media_id": "18141602183510196"
     }
   ],
   "preview": [
@@ -4709,7 +4721,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-21T20:00:59+00:00"
+      "at": "2026-12-22T07:00:58+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -4749,7 +4761,6 @@
         "/kadin-3-iplik-esofman-alti-40118-204",
         "/kadin-3-iplik-esofman-alti-40119-208",
         "/kadin-3-iplik-lastik-paca-esofman-alt-40160-293",
-        "/kadin-bej-bisiklet-yaka-penye-pijama-takimi-90792-1r",
         "/kadin-bej-spor-esofman-takimi-28095r",
         "/kadin-cimali-esofman-alt-40148-243",
         "/kadin-dantelli-viskon-pijama-takim-10762-222",
@@ -4782,7 +4793,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-21T20:00:59+00:00"
+      "at": "2026-12-22T07:00:58+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -4822,13 +4833,13 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-21T20:00:59+00:00"
+      "at": "2026-12-22T07:00:58+00:00"
     }
   },
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      83,
+      82,
       "site"
     ],
     [
@@ -4888,7 +4899,7 @@
     ],
     [
       "Kadın",
-      124,
+      123,
       "xml"
     ],
     [
@@ -4928,7 +4939,7 @@
     ],
     [
       "Kadın > Pijama Takım",
-      33,
+      32,
       "xml"
     ],
     [
@@ -5037,7 +5048,8 @@
     "p-182|Mavi",
     "p-182|Siyah",
     "p-229",
-    "p-566"
+    "p-566",
+    "p-387"
   ],
   "story_skipped": {
     "p-232": {
@@ -5159,7 +5171,7 @@
     "p-182|Gri Melanj"
   ],
   "last_reels_day": "2026-12-20",
-  "last_story_slot": "2026-12-21T21",
+  "last_story_slot": "2026-12-22T07",
   "last_post_day": "2026-12-21",
   "codes": [
     [
@@ -5305,10 +5317,6 @@
     [
       "1855-8R",
       "Kadın Bej %100 Pamuk İp Askılı Şortlu Pijama Takım"
-    ],
-    [
-      "90792-1R",
-      "Kadın Bej Bisiklet Yaka Penye Pijama Takımı"
     ],
     [
       "28095R",
