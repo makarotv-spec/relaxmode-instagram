@@ -4691,6 +4691,31 @@
       "caption": "",
       "at": "2026-12-22T15:01:04+00:00",
       "media_id": "18171049558492042"
+    },
+    {
+      "type": "story",
+      "id": "2849",
+      "title": "Kadın 3 İplik Eşofman Altı - 40119",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2849-1797955269.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40119-4ef7-a.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40119-208",
+      "caption": "",
+      "at": "2026-12-22T16:01:12+00:00",
+      "media_id": "17984187954154822"
+    },
+    {
+      "type": "reels",
+      "id": "5028,3954,4715,4913",
+      "title": "Kadın Gri Termal Bisiklet Yaka Pijama Takımı · Kadın Siyah/Leopar Pijama Takım · Kadın Bej %100 Pamuk İp Askılı Şortlu Pijama Takım · Kadın Ekru İnce Patlı Pijama Takımı",
+      "caption": "Günün favorileri sizlerle ✨\n\n1️⃣ Kadın Gri Termal Bisiklet Yaka Pijama Takımı – 2.650 TL yerine sepette 1.669,50 TL (Kod: 7900-7R)\n2️⃣ Kadın Siyah/Leopar Pijama Takım – 4.500 TL yerine sepette 1.709,10 TL (Kod: 28039R)\n3️⃣ Kadın Bej %100 Pamuk İp Askılı Şortlu Pijama Takım – 1.980 TL yerine 594 TL (Kod: 1855-8R)\n4️⃣ Kadın Ekru İnce Patlı Pijama Takımı – 2.600 TL yerine sepette 1.638 TL (Kod: 8816-11R)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nHangisi favoriniz? Numarasını yorumlara yazın 👇\n\n#relaxmode #reels #pijamatakım #kadınpijamatakım #kadınmodası",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1797955352.jpg",
+      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1797955352.mp4",
+      "category": "Kadın > Pijama Takım",
+      "link": "https://www.relaxmode.com.tr/kadin-gri-termal-bisiklet-yaka-pijama-takimi-7900-7r",
+      "style": "editoryal",
+      "at": "2026-12-22T16:02:35+00:00",
+      "media_id": "18139302490841788"
     }
   ],
   "preview": [
@@ -5007,7 +5032,7 @@
     ],
     [
       "Kadın",
-      123,
+      125,
       "xml"
     ],
     [
@@ -5047,7 +5072,7 @@
     ],
     [
       "Kadın > Pijama Takım",
-      32,
+      34,
       "xml"
     ],
     [
@@ -5165,7 +5190,8 @@
     "p-185|Lacivert",
     "p-598",
     "p-182|Bej",
-    "p-193"
+    "p-193",
+    "p-208"
   ],
   "story_skipped": {
     "p-293": {
@@ -5222,14 +5248,24 @@
       "reason": "uygun gorsel yok",
       "title": "Erkek Siyah Dokuma Pazen Apaj Yaka Pijama Takımı",
       "at": "2026-12-22T15:00:58+00:00"
+    },
+    "p-238": {
+      "reason": "uygun gorsel yok",
+      "title": "Erkek Patlı Pijama Takım",
+      "at": "2026-12-22T16:01:02+00:00"
+    },
+    "p-222": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın Dantelli Viskon Pijama Takım",
+      "at": "2026-12-22T16:01:04+00:00"
     }
   },
   "last_opener": "Kaçırılmayacak fiyat, vazgeçilmeyecek rahatlık 🔥",
-  "last_reels_style": "kolaj",
-  "last_reels_title": "RAHATLIK ZAMANI",
-  "last_reels_words": "YUMUŞAK.|ZAMANSIZ.|RAHAT.",
-  "last_reels_opener": "Bu haftanın en sevilenleri 🤍",
-  "last_reels_question": "Favorinizin numarasını yorumlara bırakın 👇",
+  "last_reels_style": "editoryal",
+  "last_reels_title": "STİL NOTLARI",
+  "last_reels_words": "KONFOR.|STİL.|SEN.",
+  "last_reels_opener": "Günün favorileri sizlerle ✨",
+  "last_reels_question": "Hangisi favoriniz? Numarasını yorumlara yazın 👇",
   "reels_skipped": {
     "p-294": {
       "reason": "net gorsel yok",
@@ -5250,6 +5286,11 @@
       "reason": "net gorsel yok",
       "title": "Kadın Havlu Elbise",
       "at": "2026-12-20T16:01:28+00:00"
+    },
+    "p-233": {
+      "reason": "net gorsel yok",
+      "title": "Kadın V Yaka Pijama Takım",
+      "at": "2026-12-22T16:01:29+00:00"
     }
   },
   "reels_posted": [
@@ -5284,10 +5325,14 @@
     "p-181|Siyah",
     "p-185|Lacivert",
     "p-204|Siyah",
-    "p-182|Gri Melanj"
+    "p-182|Gri Melanj",
+    "p-603",
+    "p-397",
+    "p-535",
+    "p-575"
   ],
-  "last_reels_day": "2026-12-20",
-  "last_story_slot": "2026-12-22T15",
+  "last_reels_day": "2026-12-22",
+  "last_story_slot": "2026-12-22T16",
   "last_post_day": "2026-12-22",
   "codes": [
     [
@@ -5425,6 +5470,10 @@
     [
       "27005R",
       "Kadın 3'Lü Takım"
+    ],
+    [
+      "90796R",
+      "Kadın Bej %100 Pamuk Bisiklet Yaka Penye Pijama Takımı"
     ],
     [
       "1855-8R",
@@ -5709,6 +5758,10 @@
     [
       "8940-6R",
       "Kadın Pembe Waffle Uzunkol Cepli Bisiklet Yaka Pijama Takımı"
+    ],
+    [
+      "90798R",
+      "Kadın Pudre %100 Pamuk Bisiklet Yaka Penye Pijama Takımı"
     ],
     [
       "D99786R",
