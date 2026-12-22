@@ -909,23 +909,56 @@ def ffmpeg_exe():
     return imageio_ffmpeg.get_ffmpeg_exe()
 
 
+def image_print(data):
+    """Gorselin kucuk gri parmak izi (ayni fotografin farkli boy/kopyalarini yakalar)."""
+    import io
+    Image = pil()[0]
+    return Image.open(io.BytesIO(data)).convert("L").resize((16, 16), Image.BILINEAR).tobytes()
+
+
+def same_image(a, b):
+    return sum(abs(x - y) for x, y in zip(a, b)) / len(a) < 4
+
+
 def sharp_sources(p, n=2):
-    """Bulanik olmayacak kadar buyuk ilk n kaynak gorsel."""
-    need, out = min_width(), []
+    """Bulanik olmayacak kadar buyuk, birbirinden FARKLI ilk n kaynak gorsel."""
+    need, out, names, prints = min_width(), [], set(), []
     for img in candidate_images(p, limit=8):
+        if hires(img) in names:                      # ayni dosyanin diger boyu
+            continue
         size = source_size(img)
-        if size and size[0] >= need and img not in out:
-            out.append(img)
-            if len(out) >= n:
-                break
+        if not size or size[0] < need:
+            continue
+        try:
+            fp = image_print(http_get(img, timeout=60))
+        except Exception:
+            continue
+        names.add(hires(img))
+        if any(same_image(fp, other) for other in prints):
+            continue
+        prints.append(fp)
+        out.append(img)
+        if len(out) >= n:
+            break
     return out
+
+
+def is_studio(src):
+    """Duz beyaz fonlu urun cekimi mi? (ust koselere bakar)"""
+    import io
+    Image = pil()[0]
+    try:
+        img = Image.open(io.BytesIO(http_get(src, timeout=60))).convert("L").resize((40, 60))
+    except Exception:
+        return False
+    return all(img.getpixel((x, y)) > 240 for x in (0, 1, 38, 39) for y in (0, 1, 2, 3))
 
 
 def load_frame_image(src):
     """Kaynagi 1080x1920 (9:16) doldurulmus RGB goruntuye cevirir (wsrv akilli kirpma, olmazsa yerel kirpma)."""
     import io
     Image, _, _, ImageOps = pil()
-    for url in (wsrv(src, RW, RH, "cover"), src):
+    for url in (wsrv(src, RW, RH, "contain" if is_studio(src) else "cover"), src):
         try:
             img = upright(Image.open(io.BytesIO(http_get(url, timeout=60)))).convert("RGB")
             if img.size != (RW, RH):
@@ -1235,7 +1268,7 @@ def build_sinematik(c):
     Image, ImageOps, ImageEnhance, ImageFilter = c["Image"], c["ImageOps"], c["ImageEnhance"], c["ImageFilter"]
     shots, firsts, brand, vig = c["shots"], c["firsts"], c["brand"], c["vig"]
     segs = []
-    base0 = ImageEnhance.Brightness(shots[0][0]).enhance(0.55)
+    base0 = ImageEnhance.Brightness(shots[-1][0]).enhance(0.55)
 
     def intro(t):
         fr = motion(base0, t, "zout", 0.14)
@@ -1316,7 +1349,7 @@ def build_editoryal(c):
 
         def page(t, img=img, p=p, i=i, mv=mv):
             fr = Image.new("RGB", (RW, RH), paper)
-            inner = motion(img, t, mv, 0.08).resize((FW, FH), Image.BILINEAR)
+            inner = c["ImageOps"].fit(motion(img, t, mv, 0.08), (FW, FH), Image.BILINEAR, centering=(0.5, 0.4))
             fr.paste(inner, (fx, fy))
             d = ImageDraw.Draw(fr)
             d.rectangle((fx - 2, fy - 2, fx + FW + 1, fy + FH + 1), outline=ink, width=2)
@@ -1378,7 +1411,7 @@ def build_kolaj(c):
     shots, firsts, brand = c["shots"], c["firsts"], c["brand"]
     segs = []
     HH = (RH - 10) // 2
-    base0 = shots[0][0]
+    base0 = shots[-1][0]
 
     def intro(t):
         fr = Image.new("RGB", (RW, RH), (255, 255, 255))
@@ -1393,7 +1426,7 @@ def build_kolaj(c):
     pairs = [shots[i:i + 2] for i in range(0, len(shots), 2)]
     for j, pr in enumerate(pairs):
         if len(pr) == 1:
-            pr = pr + [firsts[j % len(firsts)]]
+            pr = pr + [next((x for x in firsts if x[0] is not pr[0][0]), pr[0])]
         (a_img, _), (b_img, _) = pr[0], pr[1]
 
         def split(t, a_img=a_img, b_img=b_img, j=j):
@@ -1959,13 +1992,27 @@ def active_skips(state, key):
     return out
 
 
+SUMMER_WORDS = ("şort", "askılı", "kapri", "bermuda", "kısa kol", "sıfır kol", "kolsuz", "atlet", "mayo", "bikini", "plaj")
+WINTER_WORDS = ("termal", "polar", "peluş", "welsoft", "kadife", "mont", "kaban", "kazak", "3 iplik", "içi tüylü")
+
+
+def off_season(p, month=None):
+    """Ekim-Mart arasi yazlik, Mayis-Eylul arasi kislik urun. Panelden SEASON_FILTER=0 ile kapatilir."""
+    if env("SEASON_FILTER", "1") == "0":
+        return False
+    month = month or now_tr().month
+    words = SUMMER_WORDS if month >= 10 or month <= 3 else WINTER_WORDS if 5 <= month <= 9 else ()
+    text = " " + tr_lower(p.get("title", "") + " " + " ".join(cat_parts(p)))
+    return any(" " + w in text for w in words)
+
+
 def pick_candidates(products, state, mode, refill=False):
     """Her urun grubundan (bedenler/renkler) tek temsilci; stokta; paylasilmamis;
     secili kategorilerde. Once indirimdekiler, sonra digerleri; rastgele sira."""
     k = KEYS[mode]
     groups = {}
     for p in products:
-        if in_stock(p):
+        if in_stock(p) and (selected_codes(mode) or not off_season(p)):
             groups.setdefault(group_key(p), p)
     codes = selected_codes(mode)
     if codes:
