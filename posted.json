@@ -4582,6 +4582,18 @@
       "caption": "",
       "at": "2026-12-22T07:01:19+00:00",
       "media_id": "18141602183510196"
+    },
+    {
+      "type": "story",
+      "id": "5093",
+      "title": "Erkek Turuncu %100 Pamuk Patlı Penye Pijama Takımı - 30303R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5093-1797926464.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-turuncu-100-pamuk-patli-penye-pi-ff5b-4.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-turuncu-100-pamuk-patli-penye-pijama-takimi-30303r",
+      "caption": "",
+      "at": "2026-12-22T08:01:08+00:00",
+      "media_id": "18125556172988429"
     }
   ],
   "preview": [
@@ -5049,7 +5061,8 @@
     "p-182|Siyah",
     "p-229",
     "p-566",
-    "p-387"
+    "p-387",
+    "p-618"
   ],
   "story_skipped": {
     "p-232": {
@@ -5171,7 +5184,7 @@
     "p-182|Gri Melanj"
   ],
   "last_reels_day": "2026-12-20",
-  "last_story_slot": "2026-12-22T07",
+  "last_story_slot": "2026-12-22T08",
   "last_post_day": "2026-12-21",
   "codes": [
     [
