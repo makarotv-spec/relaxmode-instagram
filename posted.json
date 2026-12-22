@@ -4606,6 +4606,18 @@
       "caption": "",
       "at": "2026-12-22T09:01:04+00:00",
       "media_id": "18295592449289157"
+    },
+    {
+      "type": "story",
+      "id": "5057",
+      "title": "Erkek Yeşil %100 Pamuk Patlı Penye Pijama Takımı - 65146-2R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5057-1797933661.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-yesil-100-pamuk-patli-penye-pija--31407.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-yesil-100-pamuk-patli-penye-pijama-takimi-65146-2r",
+      "caption": "",
+      "at": "2026-12-22T10:01:04+00:00",
+      "media_id": "18146759494618986"
     }
   ],
   "preview": [
@@ -4863,7 +4875,7 @@
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      82,
+      81,
       "site"
     ],
     [
@@ -4888,7 +4900,7 @@
     ],
     [
       "Erkek",
-      33,
+      32,
       "xml"
     ],
     [
@@ -4908,7 +4920,7 @@
     ],
     [
       "Erkek > Pijama Takımı",
-      26,
+      25,
       "xml"
     ],
     [
@@ -5075,7 +5087,8 @@
     "p-566",
     "p-387",
     "p-618",
-    "p-589"
+    "p-589",
+    "p-610"
   ],
   "story_skipped": {
     "p-232": {
@@ -5132,6 +5145,11 @@
       "reason": "uygun gorsel yok",
       "title": "Kadın Havlu Elbise",
       "at": "2026-12-21T20:01:14+00:00"
+    },
+    "p-294": {
+      "reason": "uygun gorsel yok",
+      "title": "Kadın 3 İplik Eşofman Alt",
+      "at": "2026-12-22T10:00:57+00:00"
     }
   },
   "last_opener": "Tatlı rüyalar burada başlar 💤",
@@ -5197,7 +5215,7 @@
     "p-182|Gri Melanj"
   ],
   "last_reels_day": "2026-12-20",
-  "last_story_slot": "2026-12-22T09",
+  "last_story_slot": "2026-12-22T10",
   "last_post_day": "2026-12-21",
   "codes": [
     [
@@ -5295,10 +5313,6 @@
     [
       "65146-2R",
       "Erkek Yeşil %100 Pamuk Patlı Penye Pijama Takımı"
-    ],
-    [
-      "6510-3ER",
-      "Erkek Yeşil %100 Pamuk Patlı Pijama Takımı"
     ],
     [
       "R871R",
