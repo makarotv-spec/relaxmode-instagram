@@ -4800,6 +4800,18 @@
       "caption": "",
       "at": "2026-12-23T08:00:59+00:00",
       "media_id": "18131002915931852"
+    },
+    {
+      "type": "story",
+      "id": "4108",
+      "title": "Kadın Gri/Bej Ceket- 1900R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4108-1798016469.jpg",
+      "category": "Kadın > Ceket",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-gribej-ceket-1900r--8b7b-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-gribej-ceket-1900r",
+      "caption": "",
+      "at": "2026-12-23T09:01:13+00:00",
+      "media_id": "18506741944106985"
     }
   ],
   "preview": [
@@ -5284,7 +5296,8 @@
     "p-204|Siyah",
     "p-232",
     "p-619",
-    "p-570"
+    "p-570",
+    "p-420"
   ],
   "story_skipped": {
     "p-293": {
@@ -5425,7 +5438,7 @@
     "p-575"
   ],
   "last_reels_day": "2026-12-22",
-  "last_story_slot": "2026-12-23T08",
+  "last_story_slot": "2026-12-23T09",
   "last_post_day": "2026-12-22",
   "codes": [
     [
