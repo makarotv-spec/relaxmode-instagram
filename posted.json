@@ -4776,6 +4776,18 @@
       "caption": "",
       "at": "2026-12-22T21:01:03+00:00",
       "media_id": "18657201001020330"
+    },
+    {
+      "type": "story",
+      "id": "5096",
+      "title": "Kadın Pudra %100 Pamuk Bisiklet Yaka Penye Pijama Takımı - 90798R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5096-1798009275.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-pudre-100-pamuk-bisiklet-yaka-pe-7aeb2b.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-pudra-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90798r",
+      "caption": "",
+      "at": "2026-12-23T07:01:18+00:00",
+      "media_id": "18149742511514406"
     }
   ],
   "preview": [
@@ -4915,7 +4927,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-22T20:03:44+00:00"
+      "at": "2026-12-23T07:00:58+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -4976,7 +4988,7 @@
         "/kadin-mor-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
         "/kadin-pembe-waffle-uzunkol-cepli-bisiklet-yaka-pijama-takimi-8940-6r",
         "/kadin-penye-gomlek-gecelik-15160-180",
-        "/kadin-pudre-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90798r",
+        "/kadin-pudra-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90798r",
         "/kadin-retro-suet-kahverengi-oversize-ceket-d99786r",
         "/kadin-siyah-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90800r",
         "/kadin-siyah-ince-bisiklet-yaka-pijama-takimi-11121989",
@@ -4988,7 +5000,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-22T20:03:44+00:00"
+      "at": "2026-12-23T07:00:58+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -5028,13 +5040,13 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-22T20:03:44+00:00"
+      "at": "2026-12-23T07:00:58+00:00"
     }
   },
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      82,
+      83,
       "site"
     ],
     [
@@ -5258,7 +5270,8 @@
     "p-596",
     "p-181|Lacivert",
     "p-204|Siyah",
-    "p-232"
+    "p-232",
+    "p-619"
   ],
   "story_skipped": {
     "p-293": {
@@ -5399,7 +5412,7 @@
     "p-575"
   ],
   "last_reels_day": "2026-12-22",
-  "last_story_slot": "2026-12-22T21",
+  "last_story_slot": "2026-12-23T07",
   "last_post_day": "2026-12-22",
   "codes": [
     [
