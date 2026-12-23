@@ -4885,6 +4885,18 @@
       "caption": "",
       "at": "2026-12-23T14:00:21+00:00",
       "media_id": "17983811961157267"
+    },
+    {
+      "type": "story",
+      "id": "2961",
+      "title": "Kadın V Yaka Pijama Takımı - 10773",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2961-1798038063.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-v-yaka-pijama-takimi-10773-dd9-4a.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-v-yaka-pijama-takimi-10773-230",
+      "caption": "",
+      "at": "2026-12-23T15:01:06+00:00",
+      "media_id": "18119443154154555"
     }
   ],
   "preview": [
@@ -5375,7 +5387,8 @@
     "p-226",
     "p-293",
     "p-595",
-    "p-290"
+    "p-290",
+    "p-230"
   ],
   "story_skipped": {
     "p-214": {
@@ -5501,7 +5514,7 @@
     "p-575"
   ],
   "last_reels_day": "2026-12-22",
-  "last_story_slot": "2026-12-23T14",
+  "last_story_slot": "2026-12-23T15",
   "last_post_day": "2026-12-23",
   "codes": [
     [
