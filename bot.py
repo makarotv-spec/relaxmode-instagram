@@ -186,6 +186,12 @@ def parse_feed(xml_bytes):
         g = p.get("item_group_id") or p["id"]
         if p.get("variant_color") and len(colors.get(g, ())) > 1:
             p["color_label"] = tr_title(p["variant_color"])
+    # Ustu cizili fiyat / indirim yuzdesi gosterilmez: yalnizca satis fiyati kalir.
+    if env("SHOW_OLD_PRICE", "0") != "1":
+        for p in products:
+            price, sale = parse_price(p.get("price")), parse_price(p.get("sale_price"))
+            if price and sale and sale < price:
+                p["price"], p["sale_price"] = p["sale_price"], ""
     return products
 
 
