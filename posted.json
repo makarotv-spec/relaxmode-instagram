@@ -4873,6 +4873,18 @@
       "caption": "",
       "at": "2026-12-23T13:01:04+00:00",
       "media_id": "18111389180459641"
+    },
+    {
+      "type": "story",
+      "id": "3356",
+      "title": "Kadın Havlu Elbise - 45597",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3356-1798034418.jpg",
+      "category": "Kadın > Elbise",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-havlu-elbise-45597--4a92-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-havlu-elbise-45597-290",
+      "caption": "",
+      "at": "2026-12-23T14:00:21+00:00",
+      "media_id": "17983811961157267"
     }
   ],
   "preview": [
@@ -5012,7 +5024,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-23T07:00:58+00:00"
+      "at": "2026-12-23T14:00:00+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -5085,7 +5097,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-23T07:00:58+00:00"
+      "at": "2026-12-23T14:00:00+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -5125,7 +5137,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-23T07:00:58+00:00"
+      "at": "2026-12-23T14:00:00+00:00"
     }
   },
   "categories": [
@@ -5362,7 +5374,8 @@
     "p-614",
     "p-226",
     "p-293",
-    "p-595"
+    "p-595",
+    "p-290"
   ],
   "story_skipped": {
     "p-214": {
@@ -5488,7 +5501,7 @@
     "p-575"
   ],
   "last_reels_day": "2026-12-22",
-  "last_story_slot": "2026-12-23T13",
+  "last_story_slot": "2026-12-23T14",
   "last_post_day": "2026-12-23",
   "codes": [
     [
