@@ -5054,6 +5054,18 @@
       "caption": "",
       "at": "2026-12-24T12:01:02+00:00",
       "media_id": "18114662117191212"
+    },
+    {
+      "type": "story",
+      "id": "4925",
+      "title": "Erkek Kırmızı %100 Pamuk Patlı Pijama Takımı - 6510-4ER",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4925-1798117260.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-kirmizi-100-pamuk-patli-pijama-t-f6f777.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-kirmizi-100-pamuk-patli-pijama-takimi-6510-4er",
+      "caption": "",
+      "at": "2026-12-24T13:01:03+00:00",
+      "media_id": "18166630930577501"
     }
   ],
   "preview": [
@@ -5312,7 +5324,7 @@
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      83,
+      82,
       "site"
     ],
     [
@@ -5372,7 +5384,7 @@
     ],
     [
       "Kadın",
-      125,
+      124,
       "xml"
     ],
     [
@@ -5412,7 +5424,7 @@
     ],
     [
       "Kadın > Pijama Takım",
-      34,
+      33,
       "xml"
     ],
     [
@@ -5468,7 +5480,8 @@
     "p-572",
     "p-587",
     "p-230",
-    "p-575"
+    "p-575",
+    "p-578"
   ],
   "story_skipped": {
     "p-236": {
@@ -5574,7 +5587,7 @@
     "p-575"
   ],
   "last_reels_day": "2026-12-22",
-  "last_story_slot": "2026-12-24T12",
+  "last_story_slot": "2026-12-24T13",
   "last_post_day": "2026-12-24",
   "codes": [
     [
@@ -5940,10 +5953,6 @@
     [
       "40172",
       "Kadın Klasik Eşofman Alt"
-    ],
-    [
-      "90799R",
-      "Kadın Koyu Lacivert %100 Pamuk Bisiklet Yaka Penye Pijama Takımı"
     ],
     [
       "26028R",
