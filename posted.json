@@ -23,7 +23,8 @@
     "p-573",
     "p-584",
     "p-183",
-    "p-403|Lacivert"
+    "p-403|Lacivert",
+    "p-577"
   ],
   "skipped": {},
   "history": [
@@ -5017,6 +5018,30 @@
       "caption": "",
       "at": "2026-12-24T10:01:16+00:00",
       "media_id": "18118787189131513"
+    },
+    {
+      "type": "story",
+      "id": "2961",
+      "title": "Kadın V Yaka Pijama Takımı - 10773",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2961-1798110063.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-v-yaka-pijama-takimi-10773-dd9-4a.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-v-yaka-pijama-takimi-10773-230",
+      "caption": "",
+      "at": "2026-12-24T11:01:06+00:00",
+      "media_id": "18110718062550489"
+    },
+    {
+      "type": "post",
+      "id": "4921",
+      "title": "Kadın Kırmızı %100 Pamuk Patlı Pijama Takımı - 6510-4KR",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kirmizi-100-pamuk-patli-pijama-t--edbc-.jpeg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kirmizi-100-pamuk-patli-pijama-t--edbc-.jpeg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/kadin-kirmizi-100-pamuk-patli-pijama-takimi-6510-4kr",
+      "caption": "Tatlı rüyalar burada başlar 💤\n\n✨ Kadın Kırmızı %100 Pamuk Patlı Pijama Takımı\n💰 2.275 TL\n🛒 Sepette ek %10 indirimle 2.047,50 TL\n🧵 Ürün Kumaş Özelliği: %100 PAMUK\n🏷️ Ürün kodu: 6510-4KR\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #pijamatakım #kadınpijamatakım #kadınmodası",
+      "at": "2026-12-24T11:01:19+00:00",
+      "media_id": "17981494731178272"
     }
   ],
   "preview": [
@@ -5429,14 +5454,10 @@
     "p-397",
     "p-566",
     "p-572",
-    "p-587"
+    "p-587",
+    "p-230"
   ],
   "story_skipped": {
-    "p-200": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Keten Pantolon",
-      "at": "2026-12-21T11:00:58+00:00"
-    },
     "p-236": {
       "reason": "uygun gorsel yok",
       "title": "Erkek Gömlek Pijama",
@@ -5468,7 +5489,7 @@
       "at": "2026-12-22T16:01:04+00:00"
     }
   },
-  "last_opener": "Hareket özgürlüğü sizde 💪",
+  "last_opener": "Tatlı rüyalar burada başlar 💤",
   "last_reels_style": "editoryal",
   "last_reels_title": "STİL NOTLARI",
   "last_reels_words": "KONFOR.|STİL.|SEN.",
@@ -5540,8 +5561,8 @@
     "p-575"
   ],
   "last_reels_day": "2026-12-22",
-  "last_story_slot": "2026-12-24T10",
-  "last_post_day": "2026-12-23",
+  "last_story_slot": "2026-12-24T11",
+  "last_post_day": "2026-12-24",
   "codes": [
     [
       "27011R",
