@@ -5090,6 +5090,18 @@
       "caption": "",
       "at": "2026-12-24T15:01:19+00:00",
       "media_id": "18123106415585038"
+    },
+    {
+      "type": "story",
+      "id": "2849",
+      "title": "Kadın 3 İplik Eşofman Altı - 40119",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2849-1798128059.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40119-8faf-3.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40119-208",
+      "caption": "",
+      "at": "2026-12-24T16:01:03+00:00",
+      "media_id": "17996337314862151"
     }
   ],
   "preview": [
@@ -5506,7 +5518,8 @@
     "p-575",
     "p-578",
     "p-589",
-    "p-243"
+    "p-243",
+    "p-208"
   ],
   "story_skipped": {
     "p-236": {
@@ -5541,32 +5554,12 @@
     }
   },
   "last_opener": "Tatlı rüyalar burada başlar 💤",
-  "last_reels_style": "editoryal",
-  "last_reels_title": "STİL NOTLARI",
-  "last_reels_words": "KONFOR.|STİL.|SEN.",
-  "last_reels_opener": "Günün favorileri sizlerle ✨",
-  "last_reels_question": "Hangisi favoriniz? Numarasını yorumlara yazın 👇",
+  "last_reels_style": "kolaj",
+  "last_reels_title": "SEZONUN SEÇKİSİ",
+  "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
+  "last_reels_opener": "Yeni favorinizi seçin 💫",
+  "last_reels_question": "Hangisini dolabınıza eklerdiniz? Yorumlara yazın 💬",
   "reels_skipped": {
-    "p-294": {
-      "reason": "net gorsel yok",
-      "title": "Kadın 3 İplik Eşofman Alt",
-      "at": "2026-12-20T16:01:20+00:00"
-    },
-    "p-232": {
-      "reason": "net gorsel yok",
-      "title": "Kadın V Yaka Pijama Takım",
-      "at": "2026-12-20T16:01:23+00:00"
-    },
-    "p-214": {
-      "reason": "net gorsel yok",
-      "title": "Kadın 2 İplik Eşofman Alt",
-      "at": "2026-12-20T16:01:25+00:00"
-    },
-    "p-290": {
-      "reason": "net gorsel yok",
-      "title": "Kadın Havlu Elbise",
-      "at": "2026-12-20T16:01:28+00:00"
-    },
     "p-233": {
       "reason": "net gorsel yok",
       "title": "Kadın V Yaka Pijama Takım",
@@ -5587,9 +5580,6 @@
     "p-507",
     "p-595",
     "p-387",
-    "p-369",
-    "p-229",
-    "p-180",
     "p-181|Yeşil",
     "p-439",
     "p-396|Antrasit",
@@ -5612,7 +5602,7 @@
     "p-575"
   ],
   "last_reels_day": "2026-12-22",
-  "last_story_slot": "2026-12-24T15",
+  "last_story_slot": "2026-12-24T16",
   "last_post_day": "2026-12-24",
   "codes": [
     [
@@ -6167,5 +6157,10 @@
       "M2831R",
       "İnce Askılı Mayo Bej"
     ]
-  ]
+  ],
+  "last_error": {
+    "at": "2026-12-24T16:02:22+00:00",
+    "mode": "reels",
+    "message": "REELS hatasi: Video yuklenemedi (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  }
 }
