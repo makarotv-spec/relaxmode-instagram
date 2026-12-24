@@ -5066,6 +5066,18 @@
       "caption": "",
       "at": "2026-12-24T13:01:03+00:00",
       "media_id": "18166630930577501"
+    },
+    {
+      "type": "story",
+      "id": "4971",
+      "title": "Erkek Yeşil Penye %100 Pamuk Patlı Pijama Takımı - 2283R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4971-1798120869.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Ferkek-yesil-penye-100-pamuk-patli-pija-bc26dc.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-yesil-penye-100-pamuk-patli-pijama-takimi-2283r",
+      "caption": "",
+      "at": "2026-12-24T14:01:12+00:00",
+      "media_id": "18148052545722275"
     }
   ],
   "preview": [
@@ -5205,7 +5217,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-24T07:01:00+00:00"
+      "at": "2026-12-24T14:00:54+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -5261,7 +5273,6 @@
         "/kadin-kargo-cep-esofman-alt-40147-242",
         "/kadin-kirmizi-100-pamuk-patli-pijama-takimi-6510-4kr",
         "/kadin-klasik-esofman-alt-40172",
-        "/kadin-koyu-lacivert-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90799r",
         "/kadin-lila-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
         "/kadin-mor-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
         "/kadin-pembe-waffle-uzunkol-cepli-bisiklet-yaka-pijama-takimi-8940-6r",
@@ -5278,7 +5289,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-24T07:01:00+00:00"
+      "at": "2026-12-24T14:00:54+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -5318,7 +5329,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-24T07:01:00+00:00"
+      "at": "2026-12-24T14:00:54+00:00"
     }
   },
   "categories": [
@@ -5481,7 +5492,8 @@
     "p-587",
     "p-230",
     "p-575",
-    "p-578"
+    "p-578",
+    "p-589"
   ],
   "story_skipped": {
     "p-236": {
@@ -5587,7 +5599,7 @@
     "p-575"
   ],
   "last_reels_day": "2026-12-22",
-  "last_story_slot": "2026-12-24T13",
+  "last_story_slot": "2026-12-24T14",
   "last_post_day": "2026-12-24",
   "codes": [
     [
