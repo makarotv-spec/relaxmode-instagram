@@ -5163,6 +5163,18 @@
       "caption": "",
       "at": "2026-12-24T20:01:21+00:00",
       "media_id": "18092498852307430"
+    },
+    {
+      "type": "story",
+      "id": "5005",
+      "title": "Erkek Gri %100 Pamuk Patlı Penye Pijama Takımı - 30304R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5005-1798146053.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-gri-100-pamuk-patli-penye-pijama--8ab4-.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-gri-100-pamuk-patli-penye-pijama-takimi-30304r",
+      "caption": "",
+      "at": "2026-12-24T21:00:56+00:00",
+      "media_id": "18011172123007982"
     }
   ],
   "preview": [
@@ -5584,14 +5596,10 @@
     "p-180",
     "p-214",
     "p-403|Lacivert",
-    "p-388|Siyah"
+    "p-388|Siyah",
+    "p-597"
   ],
   "story_skipped": {
-    "p-192": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Havlu Elbise",
-      "at": "2026-12-21T20:01:14+00:00"
-    },
     "p-294": {
       "reason": "uygun gorsel yok",
       "title": "Kadın 3 İplik Eşofman Alt",
@@ -5665,7 +5673,7 @@
     "p-369"
   ],
   "last_reels_day": "2026-12-24",
-  "last_story_slot": "2026-12-24T20",
+  "last_story_slot": "2026-12-24T21",
   "last_post_day": "2026-12-24",
   "codes": [
     [
