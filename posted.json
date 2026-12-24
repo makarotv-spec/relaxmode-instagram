@@ -4969,6 +4969,18 @@
       "caption": "",
       "at": "2026-12-23T21:01:02+00:00",
       "media_id": "17925602718466280"
+    },
+    {
+      "type": "story",
+      "id": "3954",
+      "title": "Kadın Siyah/Leopar Pijama Takım - 28039R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3954-1798095679.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-siyahleopar-pijama-takim-28039r-d276d6.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-siyahleopar-pijama-takim-28039r",
+      "caption": "",
+      "at": "2026-12-24T07:01:23+00:00",
+      "media_id": "17974608429237202"
     }
   ],
   "preview": [
@@ -5108,7 +5120,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-23T20:00:50+00:00"
+      "at": "2026-12-24T07:01:00+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -5181,7 +5193,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-23T20:00:50+00:00"
+      "at": "2026-12-24T07:01:00+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -5221,7 +5233,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-23T20:00:50+00:00"
+      "at": "2026-12-24T07:01:00+00:00"
     }
   },
   "categories": [
@@ -5377,14 +5389,10 @@
     "p-581",
     "p-569",
     "p-182|Lacivert",
-    "p-387"
+    "p-387",
+    "p-397"
   ],
   "story_skipped": {
-    "p-240": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Gömlek Gecelik",
-      "at": "2026-12-21T07:01:11+00:00"
-    },
     "p-239": {
       "reason": "uygun gorsel yok",
       "title": "Kadın Gömlek Gecelik",
@@ -5498,7 +5506,7 @@
     "p-575"
   ],
   "last_reels_day": "2026-12-22",
-  "last_story_slot": "2026-12-23T21",
+  "last_story_slot": "2026-12-24T07",
   "last_post_day": "2026-12-23",
   "codes": [
     [
