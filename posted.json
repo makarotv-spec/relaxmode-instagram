@@ -4993,6 +4993,18 @@
       "caption": "",
       "at": "2026-12-24T08:01:11+00:00",
       "media_id": "18121472167837828"
+    },
+    {
+      "type": "story",
+      "id": "4900",
+      "title": "Erkek Haki Midi Yaka Ara Biyeli Pijama Takımı - KG26611R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4900-1798102875.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-haki-midi-yaka-ara-biyeli-pijama-79f5d2.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-haki-midi-yaka-ara-biyeli-pijama-takimi-kg26611r",
+      "caption": "",
+      "at": "2026-12-24T09:01:18+00:00",
+      "media_id": "18110901665376137"
     }
   ],
   "preview": [
@@ -5403,7 +5415,8 @@
     "p-182|Lacivert",
     "p-387",
     "p-397",
-    "p-566"
+    "p-566",
+    "p-572"
   ],
   "story_skipped": {
     "p-239": {
@@ -5519,7 +5532,7 @@
     "p-575"
   ],
   "last_reels_day": "2026-12-22",
-  "last_story_slot": "2026-12-24T08",
+  "last_story_slot": "2026-12-24T09",
   "last_post_day": "2026-12-23",
   "codes": [
     [
