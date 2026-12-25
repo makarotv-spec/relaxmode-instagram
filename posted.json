@@ -5308,6 +5308,18 @@
       "caption": "",
       "at": "2026-12-25T15:01:02+00:00",
       "media_id": "18164762143513565"
+    },
+    {
+      "type": "story",
+      "id": "4080",
+      "title": "Kadın Kahverengi Tokalı Pantolon - 200R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4080-1798214457.jpg",
+      "category": "Kadın > Pantolon",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kahverengi-tokali-pantolon-200r-318f80.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-kahverengi-tokali-pantolon-200r",
+      "caption": "",
+      "at": "2026-12-25T16:00:59+00:00",
+      "media_id": "18125899436003461"
     }
   ],
   "preview": [
@@ -5741,14 +5753,10 @@
     "p-294",
     "p-245|Ekru",
     "p-605",
-    "p-240"
+    "p-240",
+    "p-413"
   ],
   "story_skipped": {
-    "p-574": {
-      "reason": "uygun gorsel yok",
-      "title": "Erkek Siyah Dokuma Pazen Apaj Yaka Pijama Takımı",
-      "at": "2026-12-22T15:00:58+00:00"
-    },
     "p-238": {
       "reason": "uygun gorsel yok",
       "title": "Erkek Patlı Pijama Takım",
@@ -5812,7 +5820,7 @@
     "p-369"
   ],
   "last_reels_day": "2026-12-24",
-  "last_story_slot": "2026-12-25T15",
+  "last_story_slot": "2026-12-25T16",
   "last_post_day": "2026-12-25",
   "codes": [
     [
