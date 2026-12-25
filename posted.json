@@ -5296,6 +5296,18 @@
       "caption": "",
       "at": "2026-12-25T14:01:14+00:00",
       "media_id": "17963100909317322"
+    },
+    {
+      "type": "story",
+      "id": "3000",
+      "title": "Kadın Gömlek Gecelik - 15228",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3000-1798210859.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-gomlek-gecelik-15228-5d-bd1.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-gomlek-gecelik-15228-240",
+      "caption": "",
+      "at": "2026-12-25T15:01:02+00:00",
+      "media_id": "18164762143513565"
     }
   ],
   "preview": [
@@ -5728,7 +5740,8 @@
     "p-183",
     "p-294",
     "p-245|Ekru",
-    "p-605"
+    "p-605",
+    "p-240"
   ],
   "story_skipped": {
     "p-574": {
@@ -5799,7 +5812,7 @@
     "p-369"
   ],
   "last_reels_day": "2026-12-24",
-  "last_story_slot": "2026-12-25T14",
+  "last_story_slot": "2026-12-25T15",
   "last_post_day": "2026-12-25",
   "codes": [
     [
