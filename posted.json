@@ -5320,6 +5320,18 @@
       "caption": "",
       "at": "2026-12-25T16:00:59+00:00",
       "media_id": "18125899436003461"
+    },
+    {
+      "type": "story",
+      "id": "3049",
+      "title": "Kadın Dar Paça Eşofman Alt - 40149",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3049-1798218057.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-dar-paca-esofman-alt-40149-e7-987.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-dar-paca-esofman-alt-40149-244",
+      "caption": "",
+      "at": "2026-12-25T17:01:01+00:00",
+      "media_id": "17956335126395344"
     }
   ],
   "preview": [
@@ -5754,20 +5766,10 @@
     "p-245|Ekru",
     "p-605",
     "p-240",
-    "p-413"
+    "p-413",
+    "p-244"
   ],
-  "story_skipped": {
-    "p-238": {
-      "reason": "uygun gorsel yok",
-      "title": "Erkek Patlı Pijama Takım",
-      "at": "2026-12-22T16:01:02+00:00"
-    },
-    "p-222": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın Dantelli Viskon Pijama Takım",
-      "at": "2026-12-22T16:01:04+00:00"
-    }
-  },
+  "story_skipped": {},
   "last_opener": "Spordan sokağa, gün boyu konfor 👟",
   "last_reels_style": "editoryal",
   "last_reels_title": "YENİ FAVORİLERİN",
@@ -5820,7 +5822,7 @@
     "p-369"
   ],
   "last_reels_day": "2026-12-24",
-  "last_story_slot": "2026-12-25T16",
+  "last_story_slot": "2026-12-25T17",
   "last_post_day": "2026-12-25",
   "codes": [
     [
