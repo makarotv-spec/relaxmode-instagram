@@ -24,7 +24,8 @@
     "p-584",
     "p-183",
     "p-403|Lacivert",
-    "p-577"
+    "p-577",
+    "p-181|Yeşil"
   ],
   "skipped": {},
   "history": [
@@ -5235,6 +5236,30 @@
       "caption": "",
       "at": "2026-12-25T10:01:00+00:00",
       "media_id": "17921900856663907"
+    },
+    {
+      "type": "story",
+      "id": "2605",
+      "title": "Erkek 3 İplik  Eşofman Altı - 40071",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2605-1798196457.jpg",
+      "category": "Erkek > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-3-iplik-esofman-alti-40071-4-af2e.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-3-iplik-esofman-alti-40071-183",
+      "caption": "",
+      "at": "2026-12-25T11:00:59+00:00",
+      "media_id": "18091888703314804"
+    },
+    {
+      "type": "post",
+      "id": "2559",
+      "title": "Kadın 3 İplik %100 Pamuk Eşofman Altı-40069",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-100-pamuk-esofman-alti-4-a89d3b.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-100-pamuk-esofman-alti-4-a89d3b.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40069",
+      "caption": "Spordan sokağa, gün boyu konfor 👟\n\n✨ Kadın 3 İplik %100 Pamuk Eşofman Altı · Yeşil\n💰 750 TL\n🧵 Ürün Kumaş Özelliği: %100 COTTON\n🏷️ Ürün kodu: 40069\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #eşofmanaltı #kadıneşofmanaltı #kadınmodası",
+      "at": "2026-12-25T11:01:08+00:00",
+      "media_id": "17956047741347442"
     }
   ],
   "preview": [
@@ -5662,14 +5687,10 @@
     "p-593",
     "p-390|Siyah",
     "p-290",
-    "p-396|Lacivert"
+    "p-396|Lacivert",
+    "p-183"
   ],
   "story_skipped": {
-    "p-294": {
-      "reason": "uygun gorsel yok",
-      "title": "Kadın 3 İplik Eşofman Alt",
-      "at": "2026-12-22T10:00:57+00:00"
-    },
     "p-574": {
       "reason": "uygun gorsel yok",
       "title": "Erkek Siyah Dokuma Pazen Apaj Yaka Pijama Takımı",
@@ -5686,7 +5707,7 @@
       "at": "2026-12-22T16:01:04+00:00"
     }
   },
-  "last_opener": "Tatlı rüyalar burada başlar 💤",
+  "last_opener": "Spordan sokağa, gün boyu konfor 👟",
   "last_reels_style": "editoryal",
   "last_reels_title": "YENİ FAVORİLERİN",
   "last_reels_words": "KONFOR.|STİL.|SEN.",
@@ -5738,8 +5759,8 @@
     "p-369"
   ],
   "last_reels_day": "2026-12-24",
-  "last_story_slot": "2026-12-25T10",
-  "last_post_day": "2026-12-24",
+  "last_story_slot": "2026-12-25T11",
+  "last_post_day": "2026-12-25",
   "codes": [
     [
       "27011R",
