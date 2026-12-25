@@ -5199,6 +5199,18 @@
       "caption": "",
       "at": "2026-12-25T07:01:15+00:00",
       "media_id": "18066256940545975"
+    },
+    {
+      "type": "story",
+      "id": "3885",
+      "title": "Erkek İçi Polarlı Yağmurluk - R871R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3885-1798185670.jpg",
+      "category": "Erkek > Ceket",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-ici-polarli-yagmurluk-r871r--c3c9-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-ici-polarli-yagmurluk-r871r",
+      "caption": "",
+      "at": "2026-12-25T08:01:13+00:00",
+      "media_id": "17896409058458118"
     }
   ],
   "preview": [
@@ -5623,7 +5635,8 @@
     "p-388|Siyah",
     "p-597",
     "p-200",
-    "p-593"
+    "p-593",
+    "p-390|Siyah"
   ],
   "story_skipped": {
     "p-294": {
@@ -5699,7 +5712,7 @@
     "p-369"
   ],
   "last_reels_day": "2026-12-24",
-  "last_story_slot": "2026-12-25T07",
+  "last_story_slot": "2026-12-25T08",
   "last_post_day": "2026-12-24",
   "codes": [
     [
