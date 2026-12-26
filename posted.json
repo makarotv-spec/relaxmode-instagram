@@ -25,7 +25,8 @@
     "p-183",
     "p-403|Lacivert",
     "p-577",
-    "p-181|Yeşil"
+    "p-181|Yeşil",
+    "p-204|Lacivert"
   ],
   "skipped": {},
   "history": [
@@ -5440,6 +5441,30 @@
       "caption": "",
       "at": "2026-12-26T10:01:03+00:00",
       "media_id": "18406366900202101"
+    },
+    {
+      "type": "story",
+      "id": "2703",
+      "title": "Kadın Havlu Elbise - 45609",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2703-1798282878.jpg",
+      "category": "Kadın > Elbise",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-havlu-elbise-45609-3-669d.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-havlu-elbise-45609-193",
+      "caption": "",
+      "at": "2026-12-26T11:01:21+00:00",
+      "media_id": "18080074190766639"
+    },
+    {
+      "type": "post",
+      "id": "2813",
+      "title": "Kadın 3 İplik Eşofman Altı - 40118",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40118-6-4d8e.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40118-6-4d8e.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40118-204",
+      "caption": "Hareket özgürlüğü sizde 💪\n\n✨ Kadın 3 İplik Eşofman Altı · Lacivert\n💰 750 TL\n🧵 Ürün Kumaş Özelliği: %100 COTTON\n🏷️ Ürün kodu: 40118\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #eşofmanaltı #kadıneşofmanaltı #kadınmodası",
+      "at": "2026-12-26T11:01:33+00:00",
+      "media_id": "18152264914576268"
     }
   ],
   "preview": [
@@ -5701,7 +5726,7 @@
     ],
     [
       "%70'E VARAN İNDİRİMLİ ÜRÜNLER",
-      134,
+      133,
       "site"
     ],
     [
@@ -5756,7 +5781,7 @@
     ],
     [
       "Kadın",
-      123,
+      122,
       "xml"
     ],
     [
@@ -5796,7 +5821,7 @@
     ],
     [
       "Kadın > Pijama Takım",
-      33,
+      32,
       "xml"
     ],
     [
@@ -5882,10 +5907,11 @@
     "p-181|Yeşil",
     "p-182|Vizon",
     "p-577",
-    "p-588"
+    "p-588",
+    "p-193"
   ],
   "story_skipped": {},
-  "last_opener": "Spordan sokağa, gün boyu konfor 👟",
+  "last_opener": "Hareket özgürlüğü sizde 💪",
   "last_reels_style": "editoryal",
   "last_reels_title": "YENİ FAVORİLERİN",
   "last_reels_words": "KONFOR.|STİL.|SEN.",
@@ -5937,8 +5963,8 @@
     "p-369"
   ],
   "last_reels_day": "2026-12-24",
-  "last_story_slot": "2026-12-26T10",
-  "last_post_day": "2026-12-25",
+  "last_story_slot": "2026-12-26T11",
+  "last_post_day": "2026-12-26",
   "codes": [
     [
       "27011R",
@@ -6087,10 +6113,6 @@
     [
       "28095R",
       "Kadın Bej Spor Eşofman Takımı"
-    ],
-    [
-      "7624-9R",
-      "Kadın Bej İp Askılı Şortlu Pijama Takım"
     ],
     [
       "297RLX",
