@@ -5392,6 +5392,18 @@
       "caption": "",
       "at": "2026-12-26T01:00:42+00:00",
       "media_id": "17904264042613098"
+    },
+    {
+      "type": "story",
+      "id": "2559",
+      "title": "Kadın 3 İplik %100 Pamuk Eşofman Altı-40069",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2559-1798268469.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-100-pamuk-esofman-alti-4-a89d3b.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40069",
+      "caption": "",
+      "at": "2026-12-26T07:01:11+00:00",
+      "media_id": "18031849400933994"
     }
   ],
   "preview": [
@@ -5530,7 +5542,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-25T20:00:53+00:00"
+      "at": "2026-12-26T07:00:54+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -5578,7 +5590,6 @@
         "/kadin-ekru-ince-patli-pijama-takimi-8816-11r",
         "/kadin-ekru-termal-bisiklet-yaka-pijama-takimi-7900-15r",
         "/kadin-gomlek-gecelik-15224-239",
-        "/kadin-gri-termal-bisiklet-yaka-pijama-takimi-7900-7r",
         "/kadin-gribej-ceket-1900r",
         "/kadin-ici-polarli-yagmurluk-r1019r",
         "/kadin-kadife-elbise-45209-170",
@@ -5603,7 +5614,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-25T20:00:53+00:00"
+      "at": "2026-12-26T07:00:54+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -5643,7 +5654,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-25T20:00:53+00:00"
+      "at": "2026-12-26T07:00:54+00:00"
     }
   },
   "categories": [
@@ -5831,7 +5842,8 @@
     "p-613",
     "p-369",
     "p-181|Lacivert",
-    "p-585"
+    "p-585",
+    "p-181|Yeşil"
   ],
   "story_skipped": {},
   "last_opener": "Spordan sokağa, gün boyu konfor 👟",
@@ -5886,7 +5898,7 @@
     "p-369"
   ],
   "last_reels_day": "2026-12-24",
-  "last_story_slot": "2026-12-26T01",
+  "last_story_slot": "2026-12-26T07",
   "last_post_day": "2026-12-25",
   "codes": [
     [
