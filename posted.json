@@ -5380,6 +5380,18 @@
       "caption": "",
       "at": "2026-12-25T21:00:57+00:00",
       "media_id": "18111569924339121"
+    },
+    {
+      "type": "story",
+      "id": "4954",
+      "title": "Kadın Sarı Penye Bisiklet Yaka Pijama Takımı - 7600-39R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4954-1798246839.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-sari-penye-bisiklet-yaka-pijama--d7c77-.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-sari-penye-bisiklet-yaka-pijama-takimi-7600-39r",
+      "caption": "",
+      "at": "2026-12-26T01:00:42+00:00",
+      "media_id": "17904264042613098"
     }
   ],
   "preview": [
@@ -5637,7 +5649,7 @@
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      83,
+      82,
       "site"
     ],
     [
@@ -5697,7 +5709,7 @@
     ],
     [
       "Kadın",
-      124,
+      123,
       "xml"
     ],
     [
@@ -5737,7 +5749,7 @@
     ],
     [
       "Kadın > Pijama Takım",
-      34,
+      33,
       "xml"
     ],
     [
@@ -5818,7 +5830,8 @@
     "p-570",
     "p-613",
     "p-369",
-    "p-181|Lacivert"
+    "p-181|Lacivert",
+    "p-585"
   ],
   "story_skipped": {},
   "last_opener": "Spordan sokağa, gün boyu konfor 👟",
@@ -5873,7 +5886,7 @@
     "p-369"
   ],
   "last_reels_day": "2026-12-24",
-  "last_story_slot": "2026-12-25T21",
+  "last_story_slot": "2026-12-26T01",
   "last_post_day": "2026-12-25",
   "codes": [
     [
@@ -6147,10 +6160,6 @@
     [
       "5102RLX",
       "Kadın Gri Havuç Paça Keten Pantolon"
-    ],
-    [
-      "7900-7R",
-      "Kadın Gri Termal Bisiklet Yaka Pijama Takımı"
     ],
     [
       "1900R",
