@@ -5513,6 +5513,31 @@
       "caption": "",
       "at": "2026-12-26T15:01:02+00:00",
       "media_id": "18124056166798892"
+    },
+    {
+      "type": "story",
+      "id": "2987",
+      "title": "Erkek Gömlek Pijama - 10798",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2987-1798300858.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-gomlek-pijama-10798-d-35e7.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-gomlek-pijama-10798-236",
+      "caption": "",
+      "at": "2026-12-26T16:01:01+00:00",
+      "media_id": "18024528059994158"
+    },
+    {
+      "type": "reels",
+      "id": "5096,5080,5093,4234",
+      "title": "Kadın Pudra %100 Pamuk Bisiklet Yaka Penye Pijama Takımı · Erkek Kahve İnterlok %100 Pamuk Patlı Pijama Takımı · Erkek Turuncu %100 Pamuk Patlı Penye Pijama Takımı · Kız/Erkek Çocuk %100 Pamuk Kapşonlu Eşofman Takımı",
+      "caption": "Bu haftanın en sevilenleri 🤍\n\n1️⃣ Kadın Pudra %100 Pamuk Bisiklet Yaka Penye Pijama Takımı – 1.925 TL yerine sepette 1.732,50 TL (Kod: 90798R)\n2️⃣ Erkek Kahve İnterlok %100 Pamuk Patlı Pijama Takımı – 2.567,50 TL yerine sepette 2.310,75 TL (Kod: 30314R)\n3️⃣ Erkek Turuncu %100 Pamuk Patlı Penye Pijama Takımı – 2.250 TL yerine sepette 2.025 TL (Kod: 30303R)\n4️⃣ Kız/Erkek Çocuk %100 Pamuk Kapşonlu Eşofman Takımı – 750 TL (Kod: 05274)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nFavorinizin numarasını yorumlara bırakın 👇\n\n#relaxmode #reels #pijamatakım #kadınpijamatakım #kadınmodası #pijamatakımı #erkekpijamatakımı #erkekmodası #eşofmantakımı",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1798300914.jpg",
+      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1798300914.mp4",
+      "category": "Kadın > Pijama Takım",
+      "link": "https://www.relaxmode.com.tr/kadin-pudra-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90798r",
+      "style": "sinematik",
+      "at": "2026-12-26T16:01:56+00:00",
+      "media_id": "18136565581876029"
     }
   ],
   "preview": [
@@ -5965,7 +5990,8 @@
     "p-591",
     "p-242",
     "p-390|Haki",
-    "p-592"
+    "p-592",
+    "p-236"
   ],
   "story_skipped": {
     "p-574": {
@@ -5975,18 +6001,12 @@
     }
   },
   "last_opener": "Hareket özgürlüğü sizde 💪",
-  "last_reels_style": "editoryal",
-  "last_reels_title": "YENİ FAVORİLERİN",
-  "last_reels_words": "KONFOR.|STİL.|SEN.",
-  "last_reels_opener": "Günün favorileri sizlerle ✨",
-  "last_reels_question": "Hangisi favoriniz? Numarasını yorumlara yazın 👇",
-  "reels_skipped": {
-    "p-233": {
-      "reason": "net gorsel yok",
-      "title": "Kadın V Yaka Pijama Takım",
-      "at": "2026-12-22T16:01:29+00:00"
-    }
-  },
+  "last_reels_style": "sinematik",
+  "last_reels_title": "RAHATLIK ZAMANI",
+  "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
+  "last_reels_opener": "Bu haftanın en sevilenleri 🤍",
+  "last_reels_question": "Favorinizin numarasını yorumlara bırakın 👇",
+  "reels_skipped": {},
   "reels_posted": [
     "p-388",
     "p-568",
@@ -6023,10 +6043,14 @@
     "p-575",
     "p-229",
     "p-180",
-    "p-369"
+    "p-369",
+    "p-619",
+    "p-615",
+    "p-618",
+    "p-440"
   ],
-  "last_reels_day": "2026-12-24",
-  "last_story_slot": "2026-12-26T15",
+  "last_reels_day": "2026-12-26",
+  "last_story_slot": "2026-12-26T16",
   "last_post_day": "2026-12-26",
   "codes": [
     [
