@@ -5477,6 +5477,18 @@
       "caption": "",
       "at": "2026-12-26T12:00:59+00:00",
       "media_id": "18141278326734567"
+    },
+    {
+      "type": "story",
+      "id": "3026",
+      "title": "Kadın Kargo Cep Eşofman Alt - 40147",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3026-1798290079.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kargo-cep-esofman-alt-40147-c-d765.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-kargo-cep-esofman-alt-40147-242",
+      "caption": "",
+      "at": "2026-12-26T13:01:42+00:00",
+      "media_id": "17878472115602087"
     }
   ],
   "preview": [
@@ -5513,7 +5525,6 @@
         "/kadin-3-iplik-lastik-paca-esofman-alt-40160-293",
         "/kadin-3lu-takim-27005r",
         "/kadin-bej-100-pamuk-ip-askili-sortlu-pijama-takim-1855-8r",
-        "/kadin-bej-ip-askili-sortlu-pijama-takim-7624-9r",
         "/kadin-beyaz-baskili-100-pamuk-tisort-297rlx",
         "/kadin-beyaz-baskili-100-pamuk-tisort-297rlx-1",
         "/kadin-beyaz-baskili-100-pamuk-tisort-297rlx-2",
@@ -5615,7 +5626,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-26T07:00:54+00:00"
+      "at": "2026-12-26T13:00:56+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -5666,11 +5677,17 @@
         "/kadin-gribej-ceket-1900r",
         "/kadin-ici-polarli-yagmurluk-r1019r",
         "/kadin-kadife-elbise-45209-170",
+        "/kadin-kahve-melanj-100-pamuk-pijama-takimi-2805-3r",
         "/kadin-kargo-cep-esofman-alt-40147-242",
         "/kadin-kirmizi-100-pamuk-patli-pijama-takimi-6510-4kr",
         "/kadin-klasik-esofman-alt-40172",
+        "/kadin-lacivert-melanj-100-pamuk-pijama-takimi-2805-3r",
+        "/kadin-lacivert-viskon-karisimli-penye-onden-dugmeli-pijama-takimi-7520-48r",
         "/kadin-lila-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
+        "/kadin-lila-melanj-100-pamuk-pijama-takimi-2805-3r",
         "/kadin-mor-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
+        "/kadin-mor-viskon-karisimli-penye-bisiklet-yaka-pijama-takimi-7600-37r",
+        "/kadin-murdum-viskon-karisimli-penye-bisiklet-yaka-pijama-takimi-7600-37r",
         "/kadin-pembe-waffle-uzunkol-cepli-bisiklet-yaka-pijama-takimi-8940-6r",
         "/kadin-penye-gomlek-gecelik-15160-180",
         "/kadin-pudra-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90798r",
@@ -5687,7 +5704,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-26T07:00:54+00:00"
+      "at": "2026-12-26T13:00:56+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -5727,13 +5744,13 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-26T07:00:54+00:00"
+      "at": "2026-12-26T13:00:56+00:00"
     }
   },
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      82,
+      88,
       "site"
     ],
     [
@@ -5793,7 +5810,7 @@
     ],
     [
       "Kadın",
-      122,
+      128,
       "xml"
     ],
     [
@@ -5833,7 +5850,7 @@
     ],
     [
       "Kadın > Pijama Takım",
-      32,
+      38,
       "xml"
     ],
     [
@@ -5921,9 +5938,16 @@
     "p-577",
     "p-588",
     "p-193",
-    "p-591"
+    "p-591",
+    "p-242"
   ],
-  "story_skipped": {},
+  "story_skipped": {
+    "p-574": {
+      "reason": "uygun gorsel yok",
+      "title": "Erkek Siyah Dokuma Pazen Apaj Yaka Pijama Takımı",
+      "at": "2026-12-26T13:01:14+00:00"
+    }
+  },
   "last_opener": "Hareket özgürlüğü sizde 💪",
   "last_reels_style": "editoryal",
   "last_reels_title": "YENİ FAVORİLERİN",
@@ -5976,7 +6000,7 @@
     "p-369"
   ],
   "last_reels_day": "2026-12-24",
-  "last_story_slot": "2026-12-26T12",
+  "last_story_slot": "2026-12-26T13",
   "last_post_day": "2026-12-26",
   "codes": [
     [
@@ -6344,6 +6368,14 @@
       "Kadın Kısa Şort"
     ],
     [
+      "2805-3R",
+      "Kadın Lacivert Melanj %100 Pamuk Pijama Takımı"
+    ],
+    [
+      "7520-48R",
+      "Kadın Lacivert Viskon Karışımlı Penye Önden Düğmeli Pijama Takımı"
+    ],
+    [
       "5547-4R",
       "Kadın Lila Fransız Kadife Baskılı 3'Lü Pijama Takımı"
     ],
@@ -6374,6 +6406,10 @@
     [
       "45322",
       "Kadın Modal Elbise"
+    ],
+    [
+      "7600-37R",
+      "Kadın Mürdüm Viskon Karışımlı Penye Bisiklet Yaka Pijama Takımı"
     ],
     [
       "708371R",
