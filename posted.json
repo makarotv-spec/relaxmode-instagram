@@ -5574,6 +5574,18 @@
       "caption": "",
       "at": "2026-12-26T19:01:29+00:00",
       "media_id": "17965153908296250"
+    },
+    {
+      "type": "story",
+      "id": "5104",
+      "title": "Kadın Lila Melanj %100 Pamuk Pijama Takımı - 2805-3R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5104-1798315256.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-lila-melanj-100-pamuk-pijama-tak-7771f8.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-lila-melanj-100-pamuk-pijama-takimi-2805-3r",
+      "caption": "",
+      "at": "2026-12-26T20:01:00+00:00",
+      "media_id": "18127231469054948"
     }
   ],
   "preview": [
@@ -6030,7 +6042,8 @@
     "p-236",
     "p-612",
     "p-245|Pembe",
-    "p-598"
+    "p-598",
+    "p-621"
   ],
   "story_skipped": {
     "p-574": {
@@ -6089,7 +6102,7 @@
     "p-440"
   ],
   "last_reels_day": "2026-12-26",
-  "last_story_slot": "2026-12-26T19",
+  "last_story_slot": "2026-12-26T20",
   "last_post_day": "2026-12-26",
   "codes": [
     [
