@@ -5562,6 +5562,18 @@
       "caption": "",
       "at": "2026-12-26T18:00:58+00:00",
       "media_id": "18126450748948908"
+    },
+    {
+      "type": "story",
+      "id": "5007",
+      "title": "Kadın Siyah İnce Bisiklet Yaka Pijama Takımı - 11121989",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5007-1798311686.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-siyah-ince-bisiklet-yaka-pijama---91fe-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-siyah-ince-bisiklet-yaka-pijama-takimi-11121989",
+      "caption": "",
+      "at": "2026-12-26T19:01:29+00:00",
+      "media_id": "17965153908296250"
     }
   ],
   "preview": [
@@ -5699,7 +5711,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-26T13:00:56+00:00"
+      "at": "2026-12-26T19:01:09+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -5768,16 +5780,16 @@
         "/kadin-sari-penye-bisiklet-yaka-pijama-takimi-7600-39r",
         "/kadin-siyah-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90800r",
         "/kadin-siyah-ince-bisiklet-yaka-pijama-takimi-11121989",
-        "/kadin-siyah-spor-esofman-takim-26053r",
         "/kadin-siyah-tokali-pantolon-200r",
         "/kadin-siyahleopar-pijama-takim-28039r",
         "/kadin-yeni-yil-temali-antrasit-yumos-viskon-pijama-takim-30211r",
         "/kadin-yeni-yil-temali-pembe-yumos-viskon-pijama-takim-30211r",
         "/kadin-yeni-yil-temali-siyah-yumos-viskon-pijama-takim-30211r",
+        "/kadin-yesil-waffle-gogus-cepli-uzunkol-pijama-takimi-8940-9r",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-26T13:00:56+00:00"
+      "at": "2026-12-26T19:01:09+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -5817,7 +5829,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-26T13:00:56+00:00"
+      "at": "2026-12-26T19:01:09+00:00"
     }
   },
   "categories": [
@@ -5883,7 +5895,7 @@
     ],
     [
       "Kadın",
-      129,
+      128,
       "xml"
     ],
     [
@@ -5903,7 +5915,7 @@
     ],
     [
       "Kadın > Eşofman Takımı",
-      2,
+      1,
       "xml"
     ],
     [
@@ -6017,7 +6029,8 @@
     "p-592",
     "p-236",
     "p-612",
-    "p-245|Pembe"
+    "p-245|Pembe",
+    "p-598"
   ],
   "story_skipped": {
     "p-574": {
@@ -6076,7 +6089,7 @@
     "p-440"
   ],
   "last_reels_day": "2026-12-26",
-  "last_story_slot": "2026-12-26T18",
+  "last_story_slot": "2026-12-26T19",
   "last_post_day": "2026-12-26",
   "codes": [
     [
@@ -6514,10 +6527,6 @@
     [
       "15235",
       "Kadın Siyah Patlı Dantelli Gecelik"
-    ],
-    [
-      "26053R",
-      "Kadın Siyah Spor Eşofman Takım"
     ],
     [
       "200R",
