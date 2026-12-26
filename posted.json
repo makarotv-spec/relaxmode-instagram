@@ -5501,6 +5501,18 @@
       "caption": "",
       "at": "2026-12-26T14:00:58+00:00",
       "media_id": "17981576232174658"
+    },
+    {
+      "type": "story",
+      "id": "4984",
+      "title": "Erkek Lacivert %100 Pamuk Patlı Penye Pijama Takımı - 2275R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4984-1798297259.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Ferkek-lacivert-100-pamuk-patli-penye-p-5e148b.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-lacivert-100-pamuk-patli-penye-pijama-takimi-2275r",
+      "caption": "",
+      "at": "2026-12-26T15:01:02+00:00",
+      "media_id": "18124056166798892"
     }
   ],
   "preview": [
@@ -5822,7 +5834,7 @@
     ],
     [
       "Kadın",
-      128,
+      129,
       "xml"
     ],
     [
@@ -5862,7 +5874,7 @@
     ],
     [
       "Kadın > Pijama Takım",
-      38,
+      39,
       "xml"
     ],
     [
@@ -5952,7 +5964,8 @@
     "p-193",
     "p-591",
     "p-242",
-    "p-390|Haki"
+    "p-390|Haki",
+    "p-592"
   ],
   "story_skipped": {
     "p-574": {
@@ -6013,7 +6026,7 @@
     "p-369"
   ],
   "last_reels_day": "2026-12-24",
-  "last_story_slot": "2026-12-26T14",
+  "last_story_slot": "2026-12-26T15",
   "last_post_day": "2026-12-26",
   "codes": [
     [
@@ -6491,6 +6504,10 @@
     [
       "30211R",
       "Kadın Yeni Yıl Temalı Pembe Yumoş Viskon Pijama Takım"
+    ],
+    [
+      "8940-9R",
+      "Kadın Yeşil Waffle Göğüs Cepli Uzunkol Pijama Takımı"
     ],
     [
       "40148",
