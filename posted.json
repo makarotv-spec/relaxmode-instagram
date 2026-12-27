@@ -5610,6 +5610,18 @@
       "caption": "",
       "at": "2026-12-26T23:30:23+00:00",
       "media_id": "18092568593308801"
+    },
+    {
+      "type": "story",
+      "id": "2447",
+      "title": "Kadın Kadife Elbise - 45209",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2447-1798354870.jpg",
+      "category": "Kadın > Elbise",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kadife-elbise-45209-9acdaf.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-kadife-elbise-45209-170",
+      "caption": "",
+      "at": "2026-12-27T07:01:12+00:00",
+      "media_id": "17975403480193078"
     }
   ],
   "preview": [
@@ -5747,7 +5759,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-26T19:01:09+00:00"
+      "at": "2026-12-27T07:00:57+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -5825,7 +5837,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-26T19:01:09+00:00"
+      "at": "2026-12-27T07:00:57+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -5865,7 +5877,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-26T19:01:09+00:00"
+      "at": "2026-12-27T07:00:57+00:00"
     }
   },
   "categories": [
@@ -6069,7 +6081,8 @@
     "p-598",
     "p-621",
     "p-571",
-    "p-182|Mavi"
+    "p-182|Mavi",
+    "p-170|Lacivert"
   ],
   "story_skipped": {
     "p-574": {
@@ -6128,7 +6141,7 @@
     "p-440"
   ],
   "last_reels_day": "2026-12-26",
-  "last_story_slot": "2026-12-26T23",
+  "last_story_slot": "2026-12-27T07",
   "last_post_day": "2026-12-26",
   "codes": [
     [
