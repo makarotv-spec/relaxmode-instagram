@@ -5827,6 +5827,18 @@
       "caption": "",
       "at": "2026-12-28T07:01:12+00:00",
       "media_id": "18396901255231214"
+    },
+    {
+      "type": "story",
+      "id": "5100",
+      "title": "Kadın Lacivert Melanj %100 Pamuk Pijama Takımı - 2805-3R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5100-1798444871.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-lacivert-melanj-100-pamuk-pijama-48-4fc.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-lacivert-melanj-100-pamuk-pijama-takimi-2805-3r",
+      "caption": "",
+      "at": "2026-12-28T08:01:14+00:00",
+      "media_id": "18005332307821103"
     }
   ],
   "preview": [
@@ -6303,7 +6315,8 @@
     "p-618",
     "p-181|Siyah",
     "p-596",
-    "p-619"
+    "p-619",
+    "p-620"
   ],
   "story_skipped": {
     "p-574": {
@@ -6362,7 +6375,7 @@
     "p-440"
   ],
   "last_reels_day": "2026-12-26",
-  "last_story_slot": "2026-12-28T07",
+  "last_story_slot": "2026-12-28T08",
   "last_post_day": "2026-12-27",
   "codes": [
     [
