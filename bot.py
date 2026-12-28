@@ -1727,6 +1727,7 @@ def run_reels(products, state, dry, ig_user, token):
         "title": " · ".join(clean_title(p) for p, _ in chosen), "caption": caption,
         "image": hosted.get(f"reels-{stamp}.jpg", ""), "video": hosted.get(f"reels-{stamp}.mp4", ""),
         "category": " > ".join(cat_parts(chosen[0][0])), "link": chosen[0][0].get("link", ""),
+        "links": [p.get("link", "") for p, _ in chosen],
         "style": state.get("last_reels_style", ""),
         "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
@@ -2516,6 +2517,7 @@ def post_from(candidates, state, mode, per_run, dry, also_story, ig_user, token)
                 try:
                     simg = choose_story_image(p) or image
                     sid = publish(ig_user, token, simg, story=True)
+                    info["story_media_id"] = sid
                     print(f"Story paylasildi. Medya kimligi: {sid}")
                 except RuntimeError as e:
                     print(f"Story paylasilamadi (post yine de paylasildi): {e}")
