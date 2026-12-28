@@ -1061,8 +1061,57 @@ def draw_text_layer(frame, items):
     return Image.alpha_composite(frame.convert("RGBA"), layer).convert("RGB")
 
 
-def transition(kind, a, out_fr, in_fr):
+FANCY = ("circle", "wipe", "strips", "whip")   # yeni kurgularin uzun gecisleri
+
+
+def fancy_transition(kind, a, out_fr, in_fr, brand):
+    Image, ImageDraw, _, _ = pil()
+    e = ease(a)
+    if kind == "circle":                    # yeni sahne buyuyen bir dairenin icinden acilir
+        r = int(e * RH * .66)
+        cx, cy = RW // 2, int(RH * .45)
+        mask = Image.new("L", (RW, RH), 0)
+        ImageDraw.Draw(mask).ellipse((cx - r, cy - r, cx + r, cy + r), fill=255)
+        fr = out_fr.copy()
+        fr.paste(in_fr, (0, 0), mask)
+        if 0 < r:
+            ImageDraw.Draw(fr).ellipse((cx - r, cy - r, cx + r, cy + r), outline=brand, width=18)
+        return fr
+    if kind == "wipe":                      # marka renginde egik perde gecer, arkasinda yeni sahne
+        slant, band = 420, 520
+        x = int(-band - slant + e * (RW + 2 * slant + band))
+        mask = Image.new("L", (RW, RH), 0)
+        ImageDraw.Draw(mask).polygon([(-10, -10), (x + slant, -10), (x, RH + 10), (-10, RH + 10)], fill=255)
+        fr = out_fr.copy()
+        fr.paste(in_fr, (0, 0), mask)
+        d = ImageDraw.Draw(fr)
+        d.polygon([(x + slant - band // 2, 0), (x + slant + band // 2, 0), (x + band // 2, RH), (x - band // 2, RH)], fill=brand)
+        d.line([(x + slant + band // 2 + 45, 0), (x + band // 2 + 45, RH)], fill=brand, width=22)
+        return fr
+    if kind == "strips":                    # dikey seritler sirayla yukaridan/asagidan gelir
+        n, fr = 6, out_fr.copy()
+        w = RW // n
+        for k in range(n):
+            q = ease((a - k * .08) / .6)
+            y = int((1 - q) * RH) * (1 if k % 2 == 0 else -1)
+            if q > 0:
+                fr.paste(in_fr.crop((k * w, 0, (k + 1) * w, RH)), (k * w, y))
+        return fr
+    # whip: hizli yatay savurma + hareket bulanikligi
+    fr = Image.new("RGB", (RW, RH))
+    off = int(RW * e)
+    fr.paste(out_fr, (-off, 0))
+    fr.paste(in_fr, (RW - off, 0))
+    blur = int(1 + 34 * max(0.0, 1 - abs(e - .5) * 2))
+    if blur > 1:
+        fr = fr.resize((RW // blur, RH), Image.BILINEAR).resize((RW, RH), Image.BILINEAR)
+    return fr
+
+
+def transition(kind, a, out_fr, in_fr, brand=(153, 6, 30)):
     Image = pil()[0]
+    if kind in FANCY:
+        return fancy_transition(kind, max(0.0, min(1.0, a)), out_fr, in_fr, brand)
     a = ease(a)
     if kind == "slide":
         fr = Image.new("RGB", (RW, RH))
@@ -1528,7 +1577,7 @@ def build_altyazi(c):
                 fr = pill(fr, line, 1180 + k * 150, 82, brand if on else white, fg if on else navy,
                           (t - k / (1.5 * len(lines))) * 7)
             return fr
-        segs.append((shot, max(2.8, c["shot"] + .6), "fade"))
+        segs.append((shot, max(3.0, c["shot"] + .8), ["whip", "wipe", "strips", "circle"][i % 4]))
     segs.append((outro_card(brand, fg), 2.8, None))
     return segs
 
@@ -1542,7 +1591,7 @@ def build_yeni(c):
         return draw_text_layer(Image.new("RGB", (RW, RH), brand), [
             (s, "bold", sz, fg, (RW // 2, y + int(60 * (1 - ease((t - k * .15) / .3)))), "mm", (t - k * .15) / .3, 0)
             for k, (s, sz, y) in enumerate((("BU HAFTA", 150, 700), ("NE", 190, 920), ("GELDİ?", 190, 1150)))])
-    segs = [(intro, 2.2, "fade")]
+    segs = [(intro, 2.4, "circle")]
     for i, (img, p) in enumerate(c["firsts"][:5]):
         name, price = clean_title(p).split(" · ")[0][:34], price_text(p)
 
@@ -1550,7 +1599,7 @@ def build_yeni(c):
             fr = pill(motion(img, t, "zin", 0.08), "YENİ", 190, 70, brand, fg, t * 5)
             fr = pill(fr, name, 1500, 48, (255, 255, 255), navy, (t - .1) * 5)
             return pill(fr, price, 1630, 84, brand, fg, (t - .25) * 5) if price else fr
-        segs.append((shot, max(2.6, c["shot"] + .4), "slide"))
+        segs.append((shot, max(3.0, c["shot"] + .8), ["strips", "whip", "wipe", "circle"][i % 4]))
     segs.append((outro_card(brand, fg), 2.8, None))
     return segs
 
@@ -1565,24 +1614,55 @@ def build_detay(c):
     img, p = sets[0]
     price = price_text(p)
 
+    ImageDraw = c["ImageDraw"]
+
     def area(fx, fy, z):
         w, h = int(RW / z), int(RH / z)
         x = max(0, min(RW - w, int(RW * fx - w / 2)))
         y = max(0, min(RH - h, int(RH * fy - h / 2)))
         return img.crop((x, y, x + w, y + h)).resize((RW, RH), Image.LANCZOS)
 
-    def intro(t):
-        fr = pill(motion(img, t, "zin", 0.06), "Bir takım,", 1330, 110, white, navy, t * 4)
-        return pill(fr, "üç detay", 1510, 110, brand, fg, (t - .2) * 4)
-    segs = [(intro, 2.4, "fade")]
-    for fy, z, label in ((.38, 1.7, "Üst parça"), (.68, 1.7, "Alt parça"), (.24, 1.9, "Yakından bak")):
-        base = area(.5, fy, z)
+    parts = ((.34, 1.8, "Üst parça"), (.69, 1.8, "Alt parça"), (.40, 2.5, "Yakından bak"))
+    bases = [area(.5, fy, z) for fy, z, _ in parts]
+    dim = c["ImageEnhance"].Brightness(img).enhance(.45)
 
+    def lens(t):
+        """Buyutec: karartilmis fotografta dolasan daire, sirayla uc bolgeyi buyutur."""
+        stops = [(RW * .5, RH * fy) for fy, _, _ in parts]
+        pos = min(2.999, t * 3)
+        k, u = int(pos), pos - int(pos)
+        a, b = stops[k], stops[min(k + 1, 2)]
+        m = ease((u - .6) / .4)
+        cx, cy = a[0] + (b[0] - a[0]) * m, a[1] + (b[1] - a[1]) * m
+        r = int(330 * ease(t / .12))
+        fr = dim.copy()
+        if r > 10:
+            src = img.crop((int(cx - r / 1.8), int(cy - r / 1.8), int(cx + r / 1.8), int(cy + r / 1.8))).resize((2 * r, 2 * r), Image.LANCZOS)
+            mask = Image.new("L", (2 * r, 2 * r), 0)
+            ImageDraw.Draw(mask).ellipse((0, 0, 2 * r - 1, 2 * r - 1), fill=255)
+            fr.paste(src, (int(cx) - r, int(cy) - r), mask)
+            ImageDraw.Draw(fr).ellipse((cx - r, cy - r, cx + r, cy + r), outline=white, width=14)
+        return pill(fr, "Yakından bakalım", 1720, 70, brand, fg, t * 6)
+
+    def intro(t):
+        fr = pill(motion(img, t, "zin", 0.08), "Bir takım,", 1330, 110, white, navy, t * 4)
+        return pill(fr, "üç detay", 1510, 110, brand, fg, (t - .2) * 4)
+    segs = [(intro, 2.4, "strips"), (lens, 3.6, "circle")]
+    for base, (_, _, label), tr in zip(bases, parts, ("wipe", "whip", "strips")):
         def shot(t, base=base, label=label):
-            return pill(motion(base, t, "zin", 0.07), label, 1640, 90, white, navy, (t - .15) * 5)
-        segs.append((shot, 2.2, "fade"))
-    if price:
-        segs.append((lambda t: pill(motion(img, t, "zout", 0.06), price, 1560, 110, brand, fg, t * 4), 2.4, "fade"))
+            return pill(motion(base, t, "zin", 0.12), label, 1640, 90, white, navy, (t - .15) * 5)
+        segs.append((shot, 2.4, tr))
+
+    def trio(t):
+        """Uc detay yan yana bantlar halinde sagdan/soldan kayarak birlesir."""
+        fr = Image.new("RGB", (RW, RH), brand)
+        h = (RH - 24) // 3
+        for k, base in enumerate(bases):
+            q = ease((t - k * .12) / .4)
+            band = c["ImageOps"].fit(motion(base, t, "zin", 0.08), (RW, h), Image.BILINEAR, centering=(.5, .42))
+            fr.paste(band, (int((1 - q) * RW) * (1 if k % 2 == 0 else -1), k * (h + 12)))
+        return pill(fr, price, 1780, 90, brand, fg, (t - .55) * 4) if price else fr
+    segs.append((trio, 3.0, "circle"))
     segs.append((outro_card(brand, fg), 2.8, None))
     return segs
 
@@ -1704,9 +1784,10 @@ def render_reels(products, style=None):
             gen, dur, tr = segs[k]
             local = min((t - starts[k]) / dur, 1.0)
             fr = gen(local)
-            if tr and tr != "cut" and k + 1 < len(segs) and t > starts[k] + dur - min(xf, dur / 2):
-                x_ = min(xf, dur / 2)
-                fr = transition(tr, (t - (starts[k] + dur - x_)) / x_, fr, segs[k + 1][0](0.0))
+            xl = .65 if tr in FANCY else xf
+            if tr and tr != "cut" and k + 1 < len(segs) and t > starts[k] + dur - min(xl, dur / 2):
+                x_ = min(xl, dur / 2)
+                fr = transition(tr, (t - (starts[k] + dur - x_)) / x_, fr, segs[k + 1][0](0.0), ctx["brand"])
             if cover is None and k == 1 and local > 0.4:
                 cover = fr.copy()
             proc.stdin.write(fr.tobytes())
