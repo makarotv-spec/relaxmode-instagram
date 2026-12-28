@@ -51,7 +51,9 @@ Ayarlar ortam degiskenleriyle verilir (GitHub'da "Secrets" ve "Variables"):
   REELS_QUESTION  : "0" ise Reels aciklamasinin sonuna soru eklenmez (vars. 1)
   REELS_QUESTIONS : Kendi sorulariniz, | ile ayrilmis
   REELS_EVERY_DAYS: Reels kac gunde bir paylasilsin (vars. 2). Elle baslatilan paylasimlar bu kurala bakmaz.
-  REELS_STYLE_LIST: Kullanilacak kurgu stilleri, virgulle (vars. hepsi: sinematik,editoryal,ritim,kolaj)
+  REELS_STYLE_LIST: Kullanilacak kurgu stilleri, virgulle (vars. sinematik,editoryal,ritim,kolaj; secmeli: altyazi,yeni,detay)
+  REELS_STYLE: Tek bir kurguyu sabitler (bos = otomatik doner)
+  REELS_PRICE: 1 ise yeni kurgularda fiyat gorunur (vars. kapali)
   REELS_OPENERS   : Reels aciklamasinin acilis cumleleri (| ile ayrilmis)
   REELS_PLAN, REELS_TODAY : Reels icin haftalik plan ve sadece bugun secimi
   REELS_MUSIC     : "off" ise videolar sessiz olur. Varsayilan: program her video icin
@@ -1248,6 +1250,9 @@ REELS_STYLES = {
     "editoryal": "Editoryal: dergi sayfasi gibi cerceveli kareler, numarali urunler",
     "ritim": "Ritim: cok hizli kesmeler, flaslar ve marka renginde kelime patlamalari",
     "kolaj": "Kolaj: bolunmus ekranlar ve 2x2 izgarada bulusan urunler",
+    "altyazi": "Hareketli altyazi: urun adi kelime kelime ekrana gelir",
+    "yeni": "Yeni gelenler: acilis sorusu ve yumusak kayan urunler",
+    "detay": "Bir takim, uc detay: ust, alt ve yakin bakis",
 }
 
 
@@ -1462,15 +1467,136 @@ def build_kolaj(c):
     return segs
 
 
-STYLE_BUILDERS = {"sinematik": build_sinematik, "editoryal": build_editoryal, "ritim": build_ritim, "kolaj": build_kolaj}
+# ------------------------------------------------- yeni kurgular (yalnizca secilirse calisir)
+def on_color(bg):
+    """Zemin rengine gore okunur yazi rengi."""
+    def ch(v):
+        v /= 255
+        return v / 12.92 if v <= .03928 else ((v + .055) / 1.055) ** 2.4
+    return (28, 31, 59) if .2126 * ch(bg[0]) + .7152 * ch(bg[1]) + .0722 * ch(bg[2]) > .3 else (255, 255, 255)
 
+
+def pill(frame, text, y, size, bg, fg, a=1.0):
+    """Ortalanmis yuvarlak kutu icinde yazi. a: belirme orani 0-1."""
+    Image, ImageDraw, _, _ = pil()
+    a = ease(a)
+    if a <= 0:
+        return frame
+    f = font("bold", size)
+    d0 = ImageDraw.Draw(frame)
+    while size > 30 and d0.textlength(text, font=f) > RW - 160:
+        size = int(size * .92)
+        f = font("bold", size)
+    w, h = int(d0.textlength(text, font=f) + size * .9), int(size * 1.55)
+    layer = Image.new("RGBA", (RW, RH), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    y += int(40 * (1 - a))
+    d.rounded_rectangle(((RW - w) // 2, y - h // 2, (RW + w) // 2, y + h // 2), 28, fill=tuple(bg) + (int(255 * a),))
+    d.text((RW // 2, y), text, font=f, fill=tuple(fg) + (int(255 * a),), anchor="mm")
+    return Image.alpha_composite(frame.convert("RGBA"), layer).convert("RGB")
+
+
+def price_text(p):
+    """Panelde 'Reels'te fiyat' acikse (REELS_PRICE=1) guncel fiyat, degilse bos."""
+    if env("REELS_PRICE", "0") != "1":
+        return ""
+    _, now, cart, _ = price_info(p)
+    if cart:
+        return f"Sepette {tl(cart)} TL"
+    return f"{tl(now)} TL" if now else ""
+
+
+def build_altyazi(c):
+    """Hareketli altyazi: urun adi kelime kelime ekrana gelir."""
+    brand, fg, navy, white = c["brand"], on_color(c["brand"]), (28, 31, 59), (255, 255, 255)
+    segs = []
+    for i, (img, p) in enumerate(c["shots"][:5]):
+        words = clean_title(p).split(" · ")[0].split()[:6]
+        lines = [" ".join(words[k:k + 2]) for k in range(0, len(words), 2)]
+        price = price_text(p)
+        if price:
+            lines.append(price)
+
+        def shot(t, img=img, lines=lines, i=i):
+            fr = motion(img, t, ["zin", "zout"][i % 2], 0.10)
+            now = min(len(lines) - 1, int(t * 1.5 * len(lines)))
+            for k, line in enumerate(lines):
+                on = k == now
+                fr = pill(fr, line, 1180 + k * 150, 82, brand if on else white, fg if on else navy,
+                          (t - k / (1.5 * len(lines))) * 7)
+            return fr
+        segs.append((shot, max(2.8, c["shot"] + .6), "fade"))
+    segs.append((outro_card(brand, fg), 2.8, None))
+    return segs
+
+
+def build_yeni(c):
+    """Yeni gelenler: acilis sorusu, urunler yumusak kayarak gecer."""
+    brand, fg, navy = c["brand"], on_color(c["brand"]), (28, 31, 59)
+    Image = c["Image"]
+
+    def intro(t):
+        return draw_text_layer(Image.new("RGB", (RW, RH), brand), [
+            (s, "bold", sz, fg, (RW // 2, y + int(60 * (1 - ease((t - k * .15) / .3)))), "mm", (t - k * .15) / .3, 0)
+            for k, (s, sz, y) in enumerate((("BU HAFTA", 150, 700), ("NE", 190, 920), ("GELDİ?", 190, 1150)))])
+    segs = [(intro, 2.2, "fade")]
+    for i, (img, p) in enumerate(c["firsts"][:5]):
+        name, price = clean_title(p).split(" · ")[0][:34], price_text(p)
+
+        def shot(t, img=img, name=name, price=price):
+            fr = pill(motion(img, t, "zin", 0.08), "YENİ", 190, 70, brand, fg, t * 5)
+            fr = pill(fr, name, 1500, 48, (255, 255, 255), navy, (t - .1) * 5)
+            return pill(fr, price, 1630, 84, brand, fg, (t - .25) * 5) if price else fr
+        segs.append((shot, max(2.6, c["shot"] + .4), "slide"))
+    segs.append((outro_card(brand, fg), 2.8, None))
+    return segs
+
+
+def build_detay(c):
+    """Bir takim, uc detay: ayni fotografta ust, alt ve yakin bakis."""
+    Image = c["Image"]
+    brand, fg, navy, white = c["brand"], on_color(c["brand"]), (28, 31, 59), (255, 255, 255)
+    sets = [x for x in c["shots"] if "TAKIM" in tr_upper(x[1].get("title", ""))]
+    if not sets:                 # ust/alt parca anlatimi yalnizca takimlarda anlamli
+        return build_yeni(c)
+    img, p = sets[0]
+    price = price_text(p)
+
+    def area(fx, fy, z):
+        w, h = int(RW / z), int(RH / z)
+        x = max(0, min(RW - w, int(RW * fx - w / 2)))
+        y = max(0, min(RH - h, int(RH * fy - h / 2)))
+        return img.crop((x, y, x + w, y + h)).resize((RW, RH), Image.LANCZOS)
+
+    def intro(t):
+        fr = pill(motion(img, t, "zin", 0.06), "Bir takım,", 1330, 110, white, navy, t * 4)
+        return pill(fr, "üç detay", 1510, 110, brand, fg, (t - .2) * 4)
+    segs = [(intro, 2.4, "fade")]
+    for i, (fy, z, label) in enumerate(((.38, 1.7, "Üst parça"), (.68, 1.7, "Alt parça"), (.24, 1.9, "Yakından bak"))):
+        base = area(.5, fy, z)
+
+        def shot(t, base=base, label=label, i=i):
+            fr = pill(motion(base, t, "zin", 0.07), str(i + 1), 170, 90, brand, fg, t * 5)
+            return pill(fr, label, 1640, 90, white, navy, (t - .15) * 5)
+        segs.append((shot, 2.2, "fade"))
+    if price:
+        segs.append((lambda t: pill(motion(img, t, "zout", 0.06), price, 1560, 110, brand, fg, t * 4), 2.4, "fade"))
+    segs.append((outro_card(brand, fg), 2.8, None))
+    return segs
+
+
+STYLE_BUILDERS = {"sinematik": build_sinematik, "editoryal": build_editoryal, "ritim": build_ritim, "kolaj": build_kolaj,
+                  "altyazi": build_altyazi, "yeni": build_yeni, "detay": build_detay}
+CLASSIC_STYLES = ["sinematik", "editoryal", "ritim", "kolaj"]   # secim yoksa otomatik donen kurgular
 
 def tr_upper(s):
     return (s or "").replace("i", "İ").replace("ı", "I").upper()
 
 
 def pick_style(state):
-    allowed = [x.strip() for x in env("REELS_STYLE_LIST", "").split(",") if x.strip() in STYLE_BUILDERS] or list(STYLE_BUILDERS)
+    allowed = [x.strip() for x in env("REELS_STYLE_LIST", "").split(",") if x.strip() in STYLE_BUILDERS] or CLASSIC_STYLES
+    if env("REELS_STYLE", "") in STYLE_BUILDERS:    # tek kurgu elle secildiyse
+        allowed = [env("REELS_STYLE", "")]
     last = (state or {}).get("last_reels_style")
     choice = random.choice([s_ for s_ in allowed if s_ != last] or allowed)
     if state is not None:

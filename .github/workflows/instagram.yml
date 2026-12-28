@@ -19,6 +19,9 @@ on:
       mode:
         description: "post, story ya da reels"
         default: "post"
+      reels_style:
+        description: "Reels kurgusu: sinematik, editoryal, ritim, kolaj, altyazi, yeni, detay (bos = otomatik)"
+        default: ""
 
 permissions:
   contents: write
@@ -48,6 +51,9 @@ jobs:
           DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
           MODE: ${{ github.event.inputs.mode }}
           SCHEDULE: ${{ github.event.schedule }}
+          REELS_STYLE: ${{ github.event.inputs.reels_style }}
+          # Relax Mode: yedi kurgunun hepsi sirayla doner
+          REELS_STYLE_LIST: ${{ vars.REELS_STYLE_LIST || 'sinematik,editoryal,ritim,kolaj,altyazi,yeni,detay' }}
         run: python bot.py
 
       - name: Yorum ve story mesajina urun linki
