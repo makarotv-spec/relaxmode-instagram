@@ -1575,12 +1575,11 @@ def build_detay(c):
         fr = pill(motion(img, t, "zin", 0.06), "Bir takım,", 1330, 110, white, navy, t * 4)
         return pill(fr, "üç detay", 1510, 110, brand, fg, (t - .2) * 4)
     segs = [(intro, 2.4, "fade")]
-    for i, (fy, z, label) in enumerate(((.38, 1.7, "Üst parça"), (.68, 1.7, "Alt parça"), (.24, 1.9, "Yakından bak"))):
+    for fy, z, label in ((.38, 1.7, "Üst parça"), (.68, 1.7, "Alt parça"), (.24, 1.9, "Yakından bak")):
         base = area(.5, fy, z)
 
-        def shot(t, base=base, label=label, i=i):
-            fr = pill(motion(base, t, "zin", 0.07), str(i + 1), 170, 90, brand, fg, t * 5)
-            return pill(fr, label, 1640, 90, white, navy, (t - .15) * 5)
+        def shot(t, base=base, label=label):
+            return pill(motion(base, t, "zin", 0.07), label, 1640, 90, white, navy, (t - .15) * 5)
         segs.append((shot, 2.2, "fade"))
     if price:
         segs.append((lambda t: pill(motion(img, t, "zout", 0.06), price, 1560, 110, brand, fg, t * 4), 2.4, "fade"))
