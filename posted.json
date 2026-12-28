@@ -5936,6 +5936,31 @@
       "caption": "",
       "at": "2026-12-28T15:01:07+00:00",
       "media_id": "18113892965255079"
+    },
+    {
+      "type": "story",
+      "id": "4996",
+      "title": "Kadın Bej %100 Pamuk Bisiklet Yaka Penye Pijama Takımı - 90796R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4996-1798473665.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-bej-100-pamuk-bisiklet-yaka-peny-9b31-b.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-bej-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90796r",
+      "caption": "",
+      "at": "2026-12-28T16:01:08+00:00",
+      "media_id": "18123029536813942"
+    },
+    {
+      "type": "reels",
+      "id": "4112,4108,3860,3848",
+      "title": "Kadın Retro Süet Kahverengi Oversize Ceket · Kadın Gri/Bej Ceket · Kadın İçi Polarlı Yağmurluk · Siyah · Kadın İçi Polarlı Yağmurluk · Kırmızı",
+      "caption": "Rahatlık ve şıklık bir arada 🌿\n\n1️⃣ Kadın Retro Süet Kahverengi Oversize Ceket – 1.499 TL yerine sepette 1.349,10 TL (Kod: D99786R)\n2️⃣ Kadın Gri/Bej Ceket – 1.499 TL yerine sepette 1.349,10 TL (Kod: 1900R)\n3️⃣ Kadın İçi Polarlı Yağmurluk · Siyah – 2.700 TL yerine sepette 2.430 TL (Kod: R1019R)\n4️⃣ Kadın İçi Polarlı Yağmurluk · Kırmızı – 2.700 TL yerine sepette 2.430 TL (Kod: R1019R)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nHangisini dolabınıza eklerdiniz? Yorumlara yazın 💬\n\n#relaxmode #reels #ceket #kadınceket #kadınmodası #mont #kadınmont",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1798473710.jpg",
+      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1798473710.mp4",
+      "category": "Kadın > Ceket",
+      "link": "https://www.relaxmode.com.tr/kadin-retro-suet-kahverengi-oversize-ceket-d99786r",
+      "style": "ritim",
+      "at": "2026-12-28T16:01:53+00:00",
+      "media_id": "18044693117902550"
     }
   ],
   "preview": [
@@ -6420,7 +6445,8 @@
     "p-584",
     "p-626",
     "p-573",
-    "p-440"
+    "p-440",
+    "p-595"
   ],
   "story_skipped": {
     "p-574": {
@@ -6430,11 +6456,11 @@
     }
   },
   "last_opener": "Rahatlıktan ödün vermeyenlere 🌿",
-  "last_reels_style": "sinematik",
-  "last_reels_title": "RAHATLIK ZAMANI",
-  "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
-  "last_reels_opener": "Bu haftanın en sevilenleri 🤍",
-  "last_reels_question": "Favorinizin numarasını yorumlara bırakın 👇",
+  "last_reels_style": "ritim",
+  "last_reels_title": "YENİ FAVORİLERİN",
+  "last_reels_words": "KONFOR.|STİL.|SEN.",
+  "last_reels_opener": "Rahatlık ve şıklık bir arada 🌿",
+  "last_reels_question": "Hangisini dolabınıza eklerdiniz? Yorumlara yazın 💬",
   "reels_skipped": {},
   "reels_posted": [
     "p-388",
@@ -6454,14 +6480,10 @@
     "p-439",
     "p-396|Antrasit",
     "p-601",
-    "p-388|Siyah",
-    "p-388|Kırmızı",
     "p-596",
     "p-569",
     "p-588",
     "p-580",
-    "p-420",
-    "p-421",
     "p-181|Siyah",
     "p-185|Lacivert",
     "p-204|Siyah",
@@ -6476,10 +6498,14 @@
     "p-619",
     "p-615",
     "p-618",
-    "p-440"
+    "p-440",
+    "p-421",
+    "p-420",
+    "p-388|Siyah",
+    "p-388|Kırmızı"
   ],
-  "last_reels_day": "2026-12-26",
-  "last_story_slot": "2026-12-28T15",
+  "last_reels_day": "2026-12-28",
+  "last_story_slot": "2026-12-28T16",
   "last_post_day": "2026-12-28",
   "codes": [
     [
