@@ -5961,6 +5961,18 @@
       "style": "ritim",
       "at": "2026-12-28T16:01:53+00:00",
       "media_id": "18044693117902550"
+    },
+    {
+      "type": "story",
+      "id": "3369",
+      "title": "Kadın 3 İplik Lastik Paça Eşofman Alt - 40160",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3369-1798477265.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-lastik-paca-esofman-alt--1-4385.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-lastik-paca-esofman-alt-40160-293",
+      "caption": "",
+      "at": "2026-12-28T17:01:09+00:00",
+      "media_id": "18124167352804339"
     }
   ],
   "preview": [
@@ -6446,7 +6458,8 @@
     "p-626",
     "p-573",
     "p-440",
-    "p-595"
+    "p-595",
+    "p-293"
   ],
   "story_skipped": {
     "p-574": {
@@ -6505,7 +6518,7 @@
     "p-388|Kırmızı"
   ],
   "last_reels_day": "2026-12-28",
-  "last_story_slot": "2026-12-28T16",
+  "last_story_slot": "2026-12-28T17",
   "last_post_day": "2026-12-28",
   "codes": [
     [
