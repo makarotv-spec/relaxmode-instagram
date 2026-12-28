@@ -5851,6 +5851,18 @@
       "caption": "",
       "at": "2026-12-28T09:00:59+00:00",
       "media_id": "18666469879038989"
+    },
+    {
+      "type": "story",
+      "id": "4082",
+      "title": "Kadın Siyah Tokalı Pantolon - 200R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4082-1798452060.jpg",
+      "category": "Kadın > Pantolon",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-siyah-tokali-pantolon-200r-c-4654.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-siyah-tokali-pantolon-200r",
+      "caption": "",
+      "at": "2026-12-28T10:01:03+00:00",
+      "media_id": "17874240192661802"
     }
   ],
   "preview": [
@@ -6329,7 +6341,8 @@
     "p-596",
     "p-619",
     "p-620",
-    "p-170|Mor"
+    "p-170|Mor",
+    "p-414"
   ],
   "story_skipped": {
     "p-574": {
@@ -6388,7 +6401,7 @@
     "p-440"
   ],
   "last_reels_day": "2026-12-26",
-  "last_story_slot": "2026-12-28T09",
+  "last_story_slot": "2026-12-28T10",
   "last_post_day": "2026-12-27",
   "codes": [
     [
