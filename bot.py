@@ -1528,7 +1528,7 @@ def on_color(bg):
     return (28, 31, 59) if .2126 * ch(bg[0]) + .7152 * ch(bg[1]) + .0722 * ch(bg[2]) > .3 else (255, 255, 255)
 
 
-def pill(frame, text, y, size, bg, fg, a=1.0):
+def pill(frame, text, y, size, bg, fg, a=1.0, left=None):
     """Ortalanmis yuvarlak kutu icinde yazi. a: belirme orani 0-1."""
     Image, ImageDraw, _, _ = pil()
     a = ease(a)
@@ -1543,8 +1543,9 @@ def pill(frame, text, y, size, bg, fg, a=1.0):
     layer = Image.new("RGBA", (RW, RH), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
     y += int(40 * (1 - a))
-    d.rounded_rectangle(((RW - w) // 2, y - h // 2, (RW + w) // 2, y + h // 2), 28, fill=tuple(bg) + (int(255 * a),))
-    d.text((RW // 2, y), text, font=f, fill=tuple(fg) + (int(255 * a),), anchor="mm")
+    x0 = (RW - w) // 2 if left is None else left      # left verilirse sola yaslanir
+    d.rounded_rectangle((x0, y - h // 2, x0 + w, y + h // 2), 28, fill=tuple(bg) + (int(255 * a),))
+    d.text((x0 + w // 2, y), text, font=f, fill=tuple(fg) + (int(255 * a),), anchor="mm")
     return Image.alpha_composite(frame.convert("RGBA"), layer).convert("RGB")
 
 
@@ -1596,7 +1597,7 @@ def build_yeni(c):
         name, price = clean_title(p).split(" · ")[0][:34], price_text(p)
 
         def shot(t, img=img, name=name, price=price):
-            fr = pill(motion(img, t, "zin", 0.08), "YENİ", 190, 70, brand, fg, t * 5)
+            fr = pill(motion(img, t, "zin", 0.08), "YENİ", 190, 70, brand, fg, t * 5, left=50)
             fr = pill(fr, name, 1500, 48, (255, 255, 255), navy, (t - .1) * 5)
             return pill(fr, price, 1630, 84, brand, fg, (t - .25) * 5) if price else fr
         segs.append((shot, max(3.0, c["shot"] + .8), ["strips", "whip", "wipe", "circle"][i % 4]))
