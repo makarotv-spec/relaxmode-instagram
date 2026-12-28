@@ -1103,6 +1103,9 @@ MUSIC_FEEL = {
     "editoryal": dict(kick="lofi", hats="swing", bass="pluck", arp=0.5, swing=0.18, pad=0.85),
     "ritim":     dict(kick="four", hats="16", bass="octave", arp=0.7, swing=0.0, pad=0.6),
     "kolaj":     dict(kick="pop", hats="8", bass="pluck", arp=0.6, swing=0.0, pad=0.8),
+    "altyazi":   dict(kick="pop", hats="8", bass="pluck", arp=0.55, swing=0.08, pad=0.7),
+    "yeni":      dict(kick="four", hats="8", bass="octave", arp=0.6, swing=0.0, pad=0.75),
+    "detay":     dict(kick="half", hats="soft", bass="long", arp=0.4, swing=0.1, pad=1.0),
 }
 
 
