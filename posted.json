@@ -27,7 +27,8 @@
     "p-577",
     "p-181|Yeşil",
     "p-204|Lacivert",
-    "p-595"
+    "p-595",
+    "p-185|Siyah"
   ],
   "skipped": {},
   "history": [
@@ -5863,6 +5864,30 @@
       "caption": "",
       "at": "2026-12-28T10:01:03+00:00",
       "media_id": "17874240192661802"
+    },
+    {
+      "type": "story",
+      "id": "4940",
+      "title": "Kadın Pembe Waffle Uzunkol Cepli Bisiklet Yaka Pijama Takımı - 8940-6R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4940-1798455661.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-pembe-waffle-uzunkol-cepli-bisik-94-a7c.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-pembe-waffle-uzunkol-cepli-bisiklet-yaka-pijama-takimi-8940-6r",
+      "caption": "",
+      "at": "2026-12-28T11:01:04+00:00",
+      "media_id": "18161396761555017"
+    },
+    {
+      "type": "post",
+      "id": "2631",
+      "title": "Kadın 3 İplik  Eşofman Altı - 40074",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40074-405afc.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40074-405afc.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40074-185",
+      "caption": "Rahatlıktan ödün vermeyenlere 🌿\n\n✨ Kadın 3 İplik Eşofman Altı · Siyah\n💰 750 TL\n🧵 Ürün Kumaş Özelliği: %100 COTTON\n🏷️ Ürün kodu: 40074\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #eşofmanaltı #kadıneşofmanaltı #kadınmodası",
+      "at": "2026-12-28T11:01:16+00:00",
+      "media_id": "18441342349147508"
     }
   ],
   "preview": [
@@ -6342,7 +6367,8 @@
     "p-619",
     "p-620",
     "p-170|Mor",
-    "p-414"
+    "p-414",
+    "p-582"
   ],
   "story_skipped": {
     "p-574": {
@@ -6351,7 +6377,7 @@
       "at": "2026-12-26T13:01:14+00:00"
     }
   },
-  "last_opener": "Evde rahatlığın keyfini çıkarın 🌙",
+  "last_opener": "Rahatlıktan ödün vermeyenlere 🌿",
   "last_reels_style": "sinematik",
   "last_reels_title": "RAHATLIK ZAMANI",
   "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
@@ -6401,8 +6427,8 @@
     "p-440"
   ],
   "last_reels_day": "2026-12-26",
-  "last_story_slot": "2026-12-28T10",
-  "last_post_day": "2026-12-27",
+  "last_story_slot": "2026-12-28T11",
+  "last_post_day": "2026-12-28",
   "codes": [
     [
       "27011R",
