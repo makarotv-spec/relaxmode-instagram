@@ -6130,6 +6130,18 @@
       "caption": "",
       "at": "2026-12-29T13:01:21+00:00",
       "media_id": "18104813393383543"
+    },
+    {
+      "type": "story",
+      "id": "2931",
+      "title": "Kadın Dantelli Viskon Pijama Takım - 10762",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2931-1798552861.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-dantelli-viskon-pijama-takim-107-296-88.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-dantelli-viskon-pijama-takim-10762-222",
+      "caption": "",
+      "at": "2026-12-29T14:01:04+00:00",
+      "media_id": "18114249764367990"
     }
   ],
   "preview": [
@@ -6628,9 +6640,16 @@
     "p-232",
     "p-192",
     "p-609",
-    "p-229"
+    "p-229",
+    "p-222"
   ],
-  "story_skipped": {},
+  "story_skipped": {
+    "p-574": {
+      "reason": "uygun gorsel yok",
+      "title": "Erkek Siyah Dokuma Pazen Apaj Yaka Pijama Takımı",
+      "at": "2026-12-29T14:00:57+00:00"
+    }
+  },
   "last_opener": "Evde rahatlığın keyfini çıkarın 🌙",
   "last_reels_style": "ritim",
   "last_reels_title": "YENİ FAVORİLERİN",
@@ -6681,7 +6700,7 @@
     "p-388|Kırmızı"
   ],
   "last_reels_day": "2026-12-28",
-  "last_story_slot": "2026-12-29T13",
+  "last_story_slot": "2026-12-29T14",
   "last_post_day": "2026-12-29",
   "codes": [
     [
