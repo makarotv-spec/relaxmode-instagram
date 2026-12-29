@@ -6094,6 +6094,18 @@
       "caption": "",
       "at": "2026-12-29T10:00:58+00:00",
       "media_id": "17959937604346697"
+    },
+    {
+      "type": "story",
+      "id": "2694",
+      "title": "Kadın Havlu Elbise - 45054",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2694-1798542060.jpg",
+      "category": "Kadın > Elbise",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-havlu-elbise-45054-0-4466.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-havlu-elbise-45054-192",
+      "caption": "",
+      "at": "2026-12-29T11:01:03+00:00",
+      "media_id": "18031499453944687"
     }
   ],
   "preview": [
@@ -6589,7 +6601,8 @@
     "p-568",
     "p-204|Lacivert",
     "p-182|Bej",
-    "p-232"
+    "p-232",
+    "p-192"
   ],
   "story_skipped": {
     "p-574": {
@@ -6648,7 +6661,7 @@
     "p-388|Kırmızı"
   ],
   "last_reels_day": "2026-12-28",
-  "last_story_slot": "2026-12-29T10",
+  "last_story_slot": "2026-12-29T11",
   "last_post_day": "2026-12-29",
   "codes": [
     [
