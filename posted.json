@@ -6118,6 +6118,18 @@
       "caption": "",
       "at": "2026-12-29T12:01:03+00:00",
       "media_id": "18079574615780135"
+    },
+    {
+      "type": "story",
+      "id": "2956",
+      "title": "Kadın Gömlek Gecelik - 15226",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2956-1798549278.jpg",
+      "category": "Kadın > Gecelik",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-gomlek-gecelik-15226--42ca-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-gomlek-gecelik-15226-229",
+      "caption": "",
+      "at": "2026-12-29T13:01:21+00:00",
+      "media_id": "18104813393383543"
     }
   ],
   "preview": [
@@ -6255,7 +6267,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-29T07:00:54+00:00"
+      "at": "2026-12-29T13:00:56+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -6333,7 +6345,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-29T07:00:54+00:00"
+      "at": "2026-12-29T13:00:56+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -6373,7 +6385,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-29T07:00:54+00:00"
+      "at": "2026-12-29T13:00:56+00:00"
     }
   },
   "categories": [
@@ -6615,15 +6627,10 @@
     "p-182|Bej",
     "p-232",
     "p-192",
-    "p-609"
+    "p-609",
+    "p-229"
   ],
-  "story_skipped": {
-    "p-574": {
-      "reason": "uygun gorsel yok",
-      "title": "Erkek Siyah Dokuma Pazen Apaj Yaka Pijama Takımı",
-      "at": "2026-12-26T13:01:14+00:00"
-    }
-  },
+  "story_skipped": {},
   "last_opener": "Evde rahatlığın keyfini çıkarın 🌙",
   "last_reels_style": "ritim",
   "last_reels_title": "YENİ FAVORİLERİN",
@@ -6674,7 +6681,7 @@
     "p-388|Kırmızı"
   ],
   "last_reels_day": "2026-12-28",
-  "last_story_slot": "2026-12-29T12",
+  "last_story_slot": "2026-12-29T13",
   "last_post_day": "2026-12-29",
   "codes": [
     [
