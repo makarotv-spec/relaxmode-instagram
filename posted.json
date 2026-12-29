@@ -6226,6 +6226,25 @@
       "caption": "",
       "at": "2026-12-29T21:01:03+00:00",
       "media_id": "18139955401665576"
+    },
+    {
+      "type": "reels",
+      "id": "5108,5073,3000,5077",
+      "title": "Kadın Kahve Melanj %100 Pamuk Pijama Takımı · Kadın Yeni Yıl Temalı Siyah Yumoş Viskon Pijama Takım · Kadın Gömlek Gecelik · Kadın Yeni Yıl Temalı Antrasit Yumoş Viskon Pijama Takım",
+      "caption": "Günün favorileri sizlerle ✨\n\n1️⃣ Kadın Kahve Melanj %100 Pamuk Pijama Takımı – 1.750 TL yerine sepette 1.575 TL (Kod: 2805-3R)\n2️⃣ Kadın Yeni Yıl Temalı Siyah Yumoş Viskon Pijama Takım – 2.310 TL yerine sepette 2.079 TL (Kod: 30211R)\n3️⃣ Kadın Gömlek Gecelik – 750 TL (Kod: 15228)\n4️⃣ Kadın Yeni Yıl Temalı Antrasit Yumoş Viskon Pijama Takım – 2.310 TL yerine sepette 2.079 TL (Kod: 30211R)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nFavorinizin numarasını yorumlara bırakın 👇\n\n#relaxmode #reels #pijamatakım #kadınpijamatakım #kadınmodası",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1798581596.jpg",
+      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1798581596.mp4",
+      "category": "Kadın > Pijama Takım",
+      "link": "https://www.relaxmode.com.tr/kadin-kahve-melanj-100-pamuk-pijama-takimi-2805-3r",
+      "links": [
+        "https://www.relaxmode.com.tr/kadin-kahve-melanj-100-pamuk-pijama-takimi-2805-3r",
+        "https://www.relaxmode.com.tr/kadin-yeni-yil-temali-siyah-yumos-viskon-pijama-takim-30211r",
+        "https://www.relaxmode.com.tr/kadin-gomlek-gecelik-15228-240",
+        "https://www.relaxmode.com.tr/kadin-yeni-yil-temali-antrasit-yumos-viskon-pijama-takim-30211r"
+      ],
+      "style": "editoryal",
+      "at": "2026-12-29T22:00:00+00:00",
+      "media_id": "18148925419716532"
     }
   ],
   "preview": [
@@ -6742,11 +6761,11 @@
     }
   },
   "last_opener": "Evde rahatlığın keyfini çıkarın 🌙",
-  "last_reels_style": "ritim",
-  "last_reels_title": "YENİ FAVORİLERİN",
-  "last_reels_words": "KONFOR.|STİL.|SEN.",
-  "last_reels_opener": "Rahatlık ve şıklık bir arada 🌿",
-  "last_reels_question": "Hangisini dolabınıza eklerdiniz? Yorumlara yazın 💬",
+  "last_reels_style": "editoryal",
+  "last_reels_title": "BU HAFTA NE GİYSEK?",
+  "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
+  "last_reels_opener": "Günün favorileri sizlerle ✨",
+  "last_reels_question": "Favorinizin numarasını yorumlara bırakın 👇",
   "reels_skipped": {},
   "reels_posted": [
     "p-388",
@@ -6788,9 +6807,13 @@
     "p-421",
     "p-420",
     "p-388|Siyah",
-    "p-388|Kırmızı"
+    "p-388|Kırmızı",
+    "p-622",
+    "p-613",
+    "p-240",
+    "p-614"
   ],
-  "last_reels_day": "2026-12-28",
+  "last_reels_day": "2026-12-30",
   "last_story_slot": "2026-12-29T21",
   "last_post_day": "2026-12-29",
   "codes": [
