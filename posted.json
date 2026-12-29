@@ -6106,6 +6106,18 @@
       "caption": "",
       "at": "2026-12-29T11:01:03+00:00",
       "media_id": "18031499453944687"
+    },
+    {
+      "type": "story",
+      "id": "5053",
+      "title": "Erkek Kahve%100 Pamuk Patlı Penye Pijama Takımı - 65146R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5053-1798545659.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-kahve100-pamuk-patli-penye-pijam-6-ca65.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-kahve100-pamuk-patli-penye-pijama-takimi-65146r1",
+      "caption": "",
+      "at": "2026-12-29T12:01:03+00:00",
+      "media_id": "18079574615780135"
     }
   ],
   "preview": [
@@ -6602,7 +6614,8 @@
     "p-204|Lacivert",
     "p-182|Bej",
     "p-232",
-    "p-192"
+    "p-192",
+    "p-609"
   ],
   "story_skipped": {
     "p-574": {
@@ -6661,7 +6674,7 @@
     "p-388|Kırmızı"
   ],
   "last_reels_day": "2026-12-28",
-  "last_story_slot": "2026-12-29T11",
+  "last_story_slot": "2026-12-29T12",
   "last_post_day": "2026-12-29",
   "codes": [
     [
