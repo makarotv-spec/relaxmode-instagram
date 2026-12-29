@@ -6214,6 +6214,18 @@
       "caption": "",
       "at": "2026-12-29T20:01:00+00:00",
       "media_id": "18119397683582528"
+    },
+    {
+      "type": "story",
+      "id": "2631",
+      "title": "Kadın 3 İplik  Eşofman Altı - 40074",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2631-1798578060.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40074-405afc.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40074-185",
+      "caption": "",
+      "at": "2026-12-29T21:01:03+00:00",
+      "media_id": "18139955401665576"
     }
   ],
   "preview": [
@@ -6475,17 +6487,17 @@
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      88,
+      87,
       "site"
     ],
     [
       "%70'E VARAN İNDİRİMLİ ÜRÜNLER",
-      133,
+      132,
       "site"
     ],
     [
       "SEÇİLİ ÜRÜNLER 550TL 650TL 750TL",
-      48,
+      47,
       "site"
     ],
     [
@@ -6535,7 +6547,7 @@
     ],
     [
       "Kadın",
-      128,
+      127,
       "xml"
     ],
     [
@@ -6550,7 +6562,7 @@
     ],
     [
       "Kadın > Eşofman Altı",
-      23,
+      22,
       "xml"
     ],
     [
@@ -6719,7 +6731,8 @@
     "p-404",
     "p-204|Siyah",
     "p-622",
-    "p-403|Siyah"
+    "p-403|Siyah",
+    "p-185|Siyah"
   ],
   "story_skipped": {
     "p-574": {
@@ -6778,7 +6791,7 @@
     "p-388|Kırmızı"
   ],
   "last_reels_day": "2026-12-28",
-  "last_story_slot": "2026-12-29T20",
+  "last_story_slot": "2026-12-29T21",
   "last_post_day": "2026-12-29",
   "codes": [
     [
