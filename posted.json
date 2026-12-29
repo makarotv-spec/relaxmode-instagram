@@ -6046,6 +6046,18 @@
       "caption": "",
       "at": "2026-12-29T01:42:01+00:00",
       "media_id": "18132111850912800"
+    },
+    {
+      "type": "story",
+      "id": "4875",
+      "title": "Erkek Lacivert Polo Yaka Pijama Takımı - DM26112R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4875-1798527672.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-lacivert-polo-yaka-pijama-takimi-7c225-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-lacivert-polo-yaka-pijama-takimi-dm26112r",
+      "caption": "",
+      "at": "2026-12-29T07:01:16+00:00",
+      "media_id": "17919391629580326"
     }
   ],
   "preview": [
@@ -6183,7 +6195,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-28T20:01:12+00:00"
+      "at": "2026-12-29T07:00:54+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -6261,7 +6273,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-28T20:01:12+00:00"
+      "at": "2026-12-29T07:00:54+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -6301,7 +6313,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-28T20:01:12+00:00"
+      "at": "2026-12-29T07:00:54+00:00"
     }
   },
   "categories": [
@@ -6537,7 +6549,8 @@
     "p-623",
     "p-583",
     "p-610",
-    "p-427"
+    "p-427",
+    "p-568"
   ],
   "story_skipped": {
     "p-574": {
@@ -6596,7 +6609,7 @@
     "p-388|Kırmızı"
   ],
   "last_reels_day": "2026-12-28",
-  "last_story_slot": "2026-12-29T01",
+  "last_story_slot": "2026-12-29T07",
   "last_post_day": "2026-12-29",
   "codes": [
     [
