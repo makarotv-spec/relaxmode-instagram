@@ -35,17 +35,6 @@
   "history": [
     {
       "type": "story",
-      "id": "3945",
-      "title": "Erkek Pantolon - 2799R",
-      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Ferkek-pantolon-2799r-ba-7a9.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "category": "Erkek > Pantolon",
-      "link": "https://www.relaxmode.com.tr/erkek-pantolon-2799r",
-      "caption": "",
-      "at": "2026-11-30T12:52:58+00:00",
-      "media_id": "17970011463253641"
-    },
-    {
-      "type": "story",
       "id": "2626",
       "title": "Kadın 3 İplik  Eşofman Altı - 40074",
       "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40074-8-51f1.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
@@ -6259,6 +6248,18 @@
       "caption": "",
       "at": "2026-12-30T08:00:57+00:00",
       "media_id": "18124291586007121"
+    },
+    {
+      "type": "story",
+      "id": "2564",
+      "title": "Kadın 3 İplik  Eşofman Altı - 40070",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2564-1798621262.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40070-f74-8e.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40070",
+      "caption": "",
+      "at": "2026-12-30T09:01:04+00:00",
+      "media_id": "17967755583083338"
     }
   ],
   "preview": [
@@ -6768,7 +6769,8 @@
     "p-185|Siyah",
     "p-226",
     "p-625",
-    "p-185|Lacivert"
+    "p-185|Lacivert",
+    "p-182|Siyah"
   ],
   "story_skipped": {
     "p-574": {
@@ -6831,7 +6833,7 @@
     "p-614"
   ],
   "last_reels_day": "2026-12-30",
-  "last_story_slot": "2026-12-30T08",
+  "last_story_slot": "2026-12-30T09",
   "last_post_day": "2026-12-29",
   "codes": [
     [
