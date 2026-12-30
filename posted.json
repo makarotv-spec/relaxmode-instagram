@@ -36,19 +36,6 @@
   "history": [
     {
       "type": "reels",
-      "id": "4112,4108",
-      "title": "Kadın Retro Süet Kahverengi Oversize Ceket · Kadın Gri/Bej Ceket",
-      "caption": "Rahatlık ve şıklık bir arada 🌿\n\n1️⃣ Kadın Retro Süet Kahverengi Oversize Ceket – 5.500 TL yerine 1.499 TL (Kod: D99786R)\n2️⃣ Kadın Gri/Bej Ceket – 5.015 TL yerine 1.499 TL (Kod: 1900R)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nHangisini dolabınıza eklerdiniz? Yorumlara yazın 💬\n\n#relaxmode #reels #ceket #kadınceket #kadınmodası",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1796056962.jpg",
-      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1796056962.mp4",
-      "category": "Kadın > Ceket",
-      "link": "https://www.relaxmode.com.tr/kadin-retro-suet-kahverengi-oversize-ceket-d99786r",
-      "style": "kolaj",
-      "at": "2026-11-30T16:42:45+00:00",
-      "media_id": "18103274279449058"
-    },
-    {
-      "type": "reels",
       "id": "3848,4112,4108",
       "title": "Kadın İçi Polarlı Yağmurluk · Kadın Retro Süet Kahverengi Oversize Ceket · Kadın Gri/Bej Ceket",
       "caption": "Bu haftanın en sevilenleri 🤍\n\n1️⃣ Kadın İçi Polarlı Yağmurluk – 4.600 TL yerine 2.700 TL (Kod: R1019R)\n2️⃣ Kadın Retro Süet Kahverengi Oversize Ceket – 5.500 TL yerine 1.499 TL (Kod: D99786R)\n3️⃣ Kadın Gri/Bej Ceket – 5.015 TL yerine 1.499 TL (Kod: 1900R)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nFavorinizin numarasını yorumlara bırakın 👇\n\n#relaxmode #reels #mont #kadınmont #kadınmodası #ceket #kadınceket",
@@ -6262,6 +6249,18 @@
       "caption": "",
       "at": "2026-12-30T13:01:28+00:00",
       "media_id": "18117812357626279"
+    },
+    {
+      "type": "story",
+      "id": "4082",
+      "title": "Kadın Siyah Tokalı Pantolon - 200R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4082-1798639261.jpg",
+      "category": "Kadın > Pantolon",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-siyah-tokali-pantolon-200r-c-4654.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-siyah-tokali-pantolon-200r",
+      "caption": "",
+      "at": "2026-12-30T14:01:04+00:00",
+      "media_id": "18113582471208074"
     }
   ],
   "preview": [
@@ -6675,7 +6674,8 @@
     "p-413",
     "p-181|Siyah",
     "p-610",
-    "p-571"
+    "p-571",
+    "p-414"
   ],
   "story_skipped": {
     "p-574": {
@@ -6738,7 +6738,7 @@
     "p-614"
   ],
   "last_reels_day": "2026-12-30",
-  "last_story_slot": "2026-12-30T13",
+  "last_story_slot": "2026-12-30T14",
   "last_post_day": "2026-12-30",
   "codes": [
     [
