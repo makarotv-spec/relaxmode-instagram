@@ -35,19 +35,6 @@
   "skipped": {},
   "history": [
     {
-      "type": "reels",
-      "id": "3848,4112,4108",
-      "title": "Kadın İçi Polarlı Yağmurluk · Kadın Retro Süet Kahverengi Oversize Ceket · Kadın Gri/Bej Ceket",
-      "caption": "Bu haftanın en sevilenleri 🤍\n\n1️⃣ Kadın İçi Polarlı Yağmurluk – 4.600 TL yerine 2.700 TL (Kod: R1019R)\n2️⃣ Kadın Retro Süet Kahverengi Oversize Ceket – 5.500 TL yerine 1.499 TL (Kod: D99786R)\n3️⃣ Kadın Gri/Bej Ceket – 5.015 TL yerine 1.499 TL (Kod: 1900R)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nFavorinizin numarasını yorumlara bırakın 👇\n\n#relaxmode #reels #mont #kadınmont #kadınmodası #ceket #kadınceket",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1796058547.jpg",
-      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1796058547.mp4",
-      "category": "Kadın > Mont",
-      "link": "https://www.relaxmode.com.tr/kadin-ici-polarli-yagmurluk-r1019r",
-      "style": "ritim",
-      "at": "2026-11-30T17:09:10+00:00",
-      "media_id": "18128968894686662"
-    },
-    {
       "type": "story",
       "id": "4937",
       "title": "Kadın Lacivert Waffle Göğüs Cepli Uzunkol Pijama Takımı - 8980-2R",
@@ -6261,6 +6248,18 @@
       "caption": "",
       "at": "2026-12-30T14:01:04+00:00",
       "media_id": "18113582471208074"
+    },
+    {
+      "type": "story",
+      "id": "2944",
+      "title": "Kadın Gömlek Pijama Takım - 10778",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2944-1798642859.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-gomlek-pijama-takim-10778-02f418.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-gomlek-pijama-takim-10778-226",
+      "caption": "",
+      "at": "2026-12-30T15:01:02+00:00",
+      "media_id": "18159284080550376"
     }
   ],
   "preview": [
@@ -6675,7 +6674,8 @@
     "p-181|Siyah",
     "p-610",
     "p-571",
-    "p-414"
+    "p-414",
+    "p-226"
   ],
   "story_skipped": {
     "p-574": {
@@ -6738,7 +6738,7 @@
     "p-614"
   ],
   "last_reels_day": "2026-12-30",
-  "last_story_slot": "2026-12-30T14",
+  "last_story_slot": "2026-12-30T15",
   "last_post_day": "2026-12-30",
   "codes": [
     [
