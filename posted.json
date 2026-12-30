@@ -36,18 +36,6 @@
   "history": [
     {
       "type": "story",
-      "id": "4937",
-      "title": "Kadın Lacivert Waffle Göğüs Cepli Uzunkol Pijama Takımı - 8980-2R",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4937-1796061245.jpg",
-      "category": "Kadın > Pijama Takım",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-lacivert-waffle-gogus-cepli-uzun-c1-898.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kadin-lacivert-waffle-gogus-cepli-uzunkol-pijama-takimi-8980-2r",
-      "caption": "",
-      "at": "2026-11-30T17:54:08+00:00",
-      "media_id": "18132476795485114"
-    },
-    {
-      "type": "story",
       "id": "5029",
       "title": "Kadın Gri Termal Bisiklet Yaka Pijama Takımı - 7900-7R",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5029-1796064749.jpg",
@@ -6260,6 +6248,18 @@
       "caption": "",
       "at": "2026-12-30T15:01:02+00:00",
       "media_id": "18159284080550376"
+    },
+    {
+      "type": "story",
+      "id": "2970",
+      "title": "Kadın V Yaka Pijama Takım - 10775",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2970-1798646466.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-v-yaka-pijama-takim-10775-0c3-b5.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-v-yaka-pijama-takim-10775-232",
+      "caption": "",
+      "at": "2026-12-30T16:01:09+00:00",
+      "media_id": "17904545469681814"
     }
   ],
   "preview": [
@@ -6675,7 +6675,8 @@
     "p-610",
     "p-571",
     "p-414",
-    "p-226"
+    "p-226",
+    "p-232"
   ],
   "story_skipped": {
     "p-574": {
@@ -6738,7 +6739,7 @@
     "p-614"
   ],
   "last_reels_day": "2026-12-30",
-  "last_story_slot": "2026-12-30T15",
+  "last_story_slot": "2026-12-30T16",
   "last_post_day": "2026-12-30",
   "codes": [
     [
