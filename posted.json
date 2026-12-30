@@ -35,17 +35,6 @@
   "history": [
     {
       "type": "story",
-      "id": "2626",
-      "title": "Kadın 3 İplik  Eşofman Altı - 40074",
-      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40074-8-51f1.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "category": "Kadın > Eşofman Altı",
-      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40074-185",
-      "caption": "",
-      "at": "2026-11-30T13:00:23+00:00",
-      "media_id": "18181212595474226"
-    },
-    {
-      "type": "story",
       "id": "5007",
       "title": "Kadın Siyah İnce Bisiklet Yaka Pijama Takımı - 11121989",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5007-1796047060.jpg",
@@ -6260,6 +6249,18 @@
       "caption": "",
       "at": "2026-12-30T09:01:04+00:00",
       "media_id": "17967755583083338"
+    },
+    {
+      "type": "story",
+      "id": "5116",
+      "title": "Kadın Lacivert Viskon Karışımlı Penye Bisiklet Yaka Pijama Takımı - 7600-37R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5116-1798624860.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-lacivert-viskon-karisimli-penye--dd-0ab.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-murdum-viskon-karisimli-penye-bisiklet-yaka-pijama-takimi-7600-37r",
+      "caption": "",
+      "at": "2026-12-30T10:01:02+00:00",
+      "media_id": "18135160655492719"
     }
   ],
   "preview": [
@@ -6770,7 +6771,8 @@
     "p-226",
     "p-625",
     "p-185|Lacivert",
-    "p-182|Siyah"
+    "p-182|Siyah",
+    "p-624"
   ],
   "story_skipped": {
     "p-574": {
@@ -6833,7 +6835,7 @@
     "p-614"
   ],
   "last_reels_day": "2026-12-30",
-  "last_story_slot": "2026-12-30T09",
+  "last_story_slot": "2026-12-30T10",
   "last_post_day": "2026-12-29",
   "codes": [
     [
