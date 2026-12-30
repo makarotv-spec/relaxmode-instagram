@@ -35,17 +35,6 @@
   "history": [
     {
       "type": "story",
-      "id": "4274",
-      "title": "V Yaka İnce Askı Mayo Beyaz - M2813R",
-      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fv-yaka-ince-aski-mayo-beyaz-m2813r--4a44-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "category": "Mayo",
-      "link": "https://www.relaxmode.com.tr/v-yaka-ince-aski-mayo-beyaz-m2813r",
-      "caption": "",
-      "at": "2026-11-30T12:49:41+00:00",
-      "media_id": "18137232862667257"
-    },
-    {
-      "type": "story",
       "id": "3945",
       "title": "Erkek Pantolon - 2799R",
       "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Ferkek-pantolon-2799r-ba-7a9.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
@@ -6258,6 +6247,18 @@
       "caption": "",
       "at": "2026-12-30T07:01:21+00:00",
       "media_id": "18142392970739800"
+    },
+    {
+      "type": "story",
+      "id": "2626",
+      "title": "Kadın 3 İplik  Eşofman Altı - 40074",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2626-1798617655.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40074-8-51f1.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40074-185",
+      "caption": "",
+      "at": "2026-12-30T08:00:57+00:00",
+      "media_id": "18124291586007121"
     }
   ],
   "preview": [
@@ -6766,7 +6767,8 @@
     "p-403|Siyah",
     "p-185|Siyah",
     "p-226",
-    "p-625"
+    "p-625",
+    "p-185|Lacivert"
   ],
   "story_skipped": {
     "p-574": {
@@ -6829,7 +6831,7 @@
     "p-614"
   ],
   "last_reels_day": "2026-12-30",
-  "last_story_slot": "2026-12-30T07",
+  "last_story_slot": "2026-12-30T08",
   "last_post_day": "2026-12-29",
   "codes": [
     [
