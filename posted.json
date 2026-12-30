@@ -36,18 +36,6 @@
   "history": [
     {
       "type": "story",
-      "id": "5047",
-      "title": "Erkek Siyah Ekose Termal Pijama Takımı - CY4014",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5047-1796068594.jpg",
-      "category": "Erkek > Pijama Takımı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-siyah-ekose-termal-patli-pijama--6861b7.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/erkek-siyah-ekose-termal-pijama-takimi-cy4014",
-      "caption": "",
-      "at": "2026-11-30T19:56:37+00:00",
-      "media_id": "18397150312229676"
-    },
-    {
-      "type": "story",
       "id": "2591",
       "title": "Kadın 3 İplik  Eşofman Altı - 40070",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2591-1796071013.jpg",
@@ -6260,6 +6248,18 @@
       "caption": "",
       "at": "2026-12-30T17:01:06+00:00",
       "media_id": "18364922968175694"
+    },
+    {
+      "type": "story",
+      "id": "3000",
+      "title": "Kadın Gömlek Gecelik - 15228",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3000-1798653663.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-gomlek-gecelik-15228-5d-bd1.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-gomlek-gecelik-15228-240",
+      "caption": "",
+      "at": "2026-12-30T18:01:05+00:00",
+      "media_id": "17916017907596583"
     }
   ],
   "preview": [
@@ -6677,7 +6677,8 @@
     "p-414",
     "p-226",
     "p-232",
-    "p-204|Lacivert"
+    "p-204|Lacivert",
+    "p-240"
   ],
   "story_skipped": {
     "p-574": {
@@ -6740,7 +6741,7 @@
     "p-614"
   ],
   "last_reels_day": "2026-12-30",
-  "last_story_slot": "2026-12-30T17",
+  "last_story_slot": "2026-12-30T18",
   "last_post_day": "2026-12-30",
   "codes": [
     [
