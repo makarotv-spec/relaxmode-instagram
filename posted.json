@@ -35,18 +35,6 @@
   "skipped": {},
   "history": [
     {
-      "type": "story",
-      "id": "4971",
-      "title": "Erkek Yeşil Penye %100 Pamuk Patlı Pijama Takımı - 2283R",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4971-1796117026.jpg",
-      "category": "Erkek > Pijama Takımı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Ferkek-yesil-penye-100-pamuk-patli-pija-bc26dc.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/erkek-yesil-penye-100-pamuk-patli-pijama-takimi-2283r",
-      "caption": "",
-      "at": "2026-12-01T09:23:49+00:00",
-      "media_id": "17928595956446443"
-    },
-    {
       "type": "post",
       "id": "5021",
       "title": "Kadın Ekru Termal Bisiklet Yaka Pijama Takımı - 7900-15R",
@@ -6260,6 +6248,18 @@
       "caption": "",
       "at": "2026-12-30T20:01:16+00:00",
       "media_id": "18165535792525224"
+    },
+    {
+      "type": "story",
+      "id": "3071",
+      "title": "Kadın Kapşonlu Tunik - 41515",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3071-1798664461.jpg",
+      "category": "Kadın > Sweatshirt",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kapsonlu-tunik-41515-345f-e.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-kapsonlu-tunik-41515-245",
+      "caption": "",
+      "at": "2026-12-30T21:01:04+00:00",
+      "media_id": "18350161918279650"
     }
   ],
   "preview": [
@@ -6680,7 +6680,8 @@
     "p-204|Lacivert",
     "p-240",
     "p-390|Haki",
-    "p-569"
+    "p-569",
+    "p-245|Pembe"
   ],
   "story_skipped": {
     "p-574": {
@@ -6743,7 +6744,7 @@
     "p-614"
   ],
   "last_reels_day": "2026-12-30",
-  "last_story_slot": "2026-12-30T20",
+  "last_story_slot": "2026-12-30T21",
   "last_post_day": "2026-12-30",
   "codes": [
     [
