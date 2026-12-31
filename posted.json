@@ -37,19 +37,6 @@
   "history": [
     {
       "type": "story",
-      "id": "3890",
-      "title": "Erkek İçi Polarlı Yağmurluk - R871R",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3890-1796158858.jpg",
-      "category": "Erkek > Ceket",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-ici-polarli-yagmurluk-r871r-9-4136.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/erkek-ici-polarli-yagmurluk-r871r",
-      "caption": "",
-      "at": "2026-12-01T21:01:00+00:00",
-      "variant": "fiyatli",
-      "media_id": "18094993397238130"
-    },
-    {
-      "type": "story",
       "id": "3996",
       "title": "Kadın Klasik Eşofman Alt - 40172",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3996-1796194877.jpg",
@@ -6255,6 +6242,18 @@
       "caption": "",
       "at": "2026-12-31T14:01:13+00:00",
       "media_id": "18126266531280025"
+    },
+    {
+      "type": "story",
+      "id": "5007",
+      "title": "Kadın Siyah İnce Bisiklet Yaka Pijama Takımı - 11121989",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5007-1798729266.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-siyah-ince-bisiklet-yaka-pijama---91fe-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-siyah-ince-bisiklet-yaka-pijama-takimi-11121989",
+      "caption": "",
+      "at": "2026-12-31T15:01:09+00:00",
+      "media_id": "17918745678487444"
     }
   ],
   "preview": [
@@ -6685,7 +6684,8 @@
     "p-582",
     "p-612",
     "p-214",
-    "p-619"
+    "p-619",
+    "p-598"
   ],
   "story_skipped": {
     "p-574": {
@@ -6748,7 +6748,7 @@
     "p-614"
   ],
   "last_reels_day": "2026-12-30",
-  "last_story_slot": "2026-12-31T14",
+  "last_story_slot": "2026-12-31T15",
   "last_post_day": "2026-12-31",
   "codes": [
     [
