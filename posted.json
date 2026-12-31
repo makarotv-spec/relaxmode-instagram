@@ -37,19 +37,6 @@
   "history": [
     {
       "type": "story",
-      "id": "3996",
-      "title": "Kadın Klasik Eşofman Alt - 40172",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3996-1796194877.jpg",
-      "category": "Kadın > Eşofman Altı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-klasik-esofman-alt-40172-680883.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kadin-klasik-esofman-alt-40172",
-      "caption": "",
-      "at": "2026-12-02T07:01:19+00:00",
-      "variant": "fiyatsiz",
-      "media_id": "18192048919414941"
-    },
-    {
-      "type": "story",
       "id": "2559",
       "title": "Kadın 3 İplik %100 Pamuk Eşofman Altı-40069",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2559-1796198455.jpg",
@@ -6254,6 +6241,18 @@
       "caption": "",
       "at": "2026-12-31T15:01:09+00:00",
       "media_id": "17918745678487444"
+    },
+    {
+      "type": "story",
+      "id": "5112",
+      "title": "Kadın Mürdüm Viskon Karışımlı Penye Bisiklet Yaka Pijama Takımı - 7600-37R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5112-1798732855.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-murdum-viskon-karisimli-penye-bi-67-977.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-mor-viskon-karisimli-penye-bisiklet-yaka-pijama-takimi-7600-37r",
+      "caption": "",
+      "at": "2026-12-31T16:00:57+00:00",
+      "media_id": "18116468414169957"
     }
   ],
   "preview": [
@@ -6685,7 +6684,8 @@
     "p-612",
     "p-214",
     "p-619",
-    "p-598"
+    "p-598",
+    "p-623"
   ],
   "story_skipped": {
     "p-574": {
@@ -6748,7 +6748,7 @@
     "p-614"
   ],
   "last_reels_day": "2026-12-30",
-  "last_story_slot": "2026-12-31T15",
+  "last_story_slot": "2026-12-31T16",
   "last_post_day": "2026-12-31",
   "codes": [
     [
