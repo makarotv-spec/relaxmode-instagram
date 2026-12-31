@@ -37,19 +37,6 @@
   "history": [
     {
       "type": "story",
-      "id": "5057",
-      "title": "Erkek Yeşil %100 Pamuk Patlı Penye Pijama Takımı - 65146-2R",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5057-1796151662.jpg",
-      "category": "Erkek > Pijama Takımı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-yesil-100-pamuk-patli-penye-pija--31407.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/erkek-yesil-100-pamuk-patli-penye-pijama-takimi-65146-2r",
-      "caption": "",
-      "at": "2026-12-01T19:01:04+00:00",
-      "variant": "fiyatli",
-      "media_id": "18140097046731744"
-    },
-    {
-      "type": "story",
       "id": "4157",
       "title": "Kadın Bej Spor Eşofman Takımı - 28095R",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4157-1796155254.jpg",
@@ -6257,6 +6244,18 @@
       "caption": "",
       "at": "2026-12-31T12:00:58+00:00",
       "media_id": "18586201522077254"
+    },
+    {
+      "type": "story",
+      "id": "2894",
+      "title": "Kadın 2 İplik Eşofman Alt  - 40140",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2894-1798722058.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-2-iplik-esofman-alt-40140-4-4284.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-2-iplik-esofman-alt-40140-214",
+      "caption": "",
+      "at": "2026-12-31T13:01:01+00:00",
+      "media_id": "18106205864432453"
     }
   ],
   "preview": [
@@ -6684,7 +6683,8 @@
     "p-387",
     "p-427",
     "p-582",
-    "p-612"
+    "p-612",
+    "p-214"
   ],
   "story_skipped": {
     "p-574": {
@@ -6747,7 +6747,7 @@
     "p-614"
   ],
   "last_reels_day": "2026-12-30",
-  "last_story_slot": "2026-12-31T12",
+  "last_story_slot": "2026-12-31T13",
   "last_post_day": "2026-12-31",
   "codes": [
     [
