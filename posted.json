@@ -37,19 +37,6 @@
   "history": [
     {
       "type": "story",
-      "id": "3885",
-      "title": "Erkek İçi Polarlı Yağmurluk - R871R",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3885-1796212860.jpg",
-      "category": "Erkek > Ceket",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-ici-polarli-yagmurluk-r871r--c3c9-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/erkek-ici-polarli-yagmurluk-r871r",
-      "caption": "",
-      "at": "2026-12-02T12:01:02+00:00",
-      "variant": "fiyatsiz",
-      "media_id": "18171389938419605"
-    },
-    {
-      "type": "story",
       "id": "2564",
       "title": "Kadın 3 İplik  Eşofman Altı - 40070",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2564-1796216479.jpg",
@@ -6249,6 +6236,24 @@
       "caption": "",
       "at": "2026-12-31T21:00:57+00:00",
       "media_id": "17968103031011278"
+    },
+    {
+      "type": "reels",
+      "id": "2956,3750,2549",
+      "title": "Kadın Gömlek Gecelik · Kadın Siyah Patlı Dantelli Gecelik · Kadın Termal Gömlek Gecelik",
+      "caption": "Yeni favorinizi seçin 💫\n\n1️⃣ Kadın Gömlek Gecelik – 750 TL (Kod: 15226)\n2️⃣ Kadın Siyah Patlı Dantelli Gecelik – 650 TL (Kod: 15235)\n3️⃣ Kadın Termal Gömlek Gecelik – 750 TL (Kod: 15160)\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\nHangisini dolabınıza eklerdiniz? Yorumlara yazın 💬\n\n#relaxmode #reels #gecelik #kadıngecelik #kadınmodası",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1798753316.jpg",
+      "video": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/reels-1798753316.mp4",
+      "category": "Kadın > Gecelik",
+      "link": "https://www.relaxmode.com.tr/kadin-gomlek-gecelik-15226-229",
+      "links": [
+        "https://www.relaxmode.com.tr/kadin-gomlek-gecelik-15226-229",
+        "https://www.relaxmode.com.tr/kadin-siyah-patli-dantelli-gecelik-15235",
+        "https://www.relaxmode.com.tr/kadin-penye-gomlek-gecelik-15160-180"
+      ],
+      "style": "detay",
+      "at": "2026-12-31T21:41:59+00:00",
+      "media_id": "18108958409377218"
     }
   ],
   "preview": [
@@ -6696,11 +6701,11 @@
     }
   },
   "last_opener": "Günün yorgunluğunu atmanın en rahat yolu 🤍",
-  "last_reels_style": "editoryal",
-  "last_reels_title": "BU HAFTA NE GİYSEK?",
-  "last_reels_words": "GÜNDÜZ.|GECE.|HER AN.",
-  "last_reels_opener": "Günün favorileri sizlerle ✨",
-  "last_reels_question": "Favorinizin numarasını yorumlara bırakın 👇",
+  "last_reels_style": "detay",
+  "last_reels_title": "YENİ FAVORİLERİN",
+  "last_reels_words": "RAHAT.|ŞIK.|SENİN.",
+  "last_reels_opener": "Yeni favorinizi seçin 💫",
+  "last_reels_question": "Hangisini dolabınıza eklerdiniz? Yorumlara yazın 💬",
   "reels_skipped": {},
   "reels_posted": [
     "p-388",
@@ -6732,9 +6737,6 @@
     "p-397",
     "p-535",
     "p-575",
-    "p-229",
-    "p-180",
-    "p-369",
     "p-619",
     "p-615",
     "p-618",
@@ -6746,9 +6748,12 @@
     "p-622",
     "p-613",
     "p-240",
-    "p-614"
+    "p-614",
+    "p-229",
+    "p-369",
+    "p-180"
   ],
-  "last_reels_day": "2026-12-30",
+  "last_reels_day": "2027-01-01",
   "last_story_slot": "2026-12-31T21",
   "last_post_day": "2026-12-31",
   "codes": [
