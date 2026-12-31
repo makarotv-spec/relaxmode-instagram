@@ -37,19 +37,6 @@
   "history": [
     {
       "type": "story",
-      "id": "4999",
-      "title": "Erkek Antrasit %100 Pamuk Patlı Penye Pijama Takımı - 30304R",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4999-1796148211.jpg",
-      "category": "Erkek > Pijama Takımı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-antrasit-100-pamuk-patli-penye-p-b-b25d.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/erkek-antrasit-100-pamuk-patli-penye-pijama-takimi-30304r",
-      "caption": "",
-      "at": "2026-12-01T18:03:34+00:00",
-      "variant": "fiyatli",
-      "media_id": "18137510347681793"
-    },
-    {
-      "type": "story",
       "id": "5057",
       "title": "Erkek Yeşil %100 Pamuk Patlı Penye Pijama Takımı - 65146-2R",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5057-1796151662.jpg",
@@ -6258,6 +6245,18 @@
       "caption": "Günün yorgunluğunu atmanın en rahat yolu 🤍\n\n✨ Kadın Siyah/Leopar Pijama Takım\n💰 1.899 TL\n🛒 Sepette ek %10 indirimle 1.709,10 TL\n🧵 Ürün Kumaş Özelliği: %100 POLYESTER\n🏷️ Ürün kodu: 28039R\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #pijamatakım #kadınpijamatakım #kadınmodası",
       "at": "2026-12-31T11:01:16+00:00",
       "media_id": "18029542313952026"
+    },
+    {
+      "type": "story",
+      "id": "5064",
+      "title": "Kadın Yeni Yıl Temalı Pembe Yumoş Viskon Pijama Takım - 30211R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5064-1798718455.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-yeni-yil-temali-pembe-yumos-visk--45ad9.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-yeni-yil-temali-pembe-yumos-viskon-pijama-takim-30211r",
+      "caption": "",
+      "at": "2026-12-31T12:00:58+00:00",
+      "media_id": "18586201522077254"
     }
   ],
   "preview": [
@@ -6684,7 +6683,8 @@
     "p-204|Siyah",
     "p-387",
     "p-427",
-    "p-582"
+    "p-582",
+    "p-612"
   ],
   "story_skipped": {
     "p-574": {
@@ -6747,7 +6747,7 @@
     "p-614"
   ],
   "last_reels_day": "2026-12-30",
-  "last_story_slot": "2026-12-31T11",
+  "last_story_slot": "2026-12-31T12",
   "last_post_day": "2026-12-31",
   "codes": [
     [
