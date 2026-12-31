@@ -37,19 +37,6 @@
   "history": [
     {
       "type": "story",
-      "id": "4888",
-      "title": "Erkek Siyah Yuvarlak Yaka Pijama Takımı - 9222R",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4888-1796202061.jpg",
-      "category": "Erkek > Pijama Takımı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-siyah-yuvarlak-yaka-pijama-takim-6b9-9a.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/erkek-siyah-yuvarlak-yaka-pijama-takimi-9222r",
-      "caption": "",
-      "at": "2026-12-02T09:01:03+00:00",
-      "variant": "fiyatsiz",
-      "media_id": "18118952816131280"
-    },
-    {
-      "type": "story",
       "id": "2549",
       "title": "Kadın Termal Gömlek Gecelik - 15160",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2549-1796205658.jpg",
@@ -6252,6 +6239,18 @@
       "caption": "",
       "at": "2026-12-31T17:01:25+00:00",
       "media_id": "18024920711974579"
+    },
+    {
+      "type": "story",
+      "id": "2694",
+      "title": "Kadın Havlu Elbise - 45054",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2694-1798740068.jpg",
+      "category": "Kadın > Elbise",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-havlu-elbise-45054-0-4466.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-havlu-elbise-45054-192",
+      "caption": "",
+      "at": "2026-12-31T18:01:11+00:00",
+      "media_id": "18671725060028483"
     }
   ],
   "preview": [
@@ -6685,7 +6684,8 @@
     "p-619",
     "p-598",
     "p-623",
-    "p-403|Lacivert"
+    "p-403|Lacivert",
+    "p-192"
   ],
   "story_skipped": {
     "p-574": {
@@ -6748,7 +6748,7 @@
     "p-614"
   ],
   "last_reels_day": "2026-12-30",
-  "last_story_slot": "2026-12-31T17",
+  "last_story_slot": "2026-12-31T18",
   "last_post_day": "2026-12-31",
   "codes": [
     [
