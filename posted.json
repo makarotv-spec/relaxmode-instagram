@@ -37,19 +37,6 @@
   "history": [
     {
       "type": "story",
-      "id": "4157",
-      "title": "Kadın Bej Spor Eşofman Takımı - 28095R",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4157-1796155254.jpg",
-      "category": "Kadın > Eşofman Takımı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-bej-spor-esofman-takimi-28095r-7-bf23.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kadin-bej-spor-esofman-takimi-28095r",
-      "caption": "",
-      "at": "2026-12-01T20:00:57+00:00",
-      "variant": "fiyatli",
-      "media_id": "18352230841270890"
-    },
-    {
-      "type": "story",
       "id": "3890",
       "title": "Erkek İçi Polarlı Yağmurluk - R871R",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3890-1796158858.jpg",
@@ -6256,6 +6243,18 @@
       "caption": "",
       "at": "2026-12-31T13:01:01+00:00",
       "media_id": "18106205864432453"
+    },
+    {
+      "type": "story",
+      "id": "5097",
+      "title": "Kadın Pudra %100 Pamuk Bisiklet Yaka Penye Pijama Takımı - 90798R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5097-1798725671.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-pudre-100-pamuk-bisiklet-yaka-pe-7aeb2b.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-pudra-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90798r",
+      "caption": "",
+      "at": "2026-12-31T14:01:13+00:00",
+      "media_id": "18126266531280025"
     }
   ],
   "preview": [
@@ -6393,7 +6392,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-31T07:01:07+00:00"
+      "at": "2026-12-31T14:00:52+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -6448,6 +6447,7 @@
         "/kadin-kargo-cep-esofman-alt-40147-242",
         "/kadin-kirmizi-100-pamuk-patli-pijama-takimi-6510-4kr",
         "/kadin-klasik-esofman-alt-40172",
+        "/kadin-koyu-lacivert-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90799r",
         "/kadin-lacivert-melanj-100-pamuk-pijama-takimi-2805-3r",
         "/kadin-lacivert-viskon-karisimli-penye-onden-dugmeli-pijama-takimi-7520-48r",
         "/kadin-lila-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
@@ -6471,7 +6471,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-31T07:01:07+00:00"
+      "at": "2026-12-31T14:00:52+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -6511,13 +6511,13 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-31T07:01:07+00:00"
+      "at": "2026-12-31T14:00:52+00:00"
     }
   },
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      88,
+      89,
       "site"
     ],
     [
@@ -6684,7 +6684,8 @@
     "p-427",
     "p-582",
     "p-612",
-    "p-214"
+    "p-214",
+    "p-619"
   ],
   "story_skipped": {
     "p-574": {
@@ -6747,7 +6748,7 @@
     "p-614"
   ],
   "last_reels_day": "2026-12-30",
-  "last_story_slot": "2026-12-31T13",
+  "last_story_slot": "2026-12-31T14",
   "last_post_day": "2026-12-31",
   "codes": [
     [
