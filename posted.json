@@ -36,19 +36,6 @@
   "history": [
     {
       "type": "story",
-      "id": "3049",
-      "title": "Kadın Dar Paça Eşofman Alt - 40149",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3049-1796133665.jpg",
-      "category": "Kadın > Eşofman Altı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-dar-paca-esofman-alt-40149-acc9-4.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kadin-dar-paca-esofman-alt-40149-244",
-      "caption": "",
-      "at": "2026-12-01T14:01:07+00:00",
-      "variant": "fiyatli",
-      "media_id": "18641651701004724"
-    },
-    {
-      "type": "story",
       "id": "2626",
       "title": "Kadın 3 İplik  Eşofman Altı - 40074",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2626-1796137270.jpg",
@@ -6260,6 +6247,18 @@
       "caption": "",
       "at": "2026-12-31T09:01:01+00:00",
       "media_id": "18426141784087724"
+    },
+    {
+      "type": "story",
+      "id": "4157",
+      "title": "Kadın Bej Spor Eşofman Takımı - 28095R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4157-1798711259.jpg",
+      "category": "Kadın > Eşofman Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-bej-spor-esofman-takimi-28095r-7-bf23.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-bej-spor-esofman-takimi-28095r",
+      "caption": "",
+      "at": "2026-12-31T10:01:02+00:00",
+      "media_id": "18123096149333623"
     }
   ],
   "preview": [
@@ -6684,7 +6683,8 @@
     "p-245|Pembe",
     "p-615",
     "p-204|Siyah",
-    "p-387"
+    "p-387",
+    "p-427"
   ],
   "story_skipped": {
     "p-574": {
@@ -6747,7 +6747,7 @@
     "p-614"
   ],
   "last_reels_day": "2026-12-30",
-  "last_story_slot": "2026-12-31T09",
+  "last_story_slot": "2026-12-31T10",
   "last_post_day": "2026-12-30",
   "codes": [
     [
