@@ -37,19 +37,6 @@
   "history": [
     {
       "type": "story",
-      "id": "2549",
-      "title": "Kadın Termal Gömlek Gecelik - 15160",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2549-1796205658.jpg",
-      "category": "Kadın > Gecelik",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-penye-gomlek-gecelik-15160-9f08e-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kadin-penye-gomlek-gecelik-15160-180",
-      "caption": "",
-      "at": "2026-12-02T10:01:01+00:00",
-      "variant": "fiyatsiz",
-      "media_id": "18161932384514132"
-    },
-    {
-      "type": "story",
       "id": "5053",
       "title": "Erkek Kahve%100 Pamuk Patlı Penye Pijama Takımı - 65146R",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5053-1796209267.jpg",
@@ -6251,6 +6238,18 @@
       "caption": "",
       "at": "2026-12-31T18:01:11+00:00",
       "media_id": "18671725060028483"
+    },
+    {
+      "type": "story",
+      "id": "2779",
+      "title": "Kadın Keten Pantolon - 26018",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2779-1798743658.jpg",
+      "category": "Kadın > Pantolon",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-keten-pantolon-26018-0297ef.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-keten-pantolon-26018-200",
+      "caption": "",
+      "at": "2026-12-31T19:01:01+00:00",
+      "media_id": "17993079407886362"
     }
   ],
   "preview": [
@@ -6685,7 +6684,8 @@
     "p-598",
     "p-623",
     "p-403|Lacivert",
-    "p-192"
+    "p-192",
+    "p-200"
   ],
   "story_skipped": {
     "p-574": {
@@ -6748,7 +6748,7 @@
     "p-614"
   ],
   "last_reels_day": "2026-12-30",
-  "last_story_slot": "2026-12-31T18",
+  "last_story_slot": "2026-12-31T19",
   "last_post_day": "2026-12-31",
   "codes": [
     [
