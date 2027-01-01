@@ -38,19 +38,6 @@
   "history": [
     {
       "type": "story",
-      "id": "4871",
-      "title": "Erkek Lacivert V Yaka Boydan Düğmeli Pijama Takımı - DM26109R",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4871-1796299269.jpg",
-      "category": "Erkek > Pijama Takımı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-lacivert-v-yaka-boydan-dugmeli-p-a89-8c.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/erkek-lacivert-v-yaka-boydan-dugmeli-pijama-takimi-dm26109r",
-      "caption": "",
-      "at": "2026-12-03T12:01:11+00:00",
-      "variant": "fiyatli",
-      "media_id": "18104823242413466"
-    },
-    {
-      "type": "story",
       "id": "4960",
       "title": "Erkek Antrasit Penye %100 Pamuk Patlı Pijama Takımı - 6800-31R",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4960-1796302861.jpg",
@@ -6240,6 +6227,18 @@
       "caption": "",
       "at": "2027-01-01T21:00:57+00:00",
       "media_id": "18142629037759245"
+    },
+    {
+      "type": "story",
+      "id": "5109",
+      "title": "Kadın Kahve Melanj %100 Pamuk Pijama Takımı - 2805-3R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5109-1798841021.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kahve-melanj-100-pamuk-pijama-ta--4af4-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-kahve-melanj-100-pamuk-pijama-takimi-2805-3r",
+      "caption": "",
+      "at": "2027-01-01T22:03:45+00:00",
+      "media_id": "18174644830474985"
     }
   ],
   "preview": [
@@ -6692,7 +6691,8 @@
     "p-390|Siyah",
     "p-577",
     "p-181|Yeşil",
-    "p-591"
+    "p-591",
+    "p-622"
   ],
   "story_skipped": {},
   "last_opener": "Evde rahatlığın keyfini çıkarın 🌙",
@@ -6749,7 +6749,7 @@
     "p-180"
   ],
   "last_reels_day": "2027-01-01",
-  "last_story_slot": "2027-01-01T21",
+  "last_story_slot": "2027-01-01T22",
   "last_post_day": "2027-01-01",
   "codes": [
     [
