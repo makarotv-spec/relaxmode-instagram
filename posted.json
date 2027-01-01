@@ -38,19 +38,6 @@
   "history": [
     {
       "type": "story",
-      "id": "5076",
-      "title": "Kadın Yeni Yıl Temalı Antrasit Yumoş Viskon Pijama Takım - 30211R",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5076-1796245262.jpg",
-      "category": "Kadın > Pijama Takım",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-yeni-yil-temali-antrasit-yumos-v-1-4ad3.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kadin-yeni-yil-temali-antrasit-yumos-viskon-pijama-takim-30211r",
-      "caption": "",
-      "at": "2026-12-02T21:01:05+00:00",
-      "variant": "fiyatsiz",
-      "media_id": "18123671024077558"
-    },
-    {
-      "type": "story",
       "id": "2621",
       "title": "Erkek 3 İplik Tek  Eşofman Altı - 40073",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2621-1796281286.jpg",
@@ -6246,6 +6233,18 @@
       "caption": "",
       "at": "2027-01-01T14:00:57+00:00",
       "media_id": "18111353690359384"
+    },
+    {
+      "type": "story",
+      "id": "2993",
+      "title": "Erkek Patlı Pijama Takım - 10800",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2993-1798815654.jpg",
+      "category": "Erkek > Pijama Takımı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-patli-pijama-takim-10800--c26a6.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-patli-pijama-takim-10800-238",
+      "caption": "",
+      "at": "2027-01-01T15:00:57+00:00",
+      "media_id": "18205755478390844"
     }
   ],
   "preview": [
@@ -6691,15 +6690,10 @@
     "p-626",
     "p-183",
     "p-420",
-    "p-589"
+    "p-589",
+    "p-238"
   ],
-  "story_skipped": {
-    "p-574": {
-      "reason": "uygun gorsel yok",
-      "title": "Erkek Siyah Dokuma Pazen Apaj Yaka Pijama Takımı",
-      "at": "2026-12-29T14:00:57+00:00"
-    }
-  },
+  "story_skipped": {},
   "last_opener": "Evde rahatlığın keyfini çıkarın 🌙",
   "last_reels_style": "detay",
   "last_reels_title": "YENİ FAVORİLERİN",
@@ -6754,7 +6748,7 @@
     "p-180"
   ],
   "last_reels_day": "2027-01-01",
-  "last_story_slot": "2027-01-01T14",
+  "last_story_slot": "2027-01-01T15",
   "last_post_day": "2027-01-01",
   "codes": [
     [
