@@ -37,19 +37,6 @@
   "history": [
     {
       "type": "story",
-      "id": "2564",
-      "title": "Kadın 3 İplik  Eşofman Altı - 40070",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2564-1796216479.jpg",
-      "category": "Kadın > Eşofman Altı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40070-f74-8e.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40070",
-      "caption": "",
-      "at": "2026-12-02T13:01:22+00:00",
-      "variant": "fiyatsiz",
-      "media_id": "18142953454630399"
-    },
-    {
-      "type": "story",
       "id": "4875",
       "title": "Erkek Lacivert Polo Yaka Pijama Takımı - DM26112R",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4875-1796220062.jpg",
@@ -6254,6 +6241,18 @@
       "style": "detay",
       "at": "2026-12-31T21:41:59+00:00",
       "media_id": "18108958409377218"
+    },
+    {
+      "type": "story",
+      "id": "5104",
+      "title": "Kadın Lila Melanj %100 Pamuk Pijama Takımı - 2805-3R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5104-1798786868.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-lila-melanj-100-pamuk-pijama-tak-7771f8.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-lila-melanj-100-pamuk-pijama-takimi-2805-3r",
+      "caption": "",
+      "at": "2027-01-01T07:01:11+00:00",
+      "media_id": "18116423978218787"
     }
   ],
   "preview": [
@@ -6391,7 +6390,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2026-12-31T20:01:06+00:00"
+      "at": "2027-01-01T07:00:51+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -6470,7 +6469,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-31T20:01:06+00:00"
+      "at": "2027-01-01T07:00:51+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -6510,7 +6509,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2026-12-31T20:01:06+00:00"
+      "at": "2027-01-01T07:00:51+00:00"
     }
   },
   "categories": [
@@ -6691,7 +6690,8 @@
     "p-192",
     "p-200",
     "p-243",
-    "p-575"
+    "p-575",
+    "p-621"
   ],
   "story_skipped": {
     "p-574": {
@@ -6754,7 +6754,7 @@
     "p-180"
   ],
   "last_reels_day": "2027-01-01",
-  "last_story_slot": "2026-12-31T21",
+  "last_story_slot": "2027-01-01T07",
   "last_post_day": "2026-12-31",
   "codes": [
     [
