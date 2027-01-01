@@ -38,19 +38,6 @@
   "history": [
     {
       "type": "story",
-      "id": "3026",
-      "title": "Kadın Kargo Cep Eşofman Alt - 40147",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3026-1796238060.jpg",
-      "category": "Kadın > Eşofman Altı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kargo-cep-esofman-alt-40147-8-0218.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kadin-kargo-cep-esofman-alt-40147-242",
-      "caption": "",
-      "at": "2026-12-02T19:01:03+00:00",
-      "variant": "fiyatsiz",
-      "media_id": "18655138882014760"
-    },
-    {
-      "type": "story",
       "id": "5036",
       "title": "Kadın Siyah %100 Pamuk Bisiklet Yaka Penye Pijama Takımı - 90800R",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5036-1796241678.jpg",
@@ -6248,6 +6235,18 @@
       "caption": "",
       "at": "2027-01-01T12:01:17+00:00",
       "media_id": "18162513733539507"
+    },
+    {
+      "type": "story",
+      "id": "4108",
+      "title": "Kadın Gri/Bej Ceket- 1900R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4108-1798808481.jpg",
+      "category": "Kadın > Ceket",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-gribej-ceket-1900r--8b7b-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-gribej-ceket-1900r",
+      "caption": "",
+      "at": "2027-01-01T13:01:24+00:00",
+      "media_id": "18129188371941194"
     }
   ],
   "preview": [
@@ -6385,7 +6384,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2027-01-01T07:00:51+00:00"
+      "at": "2027-01-01T13:01:04+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -6464,7 +6463,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2027-01-01T07:00:51+00:00"
+      "at": "2027-01-01T13:01:04+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -6504,7 +6503,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2027-01-01T07:00:51+00:00"
+      "at": "2027-01-01T13:01:04+00:00"
     }
   },
   "categories": [
@@ -6691,7 +6690,8 @@
     "p-182|Bej",
     "p-584",
     "p-626",
-    "p-183"
+    "p-183",
+    "p-420"
   ],
   "story_skipped": {
     "p-574": {
@@ -6754,7 +6754,7 @@
     "p-180"
   ],
   "last_reels_day": "2027-01-01",
-  "last_story_slot": "2027-01-01T12",
+  "last_story_slot": "2027-01-01T13",
   "last_post_day": "2027-01-01",
   "codes": [
     [
