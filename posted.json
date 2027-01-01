@@ -36,19 +36,6 @@
   "skipped": {},
   "history": [
     {
-      "type": "story",
-      "id": "4950",
-      "title": "Kadın Mor Fransız Kadife Baskılı 3'Lü Pijama Takımı - 5547-4R",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4950-1796227265.jpg",
-      "category": "Kadın > Pijama Takım",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-mor-fransiz-kadife-baskili-3lu-p-9-463b.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kadin-mor-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
-      "caption": "",
-      "at": "2026-12-02T16:01:08+00:00",
-      "variant": "fiyatsiz",
-      "media_id": "18355056316249209"
-    },
-    {
       "type": "reels",
       "id": "4875,5047,4979,4871",
       "title": "Erkek Lacivert Polo Yaka Pijama Takımı · Erkek Siyah Ekose Termal Pijama Takımı · Erkek Lacivert %100 Pamuk Patlı Penye Pijama Takımı · Erkek Lacivert V Yaka Boydan Düğmeli Pijama Takımı",
@@ -6251,6 +6238,18 @@
       "caption": "",
       "at": "2027-01-01T09:01:00+00:00",
       "media_id": "18028699424950464"
+    },
+    {
+      "type": "story",
+      "id": "4951",
+      "title": "Kadın Mor Fransız Kadife Baskılı 3'Lü Pijama Takımı - 5547-4R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4951-1798797652.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-mor-fransiz-kadife-baskili-3lu-p-9-463b.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-mor-fransiz-kadife-baskili-3lu-pijama-takimi-5547-4r",
+      "caption": "",
+      "at": "2027-01-01T10:00:55+00:00",
+      "media_id": "18118414673129273"
     }
   ],
   "preview": [
@@ -6691,7 +6690,8 @@
     "p-575",
     "p-621",
     "p-596",
-    "p-182|Bej"
+    "p-182|Bej",
+    "p-584"
   ],
   "story_skipped": {
     "p-574": {
@@ -6754,7 +6754,7 @@
     "p-180"
   ],
   "last_reels_day": "2027-01-01",
-  "last_story_slot": "2027-01-01T09",
+  "last_story_slot": "2027-01-01T10",
   "last_post_day": "2026-12-31",
   "codes": [
     [
