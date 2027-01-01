@@ -38,19 +38,6 @@
   "history": [
     {
       "type": "story",
-      "id": "2621",
-      "title": "Erkek 3 İplik Tek  Eşofman Altı - 40073",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2621-1796281286.jpg",
-      "category": "Erkek > Eşofman Altı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-3-iplik-tek-esofman-alti-40073-b68c9c.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/erkek-3-iplik-tek-esofman-alti-40073-184",
-      "caption": "",
-      "at": "2026-12-03T07:01:30+00:00",
-      "variant": "fiyatli",
-      "media_id": "17916077796588812"
-    },
-    {
-      "type": "story",
       "id": "4112",
       "title": "Kadın Retro Süet Kahverengi Oversize Ceket- D99786R",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4112-1796284885.jpg",
@@ -6245,6 +6232,18 @@
       "caption": "",
       "at": "2027-01-01T15:00:57+00:00",
       "media_id": "18205755478390844"
+    },
+    {
+      "type": "story",
+      "id": "2996",
+      "title": "Kadın Gömlek Gecelik - 15224",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2996-1798819254.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-gomlek-gecelik-15224-5a5e7a.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-gomlek-gecelik-15224-239",
+      "caption": "",
+      "at": "2027-01-01T16:00:57+00:00",
+      "media_id": "18228823690345090"
     }
   ],
   "preview": [
@@ -6691,7 +6690,8 @@
     "p-183",
     "p-420",
     "p-589",
-    "p-238"
+    "p-238",
+    "p-239"
   ],
   "story_skipped": {},
   "last_opener": "Evde rahatlığın keyfini çıkarın 🌙",
@@ -6748,7 +6748,7 @@
     "p-180"
   ],
   "last_reels_day": "2027-01-01",
-  "last_story_slot": "2027-01-01T15",
+  "last_story_slot": "2027-01-01T16",
   "last_post_day": "2027-01-01",
   "codes": [
     [
