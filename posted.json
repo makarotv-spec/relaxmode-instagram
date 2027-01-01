@@ -38,19 +38,6 @@
   "history": [
     {
       "type": "story",
-      "id": "4234",
-      "title": "Kız/Erkek Çocuk %100 Pamuk Kapşonlu Eşofman Takımı - 05274",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4234-1796234460.jpg",
-      "category": "Eşofman Takımı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkizerkek-cocuk-100-pamuk-kapsonlu-esof-d90ac-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741",
-      "caption": "",
-      "at": "2026-12-02T18:01:03+00:00",
-      "variant": "fiyatsiz",
-      "media_id": "18108228386018276"
-    },
-    {
-      "type": "story",
       "id": "3026",
       "title": "Kadın Kargo Cep Eşofman Alt - 40147",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3026-1796238060.jpg",
@@ -6249,6 +6236,18 @@
       "caption": "Evde rahatlığın keyfini çıkarın 🌙\n\n✨ Erkek Antrasit %100 Pamuk Patlı Penye Pijama Takımı\n💰 2.250 TL\n🛒 Sepette ek %10 indirimle 2.025 TL\n🧵 Ürün Kumaş Özelliği: %100 PAMUK\n🏷️ Ürün kodu: 2275R\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #pijamatakımı #erkekpijamatakımı #erkekmodası",
       "at": "2027-01-01T11:01:11+00:00",
       "media_id": "17928619242223153"
+    },
+    {
+      "type": "story",
+      "id": "2605",
+      "title": "Erkek 3 İplik  Eşofman Altı - 40071",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2605-1798804874.jpg",
+      "category": "Erkek > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-3-iplik-esofman-alti-40071-4-af2e.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-3-iplik-esofman-alti-40071-183",
+      "caption": "",
+      "at": "2027-01-01T12:01:17+00:00",
+      "media_id": "18162513733539507"
     }
   ],
   "preview": [
@@ -6691,7 +6690,8 @@
     "p-596",
     "p-182|Bej",
     "p-584",
-    "p-626"
+    "p-626",
+    "p-183"
   ],
   "story_skipped": {
     "p-574": {
@@ -6754,7 +6754,7 @@
     "p-180"
   ],
   "last_reels_day": "2027-01-01",
-  "last_story_slot": "2027-01-01T11",
+  "last_story_slot": "2027-01-01T12",
   "last_post_day": "2027-01-01",
   "codes": [
     [
