@@ -38,19 +38,6 @@
   "history": [
     {
       "type": "story",
-      "id": "5072",
-      "title": "Kadın Yeni Yıl Temalı Siyah Yumoş Viskon Pijama Takım - 30211R",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5072-1796288469.jpg",
-      "category": "Kadın > Pijama Takım",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-yeni-yil-temali-siyah-yumos-visk--435b5.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kadin-yeni-yil-temali-siyah-yumos-viskon-pijama-takim-30211r",
-      "caption": "",
-      "at": "2026-12-03T09:01:13+00:00",
-      "variant": "fiyatli",
-      "media_id": "18105404240400469"
-    },
-    {
-      "type": "story",
       "id": "5033",
       "title": "Kadın Koyu Lacivert %100 Pamuk Bisiklet Yaka Penye Pijama Takımı - 90799R",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5033-1796292060.jpg",
@@ -6243,6 +6230,18 @@
       "caption": "",
       "at": "2027-01-01T17:00:55+00:00",
       "media_id": "18023081675988831"
+    },
+    {
+      "type": "story",
+      "id": "3885",
+      "title": "Erkek İçi Polarlı Yağmurluk - R871R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3885-1798826452.jpg",
+      "category": "Erkek > Ceket",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-ici-polarli-yagmurluk-r871r--c3c9-.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-ici-polarli-yagmurluk-r871r",
+      "caption": "",
+      "at": "2027-01-01T18:00:55+00:00",
+      "media_id": "17918148600569594"
     }
   ],
   "preview": [
@@ -6691,7 +6690,8 @@
     "p-589",
     "p-238",
     "p-239",
-    "p-396|Antrasit"
+    "p-396|Antrasit",
+    "p-390|Siyah"
   ],
   "story_skipped": {},
   "last_opener": "Evde rahatlığın keyfini çıkarın 🌙",
@@ -6748,7 +6748,7 @@
     "p-180"
   ],
   "last_reels_day": "2027-01-01",
-  "last_story_slot": "2027-01-01T17",
+  "last_story_slot": "2027-01-01T18",
   "last_post_day": "2027-01-01",
   "codes": [
     [
