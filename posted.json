@@ -38,19 +38,6 @@
   "history": [
     {
       "type": "story",
-      "id": "4960",
-      "title": "Erkek Antrasit Penye %100 Pamuk Patlı Pijama Takımı - 6800-31R",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4960-1796302861.jpg",
-      "category": "Erkek > Pijama Takımı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-antrasit-penye-100-pamuk-patli-p-e125f8.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/erkek-antrasit-penye-100-pamuk-patli-pijama-takimi-6800-31r",
-      "caption": "",
-      "at": "2026-12-03T13:01:04+00:00",
-      "variant": "fiyatli",
-      "media_id": "17924073825530104"
-    },
-    {
-      "type": "story",
       "id": "3060",
       "title": "Kadın Kapşonlu Tunik - 41515",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3060-1796306474.jpg",
@@ -6239,6 +6226,18 @@
       "caption": "",
       "at": "2027-01-01T22:03:45+00:00",
       "media_id": "18174644830474985"
+    },
+    {
+      "type": "story",
+      "id": "4112",
+      "title": "Kadın Retro Süet Kahverengi Oversize Ceket- D99786R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4112-1798873268.jpg",
+      "category": "Kadın > Ceket",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-retro-suet-kahverengi-oversize-c-f2-808.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-retro-suet-kahverengi-oversize-ceket-d99786r",
+      "caption": "",
+      "at": "2027-01-02T07:01:12+00:00",
+      "media_id": "17920744224657055"
     }
   ],
   "preview": [
@@ -6376,7 +6375,7 @@
         "/unisex-yesil-100-pamuk-kapsonlu-pestemal-bornoz-78275r",
         "/v-yaka-ince-aski-mayo-beyaz-m2813r"
       ],
-      "at": "2027-01-01T20:00:47+00:00"
+      "at": "2027-01-02T07:00:49+00:00"
     },
     "https://www.relaxmode.com.tr/2027-sonbaharkis-koleksiyonu": {
       "paths": [
@@ -6455,7 +6454,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2027-01-01T20:00:47+00:00"
+      "at": "2027-01-02T07:00:49+00:00"
     },
     "https://www.relaxmode.com.tr/secili-urunler-550tl-650tl-750tl": {
       "paths": [
@@ -6495,7 +6494,7 @@
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
         "/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-052741"
       ],
-      "at": "2027-01-01T20:00:47+00:00"
+      "at": "2027-01-02T07:00:49+00:00"
     }
   },
   "categories": [
@@ -6692,7 +6691,8 @@
     "p-577",
     "p-181|Yeşil",
     "p-591",
-    "p-622"
+    "p-622",
+    "p-421"
   ],
   "story_skipped": {},
   "last_opener": "Evde rahatlığın keyfini çıkarın 🌙",
@@ -6749,7 +6749,7 @@
     "p-180"
   ],
   "last_reels_day": "2027-01-01",
-  "last_story_slot": "2027-01-01T22",
+  "last_story_slot": "2027-01-02T07",
   "last_post_day": "2027-01-01",
   "codes": [
     [
