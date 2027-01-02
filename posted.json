@@ -38,19 +38,6 @@
   "history": [
     {
       "type": "story",
-      "id": "4226",
-      "title": "Kız/Erkek Çocuk %100 Pamuk Kapşonlu Eşofman Takımı - 05274",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4226-1796314545.jpg",
-      "category": "Eşofman Takımı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkizerkek-cocuk-100-pamuk-kapsonlu-esof-c17-44.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kizerkek-cocuk-100-pamuk-kapsonlu-esofman-takimi-05274",
-      "caption": "",
-      "at": "2026-12-03T16:15:48+00:00",
-      "variant": "fiyatli",
-      "media_id": "18093723890256331"
-    },
-    {
-      "type": "story",
       "id": "2555",
       "title": "Kadın 3 İplik %100 Pamuk Eşofman Altı-40069",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2555-1796317259.jpg",
@@ -6236,6 +6223,18 @@
       "caption": "",
       "at": "2027-01-02T09:01:01+00:00",
       "media_id": "17958393372358767"
+    },
+    {
+      "type": "story",
+      "id": "3948",
+      "title": "Erkek Pantolon - 2799R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3948-1798884054.jpg",
+      "category": "Erkek > Pantolon",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Ferkek-pantolon-2799r-671b89.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/erkek-pantolon-2799r",
+      "caption": "",
+      "at": "2027-01-02T10:00:57+00:00",
+      "media_id": "17892604830624248"
     }
   ],
   "preview": [
@@ -6692,7 +6691,8 @@
     "p-622",
     "p-421",
     "p-185|Siyah",
-    "p-388|Kırmızı"
+    "p-388|Kırmızı",
+    "p-396|Lacivert"
   ],
   "story_skipped": {
     "p-574": {
@@ -6755,7 +6755,7 @@
     "p-180"
   ],
   "last_reels_day": "2027-01-01",
-  "last_story_slot": "2027-01-02T09",
+  "last_story_slot": "2027-01-02T10",
   "last_post_day": "2027-01-01",
   "codes": [
     [
