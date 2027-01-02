@@ -32,36 +32,11 @@
     "p-575",
     "p-618",
     "p-397",
-    "p-593"
+    "p-593",
+    "p-604"
   ],
   "skipped": {},
   "history": [
-    {
-      "type": "story",
-      "id": "2555",
-      "title": "Kadın 3 İplik %100 Pamuk Eşofman Altı-40069",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2555-1796317259.jpg",
-      "category": "Kadın > Eşofman Altı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-560514.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40069",
-      "caption": "",
-      "at": "2026-12-03T17:01:02+00:00",
-      "variant": "fiyatli",
-      "media_id": "17919507984558434"
-    },
-    {
-      "type": "story",
-      "id": "2631",
-      "title": "Kadın 3 İplik  Eşofman Altı - 40074",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2631-1796320861.jpg",
-      "category": "Kadın > Eşofman Altı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40074-405afc.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40074-185",
-      "caption": "",
-      "at": "2026-12-03T18:01:03+00:00",
-      "variant": "fiyatli",
-      "media_id": "18108955559366399"
-    },
     {
       "type": "story",
       "id": "4964",
@@ -6235,6 +6210,30 @@
       "caption": "",
       "at": "2027-01-02T10:00:57+00:00",
       "media_id": "17892604830624248"
+    },
+    {
+      "type": "story",
+      "id": "2931",
+      "title": "Kadın Dantelli Viskon Pijama Takım - 10762",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2931-1798887656.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-dantelli-viskon-pijama-takim-107-296-88.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-dantelli-viskon-pijama-takim-10762-222",
+      "caption": "",
+      "at": "2027-01-02T11:00:59+00:00",
+      "media_id": "18131454464036570"
+    },
+    {
+      "type": "post",
+      "id": "5033",
+      "title": "Kadın Koyu Lacivert %100 Pamuk Bisiklet Yaka Penye Pijama Takımı - 90799R",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-koyu-lacivert-100-pamuk-bisiklet-34232b.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-koyu-lacivert-100-pamuk-bisiklet-34232b.jpg&w=1080&h=1350&output=jpg&q=90&fit=contain&cbg=white",
+      "link": "https://www.relaxmode.com.tr/kadin-koyu-lacivert-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90799r",
+      "caption": "Tatlı rüyalar burada başlar 💤\n\n✨ Kadın Koyu Lacivert %100 Pamuk Bisiklet Yaka Penye Pijama Takımı\n💰 1.925 TL\n🛒 Sepette ek %10 indirimle 1.732,50 TL\n🧵 Ürün Kumaş Özelliği: %100 PAMUK\n🏷️ Ürün kodu: 90799R\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #pijamatakım #kadınpijamatakım #kadınmodası",
+      "at": "2027-01-02T11:01:07+00:00",
+      "media_id": "17886276210553500"
     }
   ],
   "preview": [
@@ -6497,17 +6496,17 @@
   "categories": [
     [
       "2027 SONBAHAR/KIŞ KOLEKSİYONU",
-      89,
+      88,
       "site"
     ],
     [
       "%70'E VARAN İNDİRİMLİ ÜRÜNLER",
-      133,
+      132,
       "site"
     ],
     [
       "SEÇİLİ ÜRÜNLER 550TL 650TL 750TL",
-      48,
+      47,
       "site"
     ],
     [
@@ -6557,7 +6556,7 @@
     ],
     [
       "Kadın",
-      129,
+      128,
       "xml"
     ],
     [
@@ -6572,7 +6571,7 @@
     ],
     [
       "Kadın > Eşofman Altı",
-      23,
+      22,
       "xml"
     ],
     [
@@ -6692,7 +6691,8 @@
     "p-421",
     "p-185|Siyah",
     "p-388|Kırmızı",
-    "p-396|Lacivert"
+    "p-396|Lacivert",
+    "p-222"
   ],
   "story_skipped": {
     "p-574": {
@@ -6701,7 +6701,7 @@
       "at": "2027-01-02T09:00:53+00:00"
     }
   },
-  "last_opener": "Evde rahatlığın keyfini çıkarın 🌙",
+  "last_opener": "Tatlı rüyalar burada başlar 💤",
   "last_reels_style": "detay",
   "last_reels_title": "YENİ FAVORİLERİN",
   "last_reels_words": "RAHAT.|ŞIK.|SENİN.",
@@ -6755,8 +6755,8 @@
     "p-180"
   ],
   "last_reels_day": "2027-01-01",
-  "last_story_slot": "2027-01-02T10",
-  "last_post_day": "2027-01-01",
+  "last_story_slot": "2027-01-02T11",
+  "last_post_day": "2027-01-02",
   "codes": [
     [
       "27011R",
