@@ -38,19 +38,6 @@
   "history": [
     {
       "type": "story",
-      "id": "3071",
-      "title": "Kadın Kapşonlu Tunik - 41515",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3071-1796310062.jpg",
-      "category": "Kadın > Sweatshirt",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kapsonlu-tunik-41515-f274e9.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kadin-kapsonlu-tunik-41515-245",
-      "caption": "",
-      "at": "2026-12-03T15:01:04+00:00",
-      "variant": "fiyatli",
-      "media_id": "18391052698239162"
-    },
-    {
-      "type": "story",
       "id": "4226",
       "title": "Kız/Erkek Çocuk %100 Pamuk Kapşonlu Eşofman Takımı - 05274",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4226-1796314545.jpg",
@@ -6237,6 +6224,18 @@
       "caption": "",
       "at": "2027-01-02T08:00:56+00:00",
       "media_id": "18097798712208965"
+    },
+    {
+      "type": "story",
+      "id": "3848",
+      "title": "Kadın İçi Polarlı Yağmurluk - R1019R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3848-1798880458.jpg",
+      "category": "Kadın > Mont",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-ici-polarli-yagmurluk-r1019r-5-4b78.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-ici-polarli-yagmurluk-r1019r",
+      "caption": "",
+      "at": "2027-01-02T09:01:01+00:00",
+      "media_id": "17958393372358767"
     }
   ],
   "preview": [
@@ -6692,9 +6691,16 @@
     "p-591",
     "p-622",
     "p-421",
-    "p-185|Siyah"
+    "p-185|Siyah",
+    "p-388|Kırmızı"
   ],
-  "story_skipped": {},
+  "story_skipped": {
+    "p-574": {
+      "reason": "uygun gorsel yok",
+      "title": "Erkek Siyah Dokuma Pazen Apaj Yaka Pijama Takımı",
+      "at": "2027-01-02T09:00:53+00:00"
+    }
+  },
   "last_opener": "Evde rahatlığın keyfini çıkarın 🌙",
   "last_reels_style": "detay",
   "last_reels_title": "YENİ FAVORİLERİN",
@@ -6749,7 +6755,7 @@
     "p-180"
   ],
   "last_reels_day": "2027-01-01",
-  "last_story_slot": "2027-01-02T08",
+  "last_story_slot": "2027-01-02T09",
   "last_post_day": "2027-01-01",
   "codes": [
     [
