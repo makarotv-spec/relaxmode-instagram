@@ -39,19 +39,6 @@
   "history": [
     {
       "type": "story",
-      "id": "4964",
-      "title": "Kadın Siyah Spor Eşofman Takım - 26053R",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-4964-1796324460.jpg",
-      "category": "Kadın > Eşofman Takımı",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-siyah-spor-esofman-takim-26053r-4f91-b.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kadin-siyah-spor-esofman-takim-26053r",
-      "caption": "",
-      "at": "2026-12-03T19:01:03+00:00",
-      "variant": "fiyatli",
-      "media_id": "17890096305624247"
-    },
-    {
-      "type": "story",
       "id": "5017",
       "title": "Kadın Pembe Termal Bisiklet Yaka Pijama Takımı - 7900-14R",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5017-1796328056.jpg",
@@ -6234,6 +6221,18 @@
       "caption": "Tatlı rüyalar burada başlar 💤\n\n✨ Kadın Koyu Lacivert %100 Pamuk Bisiklet Yaka Penye Pijama Takımı\n💰 1.925 TL\n🛒 Sepette ek %10 indirimle 1.732,50 TL\n🧵 Ürün Kumaş Özelliği: %100 PAMUK\n🏷️ Ürün kodu: 90799R\n\n🛍️ Satın almak için profildeki linke tıklayın 👆\n\n#relaxmode #pijamatakım #kadınpijamatakım #kadınmodası",
       "at": "2027-01-02T11:01:07+00:00",
       "media_id": "17886276210553500"
+    },
+    {
+      "type": "story",
+      "id": "3710",
+      "title": "Kadın Kadife Elbise - 45209",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3710-1798891275.jpg",
+      "category": "Kadın > Elbise",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kadife-elbise-45209-58-40c.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-kadife-elbise-45209-170",
+      "caption": "",
+      "at": "2027-01-02T12:01:17+00:00",
+      "media_id": "18084079670744063"
     }
   ],
   "preview": [
@@ -6692,7 +6691,8 @@
     "p-185|Siyah",
     "p-388|Kırmızı",
     "p-396|Lacivert",
-    "p-222"
+    "p-222",
+    "p-170|Mor"
   ],
   "story_skipped": {
     "p-574": {
@@ -6755,7 +6755,7 @@
     "p-180"
   ],
   "last_reels_day": "2027-01-01",
-  "last_story_slot": "2027-01-02T11",
+  "last_story_slot": "2027-01-02T12",
   "last_post_day": "2027-01-02",
   "codes": [
     [
