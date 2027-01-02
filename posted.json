@@ -39,19 +39,6 @@
   "history": [
     {
       "type": "story",
-      "id": "5017",
-      "title": "Kadın Pembe Termal Bisiklet Yaka Pijama Takımı - 7900-14R",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5017-1796328056.jpg",
-      "category": "Kadın > Pijama Takım",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-pembe-termal-bisiklet-yaka-pijam-b66752.jpeg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kadin-pembe-termal-bisiklet-yaka-pijama-takimi-7900-14r",
-      "caption": "",
-      "at": "2026-12-03T20:00:59+00:00",
-      "variant": "fiyatli",
-      "media_id": "18419430484089853"
-    },
-    {
-      "type": "story",
       "id": "5064",
       "title": "Kadın Yeni Yıl Temalı Pembe Yumoş Viskon Pijama Takım - 30211R",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5064-1796331680.jpg",
@@ -6233,6 +6220,18 @@
       "caption": "",
       "at": "2027-01-02T12:01:17+00:00",
       "media_id": "18084079670744063"
+    },
+    {
+      "type": "story",
+      "id": "5033",
+      "title": "Kadın Koyu Lacivert %100 Pamuk Bisiklet Yaka Penye Pijama Takımı - 90799R",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-5033-1798894852.jpg",
+      "category": "Kadın > Pijama Takım",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-koyu-lacivert-100-pamuk-bisiklet-34232b.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-koyu-lacivert-100-pamuk-bisiklet-yaka-penye-pijama-takimi-90799r",
+      "caption": "",
+      "at": "2027-01-02T13:00:54+00:00",
+      "media_id": "18122970572012557"
     }
   ],
   "preview": [
@@ -6692,7 +6691,8 @@
     "p-388|Kırmızı",
     "p-396|Lacivert",
     "p-222",
-    "p-170|Mor"
+    "p-170|Mor",
+    "p-604"
   ],
   "story_skipped": {
     "p-574": {
@@ -6755,7 +6755,7 @@
     "p-180"
   ],
   "last_reels_day": "2027-01-01",
-  "last_story_slot": "2027-01-02T12",
+  "last_story_slot": "2027-01-02T13",
   "last_post_day": "2027-01-02",
   "codes": [
     [
