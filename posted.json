@@ -38,19 +38,6 @@
   "history": [
     {
       "type": "story",
-      "id": "3060",
-      "title": "Kadın Kapşonlu Tunik - 41515",
-      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3060-1796306474.jpg",
-      "category": "Kadın > Sweatshirt",
-      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-kapsonlu-tunik-41515-6e3167.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
-      "link": "https://www.relaxmode.com.tr/kadin-kapsonlu-tunik-41515-245",
-      "caption": "",
-      "at": "2026-12-03T14:01:16+00:00",
-      "variant": "fiyatli",
-      "media_id": "17914874850591286"
-    },
-    {
-      "type": "story",
       "id": "3071",
       "title": "Kadın Kapşonlu Tunik - 41515",
       "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-3071-1796310062.jpg",
@@ -6238,6 +6225,18 @@
       "caption": "",
       "at": "2027-01-02T07:01:12+00:00",
       "media_id": "17920744224657055"
+    },
+    {
+      "type": "story",
+      "id": "2631",
+      "title": "Kadın 3 İplik  Eşofman Altı - 40074",
+      "image": "https://raw.githubusercontent.com/makarotv-spec/relaxmode-instagram/images/story-2631-1798876853.jpg",
+      "category": "Kadın > Eşofman Altı",
+      "thumb": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.ticimax.cloud%2F74836%2FUploads%2FUrunResimleri%2Fbuyuk%2Fkadin-3-iplik-esofman-alti-40074-405afc.jpg&w=1080&h=1920&output=jpg&q=90&fit=cover&a=attention",
+      "link": "https://www.relaxmode.com.tr/kadin-3-iplik-esofman-alti-40074-185",
+      "caption": "",
+      "at": "2027-01-02T08:00:56+00:00",
+      "media_id": "18097798712208965"
     }
   ],
   "preview": [
@@ -6692,7 +6691,8 @@
     "p-181|Yeşil",
     "p-591",
     "p-622",
-    "p-421"
+    "p-421",
+    "p-185|Siyah"
   ],
   "story_skipped": {},
   "last_opener": "Evde rahatlığın keyfini çıkarın 🌙",
@@ -6749,7 +6749,7 @@
     "p-180"
   ],
   "last_reels_day": "2027-01-01",
-  "last_story_slot": "2027-01-02T07",
+  "last_story_slot": "2027-01-02T08",
   "last_post_day": "2027-01-01",
   "codes": [
     [
